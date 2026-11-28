@@ -156,7 +156,7 @@ public class BattleStatusView : MonoBehaviour
             heroSprite.Set(ctx.Hero.Class.portrait);
 
         if (enemySprite != null && ctx.Enemy != null && ctx.Enemy.Data != null)
-            enemySprite.Set(null);
+            enemySprite.Set(ctx.Enemy.Data.portrait);
     }
 
     public void Refresh(BattleContext ctx)
@@ -205,7 +205,8 @@ public class BattleStatusView : MonoBehaviour
             float p = Odds.HitChance(
                 ctx.Enemy.DefenseDc,
                 ctx.RollMod,
-                ctx.CurrentDice) * 100f;
+                ctx.CurrentDice,
+                ctx.BonusDiceCount) * 100f;
 
             oddsText.text =
                 $"Hit chance: {p:0.0}%  (need {ctx.Enemy.DefenseDc - ctx.RollMod}+ on die)";
@@ -418,7 +419,7 @@ public class BattleStatusView : MonoBehaviour
                 return "";
 
             string text =
-                $"{Odds.HitChance(ctx.Enemy.DefenseDc, ctx.RollMod, ctx.CurrentDice) * 100f:0.0}% to hit";
+                $"{Odds.HitChance(ctx.Enemy.DefenseDc, ctx.RollMod, ctx.CurrentDice, ctx.BonusDiceCount) * 100f:0.0}% to hit";
 
             if (ctx.ActiveSkill != null)
                 text += "\n" + ctx.ActiveSkill.Summary();

@@ -6,6 +6,11 @@ public class RunState
     public readonly int Seed;
     public readonly List<MapNode> Map;
     public int Savestates;
+    // Campaign state that outlives scene loads
+    public readonly List<CombatCardData> Deck = new List<CombatCardData>();   // the run's combat-card deck (grows with loot/shop)
+    public ShopStock Shop;                                                    // current shop's stock (null when not in a shop)
+    public List<CombatCardData> PendingReward;                                // loot waiting to be picked on the map
+    public bool RetryPending;                                                 // a Table Wipe is waiting for a Savestate decision
     public string SelectedNodeId { get; private set; }
 
     // The active Act must advance when its boss is defeated, even if the player
@@ -48,6 +53,10 @@ public class RunState
         if (node == null) return;
 
         node.visited = true;
+        // Branching is a choice: nodes you passed over (same row or earlier in this act) close behind you.
+        foreach (MapNode other in Map)
+            if (other.act == node.act && other.index <= node.index && !other.visited) other.unlocked = false;
+        Shop = null;
         foreach (string nextId in node.nextNodeIds)
         {
             MapNode next = Map.Find(n => n.id == nextId);

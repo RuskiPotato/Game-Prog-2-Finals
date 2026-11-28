@@ -8,6 +8,7 @@ public class GameConfig : ScriptableObject {
     public ClassRegistry classes;
     public RunConfig run;
     public CheatRegistry cheats;
+    public CampaignConfig campaign;    // optional: loot, shop, events, Savestate retry (defaults are used when empty)
 
     [Header("Hand (left to right)")]
     [Tooltip("The unique, permanent Attack and Defend core actions. Cheats live in CheatRegistry.")]

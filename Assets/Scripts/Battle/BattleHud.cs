@@ -258,12 +258,12 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     // Dice presentation
     // --------------------------------------------------
 
-    public IEnumerator Tumble(int diceCount)
+    public IEnumerator Tumble(int diceCount, int fortuneIndex = -1)
     {
         if (clashPresenter == null)
             yield break;
 
-        yield return clashPresenter.Tumble(diceCount);
+        yield return clashPresenter.Tumble(diceCount, fortuneIndex);
     }
 
     public void ShowRoll(RollResult roll)
@@ -288,14 +288,16 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
     public IEnumerator TumbleClash(
         int heroDiceCount,
-        int enemyDiceCount)
+        int enemyDiceCount,
+        int heroFortuneIndex = -1)
     {
         if (clashPresenter == null)
             yield break;
 
         yield return clashPresenter.TumbleClash(
             heroDiceCount,
-            enemyDiceCount
+            enemyDiceCount,
+            heroFortuneIndex
         );
     }
 

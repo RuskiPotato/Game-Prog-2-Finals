@@ -34,6 +34,7 @@ public static class MapGenerator {
                     foreach (var b in to)
                         if (Math.Abs(a.lane - b.lane) <= 1) a.nextNodeIds.Add(b.id);
             }
+            EnforceCaps(cfg, rng, actNodes);
             map.AddRange(actNodes);
         }
         // Connect each Act boss to the next Act's single starting node.
@@ -43,6 +44,34 @@ public static class MapGenerator {
             if (boss != null && nextStart != null) boss.nextNodeIds.Add(nextStart.id);
         }
         return map;
+    }
+
+    // Honour the RunConfig guarantees the weighted pick can't: exactly shopsPerAct shops, and elite / snack caps.
+    static void EnforceCaps(RunConfig cfg, Random rng, List<MapNode> actNodes) {
+        var middle = actNodes.FindAll(n => n.type != NodeType.Boss && n.index > 0);
+        if (middle.Count == 0) return;
+
+        Cap(middle, rng, NodeType.Elite, Math.Max(0, cfg.maxElitePerAct), NodeType.Fight);
+        Cap(middle, rng, NodeType.SnackBreak, Math.Max(0, cfg.maxSnackPerAct), NodeType.Fight);
+        Cap(middle, rng, NodeType.Shop, Math.Max(0, cfg.shopsPerAct), NodeType.Fight);
+
+        int shops = middle.FindAll(n => n.type == NodeType.Shop).Count;
+        while (shops < cfg.shopsPerAct) {
+            var candidates = middle.FindAll(n => n.type == NodeType.Fight);
+            if (candidates.Count == 0) break;
+            candidates[rng.Next(candidates.Count)].type = NodeType.Shop;
+            shops++;
+        }
+    }
+
+    // Turns random surplus nodes of one type into another until only 'allowed' remain.
+    static void Cap(List<MapNode> nodes, Random rng, NodeType from, int allowed, NodeType to) {
+        var of = nodes.FindAll(n => n.type == from);
+        while (of.Count > allowed) {
+            int i = rng.Next(of.Count);
+            of[i].type = to;
+            of.RemoveAt(i);
+        }
     }
 
     static string Id(int act, int row, int lane) => $"A{act + 1}_R{row + 1}_L{lane + 1}";

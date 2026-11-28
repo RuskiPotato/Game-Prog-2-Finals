@@ -38,7 +38,12 @@ public class ExplorationMapController : MonoBehaviour
     public TMP_Text actionButtonText;
     public TMP_Text statusText;
 
+    [Header("Campaign pop-up (optional: leave empty to keep the old auto-resolve behaviour)")]
+    public ChoicePanel choicePanel;
+    public TMP_Text savestateText, deckText;
+
     GameManager gm;
+    CampaignConfig cfg;
     MapNode selected;
     readonly List<GameObject> spawned = new List<GameObject>();
     readonly Dictionary<string, Button> nodeButtons = new Dictionary<string, Button>();
@@ -68,8 +73,20 @@ public class ExplorationMapController : MonoBehaviour
             actionButton.interactable = false;
         }
 
+        cfg = gm.Campaign;
         DrawMap();
         RefreshHeader();
+        Route();
+    }
+
+    // Anything waiting from the last fight comes first: a Savestate decision, then loot.
+    void Route()
+    {
+        if (choicePanel == null) { gm.Run.RetryPending = false; gm.Run.PendingReward = null; return; }
+        if (gm.Run.RetryPending) { ShowRetry(); return; }
+        if (gm.Run.PendingReward != null && gm.Run.PendingReward.Count > 0) { ShowReward(); return; }
+        gm.Run.PendingReward = null;
+        choicePanel.Hide();
     }
 
     void DrawMap()
@@ -244,6 +261,96 @@ public class ExplorationMapController : MonoBehaviour
 
     void ResolveNonCombatNode(MapNode node)
     {
+        if (choicePanel == null) { ResolveSimple(node); return; }
+        switch (node.type)
+        {
+            case NodeType.Shop: ShowShop(); break;
+            case NodeType.SnackBreak: ShowSnack(); break;
+            default: ShowDispute(); break;
+        }
+    }
+
+    // Finishes the selected node and redraws the map.
+    void FinishNode(string title, string message) {
+        gm.Run.CompleteCurrent();
+        selected = null;
+        if (statusText) statusText.text = message;
+        RefreshHeader(); DrawMap();
+        choicePanel.Show(title, message, new List<ChoiceOption> { new ChoiceOption("Continue", "", Route) });
+    }
+
+    // ---- Savestate ----
+    void ShowRetry() {
+        var run = gm.Run;
+        choicePanel.Show("Table Wipe", "Destiny wins this round. Rewind?", new List<ChoiceOption> {
+            new ChoiceOption($"Use a Savestate ({run.Savestates} left)",
+                gm.SoloMode ? "Retry this node at full HP" : $"Retry at full HP, -{cfg.retryMoraleLoss} Morale",
+                () => { RetryLogic.Retry(cfg, run, gm.Fate, gm.Hero); gm.LoadScene("Battle"); }),
+            new ChoiceOption("Give up the run", "", () => gm.LoadScene("MainMenu"))
+        });
+    }
+
+    // ---- Loot ----
+    void ShowReward() {
+        var run = gm.Run;
+        var options = new List<ChoiceOption>();
+        foreach (var card in run.PendingReward) {
+            var c = card;
+            options.Add(new ChoiceOption(c.Title, c.description, () => { RewardLogic.Claim(c, run); RefreshHeader(); Route(); }));
+        }
+        options.Add(new ChoiceOption("Skip", $"+{cfg.skipRewardGold} gold", () => { RewardLogic.Skip(cfg, gm.Fate, run); RefreshHeader(); Route(); }));
+        choicePanel.Show("Loot", "Pick a card for your deck.", options);
+    }
+
+    // ---- Shop ----
+    void ShowShop() {
+        var run = gm.Run; var fate = gm.Fate;
+        if (run.Shop == null) run.Shop = ShopLogic.Generate(cfg, Rng.Get(RngStream.Events));
+        var options = new List<ChoiceOption>();
+        foreach (var offer in run.Shop.cards) {
+            var o = offer;
+            options.Add(new ChoiceOption(o.entry.card.Title,
+                o.sold ? "Sold" : $"{o.entry.price} gold  -  {o.entry.card.description}",
+                () => { ShopLogic.BuyCard(o, fate, run); RefreshHeader(); ShowShop(); },
+                !o.sold && fate.Gold >= o.entry.price));
+        }
+        options.Add(new ChoiceOption($"Heal {cfg.healAmount}", $"{cfg.healPrice} gold",
+            () => { ShopLogic.BuyHeal(cfg, fate, gm.Hero); RefreshHeader(); ShowShop(); },
+            fate.Gold >= cfg.healPrice && gm.Hero.Hp < gm.Hero.MaxHp));
+        options.Add(new ChoiceOption($"Lay low (-{cfg.layLowSuspicion} Suspicion)", $"{cfg.layLowPrice} gold",
+            () => { ShopLogic.BuyLayLow(cfg, fate); RefreshHeader(); ShowShop(); },
+            fate.Gold >= cfg.layLowPrice && fate.Suspicion > 0));
+        options.Add(new ChoiceOption("Leave the shop", "", () => FinishNode("Shop", "You leave the shop.")));
+        choicePanel.Show("Shop", $"Gold: {fate.Gold}", options);
+    }
+
+    // ---- Snack Break ----
+    void ShowSnack() {
+        choicePanel.Show("Snack Break", "The table takes a break. Choose one.", new List<ChoiceOption> {
+            new ChoiceOption($"Eat (+{gm.Config.snackHeal} HP)", "",
+                () => { NodeEventLogic.SnackEat(gm.Config.snackHeal, gm.Hero); FinishNode("Snack Break", "You feel better."); }),
+            new ChoiceOption($"Lay low (-{cfg.snackSuspicion} Suspicion)", "",
+                () => { NodeEventLogic.SnackLayLow(cfg, gm.Fate); FinishNode("Snack Break", "Nobody is watching you now."); })
+        });
+    }
+
+    // ---- Rules Dispute ----
+    void ShowDispute() {
+        choicePanel.Show("Rules Dispute", "Destiny's referee questions your last move.", new List<ChoiceOption> {
+            new ChoiceOption("Bluff the referee", $"Suspicion check. Win: +{cfg.bluffGold} gold. Lose: Fate +{cfg.bluffFailFate}",
+                () => {
+                    bool pass = NodeEventLogic.DisputeBluff(cfg, gm.Fate, gm.Hero);
+                    FinishNode("Rules Dispute", pass ? $"The bluff works. +{cfg.bluffGold} gold." : "The referee isn't fooled.");
+                }),
+            new ChoiceOption("Concede", $"-{cfg.concedeGold} gold, Fate -{cfg.concedeFateDrop}",
+                () => { NodeEventLogic.DisputeConcede(cfg, gm.Fate); FinishNode("Rules Dispute", "You let it go."); },
+                gm.Fate.Gold >= cfg.concedeGold)
+        });
+    }
+
+    // Old behaviour, used when no ChoicePanel is assigned.
+    void ResolveSimple(MapNode node)
+    {
         FateState fate = gm.Fate;
         switch (node.type)
         {
@@ -283,6 +390,8 @@ public class ExplorationMapController : MonoBehaviour
     void RefreshHeader()
     {
         if (gm == null || gm.Run == null) return;
+        if (savestateText) savestateText.text = $"Savestates: {gm.Run.Savestates}";
+        if (deckText) deckText.text = $"Deck: {gm.Run.Deck.Count} cards";
         if (actText) actText.text = $"ACT {gm.Run.CurrentAct + 1}";
         if (resourceText)
             resourceText.text = $"HP {gm.Hero.Hp}/{gm.Hero.MaxHp}    GOLD {gm.Fate.Gold}    FATE {gm.Fate.Fate}    SUSPICION {gm.Fate.Suspicion}";
@@ -314,22 +423,24 @@ public class ExplorationMapController : MonoBehaviour
         }
     }
 
-    static string Description(MapNode node)
+    string Description(MapNode node)
     {
+        bool popup = choicePanel != null;
         switch (node.type)
         {
             case NodeType.Fight: return "A standard encounter. Victory grants Gold and unlocks the next connected destinations.";
             case NodeType.Elite: return "A dangerous opponent with better rewards. Prepare before entering.";
-            case NodeType.Shop: return "Purchase a field treatment to restore 12 HP for 30 Gold.";
-            case NodeType.SnackBreak: return "Recover HP, reduce Suspicion, and restore Morale.";
-            case NodeType.RulesDispute: return "Challenge Destiny's rules for Gold at the cost of attracting attention.";
+            case NodeType.Shop: return popup ? "Buy cards, heal, or lay low. Stock is fixed for this visit." : "Purchase a field treatment to restore 12 HP for 30 Gold.";
+            case NodeType.SnackBreak: return popup ? "Eat to heal, or lay low to cut Suspicion." : "Recover HP, reduce Suspicion, and restore Morale.";
+            case NodeType.RulesDispute: return popup ? "Bluff the referee for Gold, or concede and lower Fate." : "Challenge Destiny's rules for Gold at the cost of attracting attention.";
             case NodeType.Boss: return "Defeat this Act's boss to unlock the next Act.";
             default: return "Select this destination to continue.";
         }
     }
 
-    static string ActionLabel(MapNode node)
+    string ActionLabel(MapNode node)
     {
+        if (node.type == NodeType.Shop && choicePanel != null) return "ENTER SHOP";
         if (node.type == NodeType.Shop) return "BUY TREATMENT — 30 GOLD";
         if (node.type == NodeType.Boss) return "CHALLENGE THE BOSS";
         if (node.IsCombat) return "ENTER ENCOUNTER";

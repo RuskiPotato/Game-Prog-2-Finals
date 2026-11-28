@@ -32,6 +32,6 @@ MonoBehaviour:
   - effectType: 2
     target: 1
     statusEffect: 6
-    amount: 0
+    amount: 2
     durationTurns: 3
-    chancePercent: 0
+    chancePercent: 100

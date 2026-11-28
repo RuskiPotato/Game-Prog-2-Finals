@@ -58,12 +58,12 @@ public class ClashPresenter : MonoBehaviour
             enemyDiceTray.Clear();
     }
 
-    public IEnumerator Tumble(int diceCount)
+    public IEnumerator Tumble(int diceCount, int fortuneIndex = -1)
     {
         if (diceTray == null)
             yield break;
 
-        yield return diceTray.Tumble(diceCount);
+        yield return diceTray.Tumble(diceCount, fortuneIndex: fortuneIndex);
     }
 
     public void ShowRoll(RollResult roll)
@@ -86,10 +86,13 @@ public class ClashPresenter : MonoBehaviour
             enemyDiceTray.ShowValues(dice, keptIndex);
     }
 
-    public IEnumerator TumbleClash(int heroDiceCount, int enemyDiceCount)
+    public IEnumerator TumbleClash(
+        int heroDiceCount,
+        int enemyDiceCount,
+        int heroFortuneIndex = -1)
     {
         Coroutine hero = diceTray != null
-            ? StartCoroutine(diceTray.Tumble(heroDiceCount, 0.72f, 0.045f))
+            ? StartCoroutine(diceTray.Tumble(heroDiceCount, 0.72f, 0.045f, heroFortuneIndex))
             : null;
 
         Coroutine enemy = enemyDiceTray != null

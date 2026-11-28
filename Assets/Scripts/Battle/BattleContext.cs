@@ -65,6 +65,8 @@ public class BattleContext : ICheatHost
     // Fortune is a free counter-roll while Destiny has at least one Malice die.
     // It is disabled during the deliberately scripted first encounter.
     public bool HasFortuneDie => Fate.MaliceDice > 0 && !Scripted;
+    // Separate fair d20s rolled beside the Malice pool: the Fortune Die plus Focused Roll dice.
+    public int BonusDiceCount => (HasFortuneDie ? 1 : 0) + (Scripted ? 0 : CardBonusDice);
 
     public bool ActionRollsToHit =>
         ChosenAction == PlayerAction.Attack ||

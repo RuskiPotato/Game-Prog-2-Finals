@@ -65,9 +65,11 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\Core\Dice.cs" />
+    <Compile Include="Assets\Scripts\Campaign\RetryLogic.cs" />
     <Compile Include="Assets\Scripts\Data\ClassData.cs" />
     <Compile Include="Assets\Scripts\Core\DiceService.cs" />
     <Compile Include="Assets\Scripts\UI\UnitSpriteView.cs" />
+    <Compile Include="Assets\Scripts\Data\CampaignConfig.cs" />
     <Compile Include="Assets\Scripts\UI\CheatPanelView.cs" />
     <Compile Include="Assets\Scripts\Data\RunConfig.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleHud.cs" />
@@ -75,6 +77,7 @@
     <Compile Include="Assets\Scripts\UI\PassivesPanel.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleContext.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\Settings.cs" />
+    <Compile Include="Assets\Scripts\Campaign\NodeEventLogic.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleHud.Legacy.cs" />
     <Compile Include="Assets\Scripts\Battle\ITurnHandler.cs" />
     <Compile Include="Assets\Scripts\Core\ICard.cs" />
@@ -95,11 +98,15 @@
     <Compile Include="Assets\pg\Tests\EditMode\OddsTests.cs" />
     <Compile Include="Assets\Scripts\Battle\SuspicionTier.cs" />
     <Compile Include="Assets\Scripts\UI\DiceLabController.cs" />
+    <Compile Include="Assets\Scripts\Tests\CampaignTests.cs" />
+    <Compile Include="Assets\Scripts\Campaign\RewardLogic.cs" />
     <Compile Include="Assets\Scripts\MouseFollowCamera.cs" />
     <Compile Include="Assets\Scripts\Core\MapGenerator.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\SceneController.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\ActivateParallax.cs" />
+    <Compile Include="Assets\Scripts\UI\ChoicePanel.cs" />
     <Compile Include="Assets\Scripts\Tests\SkillTests.cs" />
+    <Compile Include="Assets\Scripts\UI\ChoiceButton.cs" />
     <Compile Include="Assets\Scripts\Data\GameConfig.cs" />
     <Compile Include="Assets\Scripts\Core\Rng.cs" />
     <Compile Include="Assets\Scripts\Battle\PlayerTurnHandler.cs" />
@@ -147,6 +154,7 @@
     <Compile Include="Assets\Scripts\Data\CheatData.cs" />
     <Compile Include="Assets\Scripts\Core\StatusTracker.cs" />
     <Compile Include="Assets\Scripts\Core\GameManager.cs" />
+    <Compile Include="Assets\Scripts\Campaign\ShopLogic.cs" />
     <Compile Include="Assets\Scripts\Core\Singleton.cs" />
     <Compile Include="Assets\Scripts\Core\EnemyFakeRoll.cs" />
     <Compile Include="Assets\Scripts\Data\EnemyData.cs" />

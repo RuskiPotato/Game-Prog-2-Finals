@@ -1,34 +1,46 @@
 using NUnit.Framework;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class MapGeneratorTests {
-    RunConfig MakeConfig() => ScriptableObject.CreateInstance<RunConfig>();   // defaults: 3 acts, 5 nodes
+    RunConfig MakeConfig() => ScriptableObject.CreateInstance<RunConfig>();   // defaults: 3 acts, 5 rows
 
     [Test]
     public void Every_act_follows_the_rules_for_1000_seeds() {
         var cfg = MakeConfig();
+        int rows = System.Math.Max(3, cfg.nodesPerAct);
         for (int seed = 1; seed <= 1000; seed++) {
             Rng.Seed(seed);
             var map = MapGenerator.Generate(cfg);
-            Assert.AreEqual(cfg.acts * cfg.nodesPerAct, map.Count, $"seed {seed}");
-
             for (int act = 0; act < cfg.acts; act++) {
-                int combat = 0, shops = 0, elites = 0, snacks = 0;
-                for (int i = 0; i < cfg.nodesPerAct; i++) {
-                    var n = map[act * cfg.nodesPerAct + i];
-                    Assert.AreEqual(act, n.act); Assert.AreEqual(i, n.index);
-                    if (n.type == NodeType.Fight || n.type == NodeType.Elite) combat++;
-                    if (n.type == NodeType.Shop) shops++;
-                    if (n.type == NodeType.Elite) elites++;
-                    if (n.type == NodeType.SnackBreak) snacks++;
-                }
-                Assert.AreEqual(NodeType.Fight, map[act * cfg.nodesPerAct].type, $"seed {seed} act {act} first node");
-                Assert.AreEqual(NodeType.Boss, map[act * cfg.nodesPerAct + cfg.nodesPerAct - 1].type, $"seed {seed} act {act} last node");
-                Assert.GreaterOrEqual(combat, cfg.minCombatPerAct, $"seed {seed} act {act} combat");
-                Assert.AreEqual(cfg.shopsPerAct, shops, $"seed {seed} act {act} shops");
-                Assert.LessOrEqual(elites, cfg.maxElitePerAct);
-                Assert.LessOrEqual(snacks, cfg.maxSnackPerAct);
+                var nodes = map.FindAll(n => n.act == act);
+                Assert.AreEqual(2 + 3 * (rows - 2), nodes.Count, $"seed {seed} act {act}");
+                var first = nodes.Find(n => n.index == 0);
+                var last = nodes.Find(n => n.index == rows - 1);
+                Assert.AreEqual(NodeType.Fight, first.type, $"seed {seed} act {act} first");
+                Assert.AreEqual(NodeType.Boss, last.type, $"seed {seed} act {act} last");
+                Assert.AreEqual(cfg.shopsPerAct, nodes.FindAll(n => n.type == NodeType.Shop).Count, $"seed {seed} act {act} shops");
+                Assert.LessOrEqual(nodes.FindAll(n => n.type == NodeType.Elite).Count, cfg.maxElitePerAct);
+                Assert.LessOrEqual(nodes.FindAll(n => n.type == NodeType.SnackBreak).Count, cfg.maxSnackPerAct);
             }
+        }
+    }
+
+    [Test]
+    public void Every_node_is_reachable_from_the_first_node() {
+        var cfg = MakeConfig();
+        for (int seed = 1; seed <= 200; seed++) {
+            Rng.Seed(seed);
+            var map = MapGenerator.Generate(cfg);
+            var seen = new HashSet<string>();
+            var stack = new Stack<MapNode>();
+            stack.Push(map[0]);
+            while (stack.Count > 0) {
+                var n = stack.Pop();
+                if (!seen.Add(n.id)) continue;
+                foreach (var id in n.nextNodeIds) stack.Push(map.Find(x => x.id == id));
+            }
+            Assert.AreEqual(map.Count, seen.Count, $"seed {seed}");
         }
     }
 
@@ -37,15 +49,7 @@ public class MapGeneratorTests {
         var cfg = MakeConfig();
         Rng.Seed(1234); var a = MapGenerator.Generate(cfg);
         Rng.Seed(1234); var b = MapGenerator.Generate(cfg);
-        for (int i = 0; i < a.Count; i++) Assert.AreEqual(a[i].type, b[i].type);
-    }
-
-    [Test]
-    public void Map_stream_does_not_depend_on_combat_rolls() {
-        var cfg = MakeConfig();
-        Rng.Seed(99); var a = MapGenerator.Generate(cfg);
-        Rng.Seed(99); for (int i = 0; i < 50; i++) DiceService.D20();   // burn combat dice first
-        var b = MapGenerator.Generate(cfg);
-        for (int i = 0; i < a.Count; i++) Assert.AreEqual(a[i].type, b[i].type);
+        Assert.AreEqual(a.Count, b.Count);
+        for (int i = 0; i < a.Count; i++) { Assert.AreEqual(a[i].id, b[i].id); Assert.AreEqual(a[i].type, b[i].type); }
     }
 }

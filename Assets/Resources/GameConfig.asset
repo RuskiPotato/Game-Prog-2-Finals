@@ -15,6 +15,7 @@ MonoBehaviour:
   classes: {fileID: 11400000, guid: a262d7ecd13cb804a9fe906297b8421a, type: 2}
   run: {fileID: 11400000, guid: 781f1b2364c3f414f8d28fcf1f5c62f7, type: 2}
   cheats: {fileID: 11400000, guid: 78b621ca541a8b243a8ab0b9f94e1d14, type: 2}
+  campaign: {fileID: 11400000, guid: 49c4adc60a1195a48b200e4f22001fe6, type: 2}
   hand:
   - {fileID: 11400000, guid: 9ed530e777325e54c9fdf22b8b490510, type: 2}
   - {fileID: 11400000, guid: cf5c8184debdb0d40913ae8322f81990, type: 2}
@@ -34,7 +35,9 @@ MonoBehaviour:
   elites:
   - {fileID: 11400000, guid: 14ed76594098e2f4a87bb45f8e80c919, type: 2}
   bosses:
-  - {fileID: 11400000, guid: efd45b7bf9c16f34ca337c3127a3be9b, type: 2}
+  - {fileID: 11400000, guid: 99e7d5646bbe8ae86e9661a84a5d7a2a, type: 2}
+  - {fileID: 11400000, guid: a4553d272850a16557654f3922e724f2, type: 2}
+  - {fileID: 11400000, guid: 3d15d05ccce412274485190ee5f93728, type: 2}
   scriptedLossRounds: 4
   snackHeal: 10
   taunts:

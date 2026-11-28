@@ -26,10 +26,8 @@ public class HeroAttackResolver
         if (ctx.Scripted)
             return DiceService.RollForcedMiss(diceCount, minNeeded);
 
-        return ctx.CardBonusDice > 0
-            ? DiceService.RollMaliceWithBonusDice(
-                diceCount,
-                ctx.CardBonusDice)
+        return ctx.BonusDiceCount > 0
+            ? DiceService.RollMaliceWithBonus(diceCount, ctx.BonusDiceCount)
             : DiceService.RollMalice(diceCount);
     }
 
@@ -51,8 +49,6 @@ public class HeroAttackResolver
         int mod = ctx.RollMod;
         int dc = enemy.DefenseDc;
         int heroDiceCount = ctx.CurrentDice;
-        int displayedHeroDiceCount = heroDiceCount +
-            (!ctx.Scripted ? ctx.CardBonusDice : 0);
 
         bool boosted =
             ctx.RemovedMaliceDice > 0 ||
@@ -68,6 +64,8 @@ public class HeroAttackResolver
 
         int enemyDiceCount = 0;
         int enemyTotal = 0;
+        int fortuneIndex = ctx.BonusDiceCount > 0 ? heroDiceCount : -1;
+        int shownHeroDiceCount = heroDiceCount + ctx.BonusDiceCount;
 
         if (opposed)
         {
@@ -116,7 +114,7 @@ public class HeroAttackResolver
                 scriptedCap
             );
 
-            if (secondRoll.Lowest > roll.Lowest)
+            if (secondRoll.KeptValue > roll.KeptValue)
                 roll = secondRoll;
         }
 
@@ -126,8 +124,9 @@ public class HeroAttackResolver
         if (opposed)
         {
             yield return ctx.View.TumbleClash(
-                displayedHeroDiceCount,
-                enemyDiceCount
+                shownHeroDiceCount,
+                enemyDiceCount,
+                fortuneIndex
             );
 
             ctx.View.ShowRoll(roll);
@@ -139,13 +138,13 @@ public class HeroAttackResolver
         }
         else
         {
-            yield return ctx.View.Tumble(displayedHeroDiceCount);
+            yield return ctx.View.Tumble(shownHeroDiceCount, fortuneIndex);
             ctx.View.ShowRoll(roll);
         }
 
         ctx.State = BattleState.Resolve;
 
-        int total = roll.Lowest + mod;
+        int total = roll.KeptValue + mod;
 
         ctx.HeroClashTotal = total;
 
@@ -205,16 +204,21 @@ public class HeroAttackResolver
             {
                 boosted = true;
 
+                // Loaded Dice removes Malice dice before its reroll.
+                heroDiceCount = ctx.CurrentDice;
+                fortuneIndex = ctx.BonusDiceCount > 0 ? heroDiceCount : -1;
+                shownHeroDiceCount = heroDiceCount + ctx.BonusDiceCount;
+
                 roll = Roll(
                     ctx,
                     heroDiceCount,
                     scriptedCap
                 );
 
-                yield return ctx.View.Tumble(displayedHeroDiceCount);
+                yield return ctx.View.Tumble(shownHeroDiceCount, fortuneIndex);
                 ctx.View.ShowRoll(roll);
 
-                total = roll.Lowest + mod;
+                total = roll.KeptValue + mod;
 
                 ctx.HeroClashTotal = total;
 

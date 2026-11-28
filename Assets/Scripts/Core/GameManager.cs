@@ -6,6 +6,7 @@ public class GameManager : Singleton<GameManager> {
     public static readonly string[] ActTwoUnlocks = { "read_your_fate", "gaslight", "flashback", "reset_encounter", "bribery" };
 
     public GameConfig Config { get; private set; }
+    public CampaignConfig Campaign { get; private set; }
     public FateState Fate;
     public ProgressState Progress;
     public HeroUnit Hero;
@@ -21,6 +22,7 @@ public class GameManager : Singleton<GameManager> {
     protected override void OnSingletonAwake() {
         Config = Resources.Load<GameConfig>("GameConfig");
         if (Config == null) Debug.LogError("GameConfig not found. Run Paperboard God > Create Default Assets.");
+        else Campaign = Config.campaign != null ? Config.campaign : ScriptableObject.CreateInstance<CampaignConfig>();
     }
 
     public void NewRun(int seed = 0, bool solo = true, bool prologue = true) {
@@ -39,6 +41,7 @@ public class GameManager : Singleton<GameManager> {
         Hero = new HeroUnit(Config.classes.Default);
         Fate.Audacity = Hero.Class.startingAudacity;
         Run = new RunState(seed, MapGenerator.Generate(Config.run), Config.run.savestatesPerRun);
+        Run.Deck.AddRange(Config.combatDeck);
     }
 
     public void BeginCampaignAfterPrologue() {

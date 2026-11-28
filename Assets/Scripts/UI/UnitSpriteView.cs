@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 // Shows a unit's battlefield sprite. Lives on the same object as the unit's Image (UI) or SpriteRenderer.
 // BattleStatusView adds this automatically next to the hero/enemy UnitSelectable and calls Set() every refresh:
-// heroes get ClassData.BattleSprite, enemies get EnemyData.sprite.
+// heroes get ClassData.portrait, enemies get EnemyData.portrait.
 // Set(null) restores whatever sprite the scene object had before, so a missing assignment never blanks the unit.
 [DisallowMultipleComponent]
 public class UnitSpriteView : MonoBehaviour

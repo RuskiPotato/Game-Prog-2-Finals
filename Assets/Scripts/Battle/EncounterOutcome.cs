@@ -22,18 +22,21 @@ public class EncounterOutcome {
         int reward = ctx.Enemy.Data.goldReward;
         fate.Gold += reward;
         var run = gm.Run; int oldAct = run.Current.act; bool wasBoss = run.Current.type == NodeType.Boss;
+        bool bonusLoot = run.Current.type == NodeType.Elite || wasBoss;
         run.CompleteCurrent();
         string extra = "";
         if (wasBoss && !run.Finished) {
             int newAct = run.CurrentAct;
             gm.EnterAct(newAct);
-            extra = $" Act {newAct + 1} begins. ";
+            extra = $" Act {newAct + 1} begins. Suspicion resets and new cheats are available.";
         }
+        if (!run.Finished)                                      // loot waits for you on the map
+            run.PendingReward = RewardLogic.Roll(gm.Campaign, Rng.Get(RngStream.Loot), bonusLoot);
         yield return WaitContinue(ctx, $"{ctx.Enemy.DisplayName} defeated. +{reward} Gold.{extra}");
         if (run.Finished) {
             yield return WaitContinue(ctx, "Campaign complete! You have reached the end of Destiny's table.");
             gm.LoadScene("MainMenu");
-        } else gm.LoadScene("Campaign");
+        } else gm.LoadScene(gm.Campaign.mapScene);
     }
 
     public IEnumerator Defeat(BattleContext ctx) {
@@ -44,7 +47,11 @@ public class EncounterOutcome {
             yield return WaitContinue(ctx, "Table Wipe.");
             gm.BeginCampaignAfterPrologue(); gm.Hero.FullHeal(); ctx.RaiseChanged();
             yield return WaitContinue(ctx, "The Fate bar appears. Destiny is rigging every roll. Time to cheat back.");
-            gm.LoadScene("Campaign");
+            gm.LoadScene(gm.Campaign.mapScene);
+        } else if (RetryLogic.CanRetry(gm.Run)) {
+            gm.Run.RetryPending = true;                     // the map asks: spend a Savestate or give up
+            yield return WaitContinue(ctx, "Table Wipe. A Savestate is available.");
+            gm.LoadScene(gm.Campaign.mapScene);
         } else {
             yield return WaitContinue(ctx, "Table Wipe. This run has ended.");
             gm.LoadScene("MainMenu");

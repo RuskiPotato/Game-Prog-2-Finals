@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0615cb15946cbd8479533491fada665f, type: 3}
+  m_Name: CampaignConfig
+  m_EditorClassIdentifier: 
+  mapScene: Campaign
+  lootPool:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  rewardChoices: 3
+  eliteExtraChoices: 1
+  skipRewardGold: 10
+  shopStock:
+  - card: {fileID: 0}
+    price: 0
+  - card: {fileID: 0}
+    price: 0
+  - card: {fileID: 0}
+    price: 0
+  shopCardSlots: 3
+  healPrice: 15
+  healAmount: 10
+  layLowPrice: 20
+  layLowSuspicion: 15
+  snackSuspicion: 10
+  bluffGold: 25
+  bluffFailFate: 8
+  concedeGold: 15
+  concedeFateDrop: 5
+  retryMoraleLoss: 10

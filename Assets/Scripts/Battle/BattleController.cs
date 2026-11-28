@@ -13,16 +13,16 @@ public class BattleController : MonoBehaviour {
     void Start() {
         gm = GameManager.Instance;
         if (gm.Fate == null) gm.NewRun();
-        if (gm.Progress.Phase == GamePhase.Normal && (gm.Run == null || gm.Run.Current == null)) {
-            Debug.LogError("No campaign node is selected. Return to ExplorationMap.");
-            gm.LoadScene("ExplorationMap"); return;
+        if (gm.Progress.Phase == GamePhase.Normal && (gm.Run == null || gm.Run.Current == null || gm.Run.RetryPending || gm.Run.PendingReward != null)) {
+            Debug.LogError("No campaign node is selected (or loot/Savestate is pending). Returning to the map.");
+            gm.LoadScene(gm.Campaign.mapScene); return;
         }
         var data = EncounterSelector.Pick(gm);
         if (data == null) { hud.Log("No enemy found. Check GameConfig enemy lists."); return; }
         ctx = new BattleContext(gm, hud, data);
         input = new BattleInput(ctx); outcome = new EncounterOutcome(input);
         var registry = gm.Config.cheats;
-        cardDeck = new CardDeck(gm.Config.combatDeck, gm.Config.combatHandSize);
+        cardDeck = new CardDeck(gm.Run != null && gm.Run.Deck.Count > 0 ? gm.Run.Deck : gm.Config.combatDeck, gm.Config.combatHandSize);   // the run's deck grows with loot
         var coreCards = new List<ICard>();
         foreach (var card in gm.Config.hand) if (card is AttackCardData || card is DefendCardData) coreCards.Add(card);
         var cheatCards = new List<ICard>();
