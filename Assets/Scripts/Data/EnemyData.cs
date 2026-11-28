@@ -15,6 +15,7 @@ public class EnemyData : ScriptableObject {
     public int goldReward = 15;
     public bool attacks = true;      // false for the Training Dummy
     public string attackName = "Attack";   // fallback when no move assets are assigned
+    public Sprite portrait;
 
     [Header("Weighted AI") ]
     public List<EnemyMoveData> moves = new List<EnemyMoveData>();

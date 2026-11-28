@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 205bd66ac1163b54484faeb3b302addd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7156978398518124622
+    second: Indian_0
+  - first:
+      213: 3614286000898984234
+    second: Indian_1
+  - first:
+      213: 6897106264099693796
+    second: Indian_2
+  - first:
+      213: -2307301655952392515
+    second: Indian_3
+  - first:
+      213: 4904524339439807237
+    second: Indian_4
+  - first:
+      213: 6811621388156817447
+    second: Indian_5
+  - first:
+      213: -1519308900148119068
+    second: Indian_6
+  - first:
+      213: -8671590993733060184
+    second: Indian_7
+  - first:
+      213: -7000608257885214149
+    second: Indian_8
+  - first:
+      213: 376848287252183248
+    second: Indian_9
+  - first:
+      213: -4283975937614943224
+    second: Indian_10
+  - first:
+      213: 4332853731473971510
+    second: Indian_11
+  - first:
+      213: 6052234841593316427
+    second: Indian_12
+  - first:
+      213: -3457016483658372472
+    second: Indian_13
+  - first:
+      213: -5244439268312717866
+    second: Indian_14
+  - first:
+      213: 6633527033088018487
+    second: Indian_15
+  - first:
+      213: -1119037399448657745
+    second: Indian_16
+  - first:
+      213: -2832190768551250607
+    second: Indian_17
+  - first:
+      213: 4168314810089252189
+    second: Indian_18
+  - first:
+      213: 7266629571154416067
+    second: Indian_19
+  - first:
+      213: -4587073560204940392
+    second: Indian_20
+  - first:
+      213: -5084358269399772603
+    second: Indian_21
+  - first:
+      213: -8793559409919047034
+    second: Indian_22
+  - first:
+      213: -2679969283645082141
+    second: Indian_23
+  - first:
+      213: 7636879943629330171
+    second: Indian_24
+  - first:
+      213: 7380359865533520430
+    second: Indian_25
+  - first:
+      213: 2577321728827820563
+    second: Indian_26
+  - first:
+      213: 3114766856719958607
+    second: Indian_27
+  - first:
+      213: 2607235613746557458
+    second: Indian_28
+  - first:
+      213: -3209782936159883895
+    second: Indian_29
+  - first:
+      213: 170723322889168119
+    second: Indian_30
+  - first:
+      213: -794890009981088845
+    second: Indian_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Indian_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4021d42fe1b25360800000000000000
+      internalID: 7156978398518124622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 230
+        width: 58
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a294040f7f5882230800000000000000
+      internalID: 3614286000898984234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_2
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 231
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4a8c1da9177bf50800000000000000
+      internalID: 6897106264099693796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_3
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 230
+        width: 58
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe79475e51daffd0800000000000000
+      internalID: -2307301655952392515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_4
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 232
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b2194c6ee501440800000000000000
+      internalID: 4904524339439807237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_5
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 231
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7205a81209db78e50800000000000000
+      internalID: 6811621388156817447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_6
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 231
+        width: 57
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9f49eda945aeae0800000000000000
+      internalID: -1519308900148119068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_7
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 231
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9701d6fe158a780800000000000000
+      internalID: -8671590993733060184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 155
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ae51951e7d8de90800000000000000
+      internalID: -7000608257885214149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 156
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d871e74585da3500800000000000000
+      internalID: 376848287252183248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_10
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 156
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ce32c05924c84c0800000000000000
+      internalID: -4283975937614943224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 155
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6395b382383612c30800000000000000
+      internalID: 4332853731473971510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_12
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 154
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b448966b58bddf350800000000000000
+      internalID: 6052234841593316427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_13
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 155
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a6fdcf2d53600d0800000000000000
+      internalID: -3457016483658372472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_14
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 155
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d56c1e85420837b0800000000000000
+      internalID: -5244439268312717866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_15
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 155
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738892fc0b50f0c50800000000000000
+      internalID: 6633527033088018487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_16
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 78
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa06c730a616870f0800000000000000
+      internalID: -1119037399448657745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_17
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 79
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155bc58608902b8d0800000000000000
+      internalID: -2832190768551250607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_18
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 79
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55ae5f2c34d8d930800000000000000
+      internalID: 4168314810089252189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_19
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 78
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1120f381148d460800000000000000
+      internalID: 7266629571154416067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_20
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 77
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89be56d76e07750c0800000000000000
+      internalID: -4587073560204940392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_21
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 78
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5425b91971bb079b0800000000000000
+      internalID: -5084358269399772603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_22
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 78
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a4b749e4007f580800000000000000
+      internalID: -8793559409919047034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_23
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 78
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e57067b226decad0800000000000000
+      internalID: -2679969283645082141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6d458c8d5abf960800000000000000
+      internalID: 7636879943629330171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_25
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2adca3e13e4c6660800000000000000
+      internalID: 7380359865533520430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 38
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a8da6057c74c320800000000000000
+      internalID: 2577321728827820563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_27
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 1
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4204f414ffd93b20800000000000000
+      internalID: 3114766856719958607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_28
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 2
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2127c1b1af2ce2420800000000000000
+      internalID: 2607235613746557458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_29
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d641cfc6f8473d0800000000000000
+      internalID: -3209782936159883895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_30
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 0
+        width: 38
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4eea725f78e5200800000000000000
+      internalID: 170723322889168119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Indian_31
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb02975fbbf7f4f0800000000000000
+      internalID: -794890009981088845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Indian_0: 7156978398518124622
+      Indian_1: 3614286000898984234
+      Indian_10: -4283975937614943224
+      Indian_11: 4332853731473971510
+      Indian_12: 6052234841593316427
+      Indian_13: -3457016483658372472
+      Indian_14: -5244439268312717866
+      Indian_15: 6633527033088018487
+      Indian_16: -1119037399448657745
+      Indian_17: -2832190768551250607
+      Indian_18: 4168314810089252189
+      Indian_19: 7266629571154416067
+      Indian_2: 6897106264099693796
+      Indian_20: -4587073560204940392
+      Indian_21: -5084358269399772603
+      Indian_22: -8793559409919047034
+      Indian_23: -2679969283645082141
+      Indian_24: 7636879943629330171
+      Indian_25: 7380359865533520430
+      Indian_26: 2577321728827820563
+      Indian_27: 3114766856719958607
+      Indian_28: 2607235613746557458
+      Indian_29: -3209782936159883895
+      Indian_3: -2307301655952392515
+      Indian_30: 170723322889168119
+      Indian_31: -794890009981088845
+      Indian_4: 4904524339439807237
+      Indian_5: 6811621388156817447
+      Indian_6: -1519308900148119068
+      Indian_7: -8671590993733060184
+      Indian_8: -7000608257885214149
+      Indian_9: 376848287252183248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -209,7 +209,11 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      12_Villain_Basic_1_0: 5162535814101617397
+      12_Villain_Basic_1_1: 4616402390891800250
+      12_Villain_Basic_1_2: 1078752177239379361
+      12_Villain_Basic_1_3: -7152844492958231899
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

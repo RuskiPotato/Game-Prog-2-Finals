@@ -95,6 +95,7 @@
     <Compile Include="Assets\pg\Tests\EditMode\OddsTests.cs" />
     <Compile Include="Assets\Scripts\Battle\SuspicionTier.cs" />
     <Compile Include="Assets\Scripts\UI\DiceLabController.cs" />
+    <Compile Include="Assets\Scripts\MouseFollowCamera.cs" />
     <Compile Include="Assets\Scripts\Core\MapGenerator.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\SceneController.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\ActivateParallax.cs" />
@@ -105,7 +106,6 @@
     <Compile Include="Assets\Scripts\Data\CardData.cs" />
     <Compile Include="Assets\Scripts\Data\HeroUnit.cs" />
     <Compile Include="Assets\Scripts\Core\ICheatHost.cs" />
-    <Compile Include="Assets\Scripts\UI\MainMenuController.cs" />
     <Compile Include="Assets\Scripts\Battle\EnemyTurnHandler.cs" />
     <Compile Include="Assets\Scripts\Data\CheatRegistry.cs" />
     <Compile Include="Assets\Scripts\UI\DiamondMeter.cs" />
@@ -134,6 +134,7 @@
     <Compile Include="Assets\Scripts\Tests\ClashTests.cs" />
     <Compile Include="Assets\pg\Tests\EditMode\RunStateTests.cs" />
     <Compile Include="Assets\Scripts\Battle\EnemyMoveRunner.cs" />
+    <Compile Include="Assets\Scripts\MainMenuController.cs" />
     <Compile Include="Assets\Scripts\UI\CardView.cs" />
     <Compile Include="Assets\Scripts\Core\DiceTray.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleTypes.cs" />
@@ -155,6 +156,13 @@
     <Compile Include="Assets\Scripts\Battle\EnemyDiceMode.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\Arrow.cs" />
     <Compile Include="Assets\Scripts\Data\ClassRegistry.cs" />
+    <Compile Include="Assets\Scripts\ParallaxLayer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\Resources\Sprites\Weapon pack Free\Short important note to read.txt" />
+    <None Include="Assets\Resources\Sprites\RPG CHARACTERS\Credits.txt" />
+    <None Include="Assets\Resources\Sprites\RPG CHARACTERS\AUTHORS.txt" />
+    <None Include="Assets\Resources\Sprites\Creatures Pack Free\Short important note to read.txt" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

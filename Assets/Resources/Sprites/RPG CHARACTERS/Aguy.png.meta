@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: f40bbeb440cefaf46acfe61157f8cc07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6034146156410854520
+    second: Aguy_0
+  - first:
+      213: 6452977140871082561
+    second: Aguy_1
+  - first:
+      213: -3329579234425372087
+    second: Aguy_2
+  - first:
+      213: -8491807739271856809
+    second: Aguy_3
+  - first:
+      213: -6122402754039466661
+    second: Aguy_4
+  - first:
+      213: 5903818078927514963
+    second: Aguy_5
+  - first:
+      213: 2140039178177221481
+    second: Aguy_6
+  - first:
+      213: 3670277340313914878
+    second: Aguy_7
+  - first:
+      213: -5957749368475244390
+    second: Aguy_8
+  - first:
+      213: -5070978738565949050
+    second: Aguy_9
+  - first:
+      213: -5741993362056642870
+    second: Aguy_10
+  - first:
+      213: -4969660556099474370
+    second: Aguy_11
+  - first:
+      213: 7625272812664919083
+    second: Aguy_12
+  - first:
+      213: -8074590700453773763
+    second: Aguy_13
+  - first:
+      213: 8154500811034834873
+    second: Aguy_14
+  - first:
+      213: 2538642008243832290
+    second: Aguy_15
+  - first:
+      213: 5959701021251976005
+    second: Aguy_16
+  - first:
+      213: -1530867584851812373
+    second: Aguy_17
+  - first:
+      213: -4656345346472368353
+    second: Aguy_18
+  - first:
+      213: 954372363902799156
+    second: Aguy_19
+  - first:
+      213: -1506521970475596364
+    second: Aguy_20
+  - first:
+      213: -2260647752768670171
+    second: Aguy_21
+  - first:
+      213: -1335670155575744793
+    second: Aguy_22
+  - first:
+      213: 4198083467561486846
+    second: Aguy_23
+  - first:
+      213: 9139852042053940710
+    second: Aguy_24
+  - first:
+      213: 8301592478849650192
+    second: Aguy_25
+  - first:
+      213: -3732962768126619859
+    second: Aguy_26
+  - first:
+      213: 3413547136441994530
+    second: Aguy_27
+  - first:
+      213: -5783362090653963313
+    second: Aguy_28
+  - first:
+      213: -7842344792117012394
+    second: Aguy_29
+  - first:
+      213: -3218405889218355690
+    second: Aguy_30
+  - first:
+      213: 5544855743782899565
+    second: Aguy_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aguy_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 232
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c58af75f79db350800000000000000
+      internalID: 6034146156410854520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 231
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142365135849d8950800000000000000
+      internalID: 6452977140871082561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 231
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9420f80c355fac1d0800000000000000
+      internalID: -3329579234425372087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_3
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 231
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75db9c74ad9072a80800000000000000
+      internalID: -8491807739271856809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_4
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 232
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55ba91122bd80ba0800000000000000
+      internalID: -6122402754039466661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_5
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 231
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35de00553439ee150800000000000000
+      internalID: 5903818078927514963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 231
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9631cac4b42f2bd10800000000000000
+      internalID: 2140039178177221481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_7
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 231
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd83988bc17fe230800000000000000
+      internalID: 3670277340313914878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 155
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98a93fc382d15da0800000000000000
+      internalID: -5957749368475244390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_9
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 156
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689d73854b340a9b0800000000000000
+      internalID: -5070978738565949050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_10
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 156
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace76f7a5775050b0800000000000000
+      internalID: -5741993362056642870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_11
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 155
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cab6bfd08380bb0800000000000000
+      internalID: -4969660556099474370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_12
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 155
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b241652093962d960800000000000000
+      internalID: 7625272812664919083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 155
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eb7c8f98a41ff80800000000000000
+      internalID: -8074590700453773763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_14
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 155
+        width: 35
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7bd52884b9a2170800000000000000
+      internalID: 8154500811034834873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_15
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 155
+        width: 35
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e50249c4711b3320800000000000000
+      internalID: 2538642008243832290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_16
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 78
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bb143c08c15b250800000000000000
+      internalID: 5959701021251976005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_17
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 79
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef5fbeda0441cae0800000000000000
+      internalID: -1530867584851812373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_18
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 79
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17a8f7e396516fb0800000000000000
+      internalID: -4656345346472368353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_19
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 78
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d40e5cb9c9e3d00800000000000000
+      internalID: 954372363902799156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_20
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 78
+        width: 38
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b50b7fef32c71be0800000000000000
+      internalID: -1506521970475596364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_21
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 78
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52630f5a8d090a0e0800000000000000
+      internalID: -2260647752768670171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_22
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 78
+        width: 35
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e621d7f11fb67de0800000000000000
+      internalID: -1335670155575744793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_23
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 78
+        width: 35
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9417ddba6924a30800000000000000
+      internalID: 4198083467561486846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_24
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5f04ad10747de70800000000000000
+      internalID: 9139852042053940710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e43e3306e253370800000000000000
+      internalID: 8301592478849650192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fcd06f32ad13cc0800000000000000
+      internalID: -3732962768126619859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_27
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d4dabe80b5f5f20800000000000000
+      internalID: 3413547136441994530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_28
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb2c13f1de5dbfa0800000000000000
+      internalID: -5783362090653963313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_29
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6581bbb46f46a2390800000000000000
+      internalID: -7842344792117012394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_30
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 0
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e5d1645ece553d0800000000000000
+      internalID: -3218405889218355690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aguy_31
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fc6facbe843fc40800000000000000
+      internalID: 5544855743782899565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aguy_0: 6034146156410854520
+      Aguy_1: 6452977140871082561
+      Aguy_10: -5741993362056642870
+      Aguy_11: -4969660556099474370
+      Aguy_12: 7625272812664919083
+      Aguy_13: -8074590700453773763
+      Aguy_14: 8154500811034834873
+      Aguy_15: 2538642008243832290
+      Aguy_16: 5959701021251976005
+      Aguy_17: -1530867584851812373
+      Aguy_18: -4656345346472368353
+      Aguy_19: 954372363902799156
+      Aguy_2: -3329579234425372087
+      Aguy_20: -1506521970475596364
+      Aguy_21: -2260647752768670171
+      Aguy_22: -1335670155575744793
+      Aguy_23: 4198083467561486846
+      Aguy_24: 9139852042053940710
+      Aguy_25: 8301592478849650192
+      Aguy_26: -3732962768126619859
+      Aguy_27: 3413547136441994530
+      Aguy_28: -5783362090653963313
+      Aguy_29: -7842344792117012394
+      Aguy_3: -8491807739271856809
+      Aguy_30: -3218405889218355690
+      Aguy_31: 5544855743782899565
+      Aguy_4: -6122402754039466661
+      Aguy_5: 5903818078927514963
+      Aguy_6: 2140039178177221481
+      Aguy_7: 3670277340313914878
+      Aguy_8: -5957749368475244390
+      Aguy_9: -5070978738565949050
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

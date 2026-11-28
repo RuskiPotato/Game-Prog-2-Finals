@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -209,7 +209,11 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      8_Sprit_boss_1_0: -8431676168978514032
+      8_Sprit_boss_1_1: -7556005303070061
+      8_Sprit_boss_1_2: 7490354712742131008
+      8_Sprit_boss_1_3: -1483712777529627029
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

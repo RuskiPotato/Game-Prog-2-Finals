@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 86e0451ab3d745a46832f16a644423ce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3884238221135180098
+    second: DogWarrior_0
+  - first:
+      213: 8094226376351101865
+    second: DogWarrior_1
+  - first:
+      213: 8472649797239688722
+    second: DogWarrior_2
+  - first:
+      213: 7803358305254928125
+    second: DogWarrior_3
+  - first:
+      213: 7845573299669028741
+    second: DogWarrior_4
+  - first:
+      213: 4208785960011612566
+    second: DogWarrior_5
+  - first:
+      213: -5036332752734139527
+    second: DogWarrior_6
+  - first:
+      213: 2365177309518159646
+    second: DogWarrior_7
+  - first:
+      213: 8892853559002462531
+    second: DogWarrior_8
+  - first:
+      213: 8907467696419616234
+    second: DogWarrior_9
+  - first:
+      213: 3419535102725516961
+    second: DogWarrior_10
+  - first:
+      213: 7227133030679580290
+    second: DogWarrior_11
+  - first:
+      213: -2862531146826124234
+    second: DogWarrior_12
+  - first:
+      213: 3091595094337608060
+    second: DogWarrior_13
+  - first:
+      213: 7525613628519427465
+    second: DogWarrior_14
+  - first:
+      213: 4477951419754644380
+    second: DogWarrior_15
+  - first:
+      213: 3398737900229102331
+    second: DogWarrior_16
+  - first:
+      213: -4990483454481152864
+    second: DogWarrior_17
+  - first:
+      213: 5307496212684147578
+    second: DogWarrior_18
+  - first:
+      213: 2176186967666690235
+    second: DogWarrior_19
+  - first:
+      213: -451535892892116693
+    second: DogWarrior_20
+  - first:
+      213: -6000249896683678972
+    second: DogWarrior_21
+  - first:
+      213: 7994666263660403514
+    second: DogWarrior_22
+  - first:
+      213: -1490610933033245018
+    second: DogWarrior_23
+  - first:
+      213: 8301011237751039716
+    second: DogWarrior_24
+  - first:
+      213: -9218668842015284720
+    second: DogWarrior_25
+  - first:
+      213: -1303650190382251548
+    second: DogWarrior_26
+  - first:
+      213: -2201912417842527284
+    second: DogWarrior_27
+  - first:
+      213: -6411515488900331723
+    second: DogWarrior_28
+  - first:
+      213: -3439240902692941886
+    second: DogWarrior_29
+  - first:
+      213: 4028071670904369515
+    second: DogWarrior_30
+  - first:
+      213: -435756921569362868
+    second: DogWarrior_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DogWarrior_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 230
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241f1c1251697e530800000000000000
+      internalID: 3884238221135180098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 231
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a331061108745070800000000000000
+      internalID: 8094226376351101865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_2
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 231
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ec1ceb916e49570800000000000000
+      internalID: 8472649797239688722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_3
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 230
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe60dfd8091b4c60800000000000000
+      internalID: 7803358305254928125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_4
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 230
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fcf02395311ec60800000000000000
+      internalID: 7845573299669028741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_5
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 231
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691c422188c986a30800000000000000
+      internalID: 4208785960011612566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_6
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 231
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bcd968b0a5b1ab0800000000000000
+      internalID: -5036332752734139527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_7
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 230
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fd4a45b3cc2d020800000000000000
+      internalID: 2365177309518159646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 155
+        width: 40
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349f8ef0233c96b70800000000000000
+      internalID: 8892853559002462531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_9
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 156
+        width: 38
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5bb551daead9b70800000000000000
+      internalID: 8907467696419616234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_10
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 156
+        width: 40
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeeee6fe01a47f20800000000000000
+      internalID: 3419535102725516961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_11
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 155
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e062e433feb4460800000000000000
+      internalID: 7227133030679580290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_12
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 155
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634ffea961f3648d0800000000000000
+      internalID: -2862531146826124234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_13
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 155
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79555bbb5d87ea20800000000000000
+      internalID: 3091595094337608060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_14
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 155
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d2db409b9507860800000000000000
+      internalID: 7525613628519427465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_15
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 155
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c938eef4711e42e30800000000000000
+      internalID: 4477951419754644380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 78
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa00dbec1eba2f20800000000000000
+      internalID: 3398737900229102331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_17
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 79
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4cf262dbd3ebab0800000000000000
+      internalID: -4990483454481152864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_18
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 79
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b05c36fa308a940800000000000000
+      internalID: 5307496212684147578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_19
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 78
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb88b94648e533e10800000000000000
+      internalID: 2176186967666690235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 78
+        width: 43
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2993dc6f72dbb9f0800000000000000
+      internalID: -451535892892116693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_21
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 78
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40358987284dabca0800000000000000
+      internalID: -6000249896683678972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_22
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 78
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b1747fb92c2fe60800000000000000
+      internalID: 7994666263660403514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_23
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 78
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a66d360149405be0800000000000000
+      internalID: -1490610933033245018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e62da67dbd133370800000000000000
+      internalID: 8301011237751039716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_25
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012a7b1e785b01080800000000000000
+      internalID: -9218668842015284720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_26
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e145e21f0188ede0800000000000000
+      internalID: -1303650190382251548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_27
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc389fb725c3171e0800000000000000
+      internalID: -2201912417842527284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_28
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 2
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5374e2ce1a8b507a0800000000000000
+      internalID: -6411515488900331723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_29
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf4ef1fe9c5540d0800000000000000
+      internalID: -3439240902692941886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_30
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 0
+        width: 45
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61b112d7d596e730800000000000000
+      internalID: 4028071670904369515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogWarrior_31
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cb0797361e3f9f0800000000000000
+      internalID: -435756921569362868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DogWarrior_0: 3884238221135180098
+      DogWarrior_1: 8094226376351101865
+      DogWarrior_10: 3419535102725516961
+      DogWarrior_11: 7227133030679580290
+      DogWarrior_12: -2862531146826124234
+      DogWarrior_13: 3091595094337608060
+      DogWarrior_14: 7525613628519427465
+      DogWarrior_15: 4477951419754644380
+      DogWarrior_16: 3398737900229102331
+      DogWarrior_17: -4990483454481152864
+      DogWarrior_18: 5307496212684147578
+      DogWarrior_19: 2176186967666690235
+      DogWarrior_2: 8472649797239688722
+      DogWarrior_20: -451535892892116693
+      DogWarrior_21: -6000249896683678972
+      DogWarrior_22: 7994666263660403514
+      DogWarrior_23: -1490610933033245018
+      DogWarrior_24: 8301011237751039716
+      DogWarrior_25: -9218668842015284720
+      DogWarrior_26: -1303650190382251548
+      DogWarrior_27: -2201912417842527284
+      DogWarrior_28: -6411515488900331723
+      DogWarrior_29: -3439240902692941886
+      DogWarrior_3: 7803358305254928125
+      DogWarrior_30: 4028071670904369515
+      DogWarrior_31: -435756921569362868
+      DogWarrior_4: 7845573299669028741
+      DogWarrior_5: 4208785960011612566
+      DogWarrior_6: -5036332752734139527
+      DogWarrior_7: 2365177309518159646
+      DogWarrior_8: 8892853559002462531
+      DogWarrior_9: 8907467696419616234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

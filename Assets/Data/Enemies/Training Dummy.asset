@@ -22,3 +22,7 @@ MonoBehaviour:
   damageBonus: 0
   goldReward: 0
   attacks: 0
+  attackName: Attack
+  portrait: {fileID: -4319956433525477183, guid: 3fe2180bc568d8e45bc35d2f3fd1bd48, type: 3}
+  moves: []
+  passives: []
