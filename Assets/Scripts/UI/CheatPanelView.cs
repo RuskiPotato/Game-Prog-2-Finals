@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using DG.Tweening;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -14,6 +15,15 @@ public class CheatPanelView : MonoBehaviour {
     public Button closeButton;              
     public bool hideOpenButtonUntilUnlocked = true;
 
+    [Header("Slide animation")]
+    public RectTransform slideTarget;
+    [Min(0f)] public float openDuration = 0.35f;
+    [Min(0f)] public float closeDuration = 0.22f;
+    public Ease openEase = Ease.OutBack;
+    public Ease closeEase = Ease.InCubic;
+    public float hiddenMargin = 24f;
+    public bool useUnscaledTime = true;
+
     [Header("Hover")]
     public float hoverScale = 1.06f;
 
@@ -23,10 +33,27 @@ public class CheatPanelView : MonoBehaviour {
     readonly List<ICard> order = new List<ICard>();
     readonly Dictionary<ICard, CardView> views = new Dictionary<ICard, CardView>();
 
+    RectTransform slideRect;
+    Vector2 shownPos;
+    bool shownPosCaptured;
+    Tween slide;
+
     void Awake() {
         if (openButton != null) openButton.onClick.AddListener(Toggle);
         if (closeButton != null) closeButton.onClick.AddListener(Close);
-        SetPanel(false);
+        CaptureShownPos();
+        IsOpen = false;
+        HideImmediate();
+    }
+
+    void OnDestroy() { slide?.Kill(); }
+
+    void CaptureShownPos() {
+        if (shownPosCaptured) return;
+        slideRect = slideTarget != null ? slideTarget : (panel != null ? panel.GetComponent<RectTransform>() : null);
+        if (slideRect == null) return;
+        shownPos = slideRect.anchoredPosition;
+        shownPosCaptured = true;
     }
 
 
@@ -54,8 +81,7 @@ public class CheatPanelView : MonoBehaviour {
         views.Clear();
     }
 
-    // Shows only unlocked cheats, dims the ones you can't play right now,
-    // and closes the panel as soon as it is no longer the player's turn to act.
+
     public void Refresh(BattleContext ctx) {
         bool anyUnlocked = false;
         foreach (var card in order) {
@@ -74,12 +100,53 @@ public class CheatPanelView : MonoBehaviour {
         if (!ctx.CanAct && IsOpen) Close();
     }
 
-    public void Open() { if (!IsOpen) SetPanel(true); }
-    public void Close() { if (IsOpen) SetPanel(false); }
+    public void Open() { if (!IsOpen) { IsOpen = true; Show(); } }
+    public void Close() { if (IsOpen) { IsOpen = false; Hide(); } }
     public void Toggle() { if (IsOpen) Close(); else Open(); }
 
-    void SetPanel(bool on) {
-        IsOpen = on;
-        if (panel != null) panel.SetActive(on);
+    float HiddenDistance() {
+        float distance = slideRect.rect.height;
+        var canvas = slideRect.GetComponentInParent<Canvas>();
+        var root = canvas != null ? canvas.rootCanvas.transform as RectTransform : null;
+        if (root != null) {
+            var panelCorners = new Vector3[4];
+            var rootCorners = new Vector3[4];
+            slideRect.GetWorldCorners(panelCorners);
+            root.GetWorldCorners(rootCorners);
+            float scale = Mathf.Max(0.0001f, slideRect.lossyScale.y);
+            distance = Mathf.Max(distance, (panelCorners[1].y - rootCorners[0].y) / scale);   // [1] = top-left, [0] = bottom-left
+        }
+        return distance + hiddenMargin;
+    }
+
+    void Show() {
+        if (panel == null) return;
+        CaptureShownPos();
+        slide?.Kill();
+        bool wasVisible = panel.activeSelf;
+        panel.SetActive(true);
+        if (slideRect == null || openDuration <= 0f) return;
+
+        if (!wasVisible) {
+            slideRect.anchoredPosition = shownPos;
+            UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(slideRect);
+            slideRect.anchoredPosition = shownPos + Vector2.down * HiddenDistance();
+        }
+        slide = DOTween.To(() => slideRect.anchoredPosition, v => slideRect.anchoredPosition = v, shownPos, openDuration)
+            .SetEase(openEase).SetUpdate(useUnscaledTime).SetLink(panel);
+    }
+
+    void Hide() {
+        if (panel == null) return;
+        slide?.Kill();
+        if (slideRect == null || closeDuration <= 0f || !panel.activeInHierarchy) { HideImmediate(); return; }
+        slide = DOTween.To(() => slideRect.anchoredPosition, v => slideRect.anchoredPosition = v, shownPos + Vector2.down * HiddenDistance(), closeDuration)
+            .SetEase(closeEase).SetUpdate(useUnscaledTime).SetLink(panel).OnComplete(HideImmediate);
+    }
+
+    void HideImmediate() {
+        slide?.Kill();
+        if (slideRect != null && shownPosCaptured) slideRect.anchoredPosition = shownPos;
+        if (panel != null) panel.SetActive(false);
     }
 }

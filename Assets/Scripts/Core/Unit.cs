@@ -48,6 +48,12 @@ public abstract class Unit : IDamageable {
         return dmg;
     }
 
+    // Puts HP and shield back (Flashback undoing a hit).
+    public void RestoreHp(int hp, int shield) {
+        Hp = Mathf.Clamp(hp, 0, MaxHp);
+        Shield = Mathf.Max(0, shield);
+    }
+
     public void AddShield(int amount) => Shield += Mathf.Max(0, amount);
     public virtual void Heal(int amount) => Hp = Mathf.Min(MaxHp, Hp + Mathf.Max(0, amount));
     public void FullHeal() => Hp = MaxHp;

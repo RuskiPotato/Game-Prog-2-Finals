@@ -2,12 +2,20 @@ using UnityEngine;
 
 // Runtime wrapper around an EnemyData asset.
 public class EnemyUnit : Unit {
-    public EnemyData Data { get; }
+    public EnemyData Data { get; private set; }
     public EnemyMoveData CurrentMove { get; private set; }
 
     public EnemyUnit(EnemyData data, float hpScale = 1f) {
         Data = data;
         MaxHp = Hp = hpScale == 1f ? data.hp : Mathf.Max(1, Mathf.RoundToInt(data.hp * hpScale));
+    }
+
+    // Reset Encounter: become a different enemy at full HP, in place, so every reference to this unit stays valid.
+    public void Reload(EnemyData data, float hpScale = 1f) {
+        Data = data;
+        MaxHp = Hp = hpScale == 1f ? data.hp : Mathf.Max(1, Mathf.RoundToInt(data.hp * hpScale));
+        ClearBattleState();
+        CurrentMove = null;
     }
 
     public override string DisplayName => Data.displayName;

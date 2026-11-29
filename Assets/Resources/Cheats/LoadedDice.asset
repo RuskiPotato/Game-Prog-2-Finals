@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef578355e7f119c4d9d79514b82c5372, type: 3}
   m_Name: LoadedDice
   m_EditorClassIdentifier: 
-  art: {fileID: 8288426215254106694, guid: 01d9c600789c6d4428c4d89866f1304c, type: 3}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: loaded_dice
   displayName: Loaded Dice
   description: Remove 2 Malice dice before a roll, or cancel a miss and reroll once.
   audacityCost: 1
   needsSuspicionCheck: 1
+  unlockAtAct: 0
   diceRemoved: 2

@@ -248,6 +248,7 @@ public class EnemyTurnHandler : ITurnHandler
 
         ctx.Defending = false;
 
+        ctx.RecordEnemyHit(hero);          // so Flashback can put the hit back
         // Preserve statuses and shields.
         dmg = hero.ReceiveHit(dmg);
 

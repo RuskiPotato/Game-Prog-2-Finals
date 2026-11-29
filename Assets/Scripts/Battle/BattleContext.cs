@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 
 // Shared state for one fight, and the ICheatHost that cheats act on.
-public class BattleContext : ICheatHost
+public class BattleContext : IBattleCheatHost
 {
     public GameManager Game { get; }
     public IBattleView View { get; }
@@ -13,7 +13,7 @@ public class BattleContext : ICheatHost
     public HeroUnit Hero => activeHero;
     // The hero the enemy has picked for this round. Null means "whoever is active" (solo play).
     public HeroUnit Target { get; private set; }
-    public EnemyUnit Enemy { get; }
+    public EnemyUnit Enemy { get; private set; }
 
     public BattleState State;
     public int Round;
@@ -62,6 +62,9 @@ public class BattleContext : ICheatHost
     public bool EnemyClashRollPrepared;
 
     public int RemovedMaliceDice { get; private set; }
+    public bool LoadedDiceUsed { get; private set; }
+    public bool GaslightArmed { get; private set; }
+    public bool BriberyUsed { get; private set; }       // once per fight, so it is not cleared each turn
     public bool SleightArmed { get; private set; }
 
     public event Action Changed;
@@ -164,6 +167,8 @@ public class BattleContext : ICheatHost
     public void ResetTurnModifiers()
     {
         RemovedMaliceDice = 0;
+        LoadedDiceUsed = false;
+        GaslightArmed = false;
 
         CardRollModifier = 0;
         CardBonusDice = 0;
@@ -263,8 +268,71 @@ public class BattleContext : ICheatHost
     // ICheatHost
     public void RemoveMaliceDice(int count)
     {
-        RemovedMaliceDice = count;
+        RemovedMaliceDice += count;      // adds, so Gaslight and Loaded Dice stack
+        LoadedDiceUsed = true;
         Changed?.Invoke();
+    }
+
+    // ---- IBattleCheatHost ----
+    public void ArmGaslight(int diceRemoved)
+    {
+        RemovedMaliceDice += diceRemoved;
+        GaslightArmed = true;
+        Changed?.Invoke();
+    }
+
+    public void MarkBriberyUsed() => BriberyUsed = true;
+
+    // Flashback: remember the hero's HP and shield just before each hit the enemy lands.
+    sealed class HitSnapshot
+    {
+        public HeroUnit Hero; public int Hp, Shield; public bool WasDead;
+    }
+    HitSnapshot lastHit;
+
+    public void RecordEnemyHit(HeroUnit hero)
+    {
+        lastHit = hero == null ? null : new HitSnapshot { Hero = hero, Hp = hero.Hp, Shield = hero.Shield, WasDead = hero.IsDead };
+    }
+
+    bool InRun => Game.Run != null && Game.Progress.Phase == GamePhase.Normal;
+    public int SavestatesLeft => Game.Run != null ? Game.Run.Savestates : 0;
+    public bool CanRewindLastHit => InRun && lastHit != null && SavestatesLeft > 0;
+
+    public bool RewindLastEnemyHit()
+    {
+        if (!CanRewindLastHit || !Game.Run.TrySpendSavestate()) return false;
+        var snap = lastHit;
+        lastHit = null;                                  // one rewind per hit
+        bool wasKnockedOut = snap.Hero.IsDead && !snap.WasDead;
+        snap.Hero.RestoreHp(snap.Hp, snap.Shield);
+        if (wasKnockedOut) Fate.AddFate(-Fate.HeroKODelta);      // the KO never happened, so take its Fate swing back
+        Log($"Flashback! {snap.Hero.DisplayName} is back to {snap.Hero.Hp} HP. The last hit never happened.");
+        Changed?.Invoke();
+        return true;
+    }
+
+    public int ResetsUsedThisAct => Game.Run != null ? Game.Run.ResetsUsed : 0;
+    public bool CanResetEncounter =>
+        InRun && Game.Run.Current != null && Game.Run.Current.type != NodeType.Boss
+        && EncounterSelector.PickDifferent(Game, Enemy.Data) != null;
+
+    public bool RerollEncounter()
+    {
+        if (!CanResetEncounter) return false;
+        var data = EncounterSelector.PickDifferent(Game, Enemy.Data);
+        string old = Enemy.DisplayName;
+        Enemy.Reload(data, PartyBalance.EnemyHpScale(Game, Party.Count));
+        Enemy.ChooseMove();
+        EnemyMoveRunner.OnRoundStart(this);
+        EnemyClashRollPrepared = false;
+        EnemyClashDice = null;
+        EnemyClashKeptIndex = -1;
+        Game.Run.ResetsUsed++;
+        lastHit = null;
+        Log($"Encounter reset! {old} is gone. {Enemy.DisplayName} takes its place.");
+        Changed?.Invoke();
+        return true;
     }
 
     public void ArmSleightOfHand()

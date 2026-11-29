@@ -7,6 +7,8 @@ public abstract class CheatData : CardData, ICheat {
     [TextArea] public string description;
     public int audacityCost = 1;
     public bool needsSuspicionCheck = true;
+    [Tooltip("When this cheat unlocks, counting Acts from 1. 0 or 1 = not act-gated (the early cheats are unlocked by GameManager.FirstUnlocks). 2 = when Act 2 begins, 3 = when Act 3 begins.")]
+    public int unlockAtAct = 0;
 
     // ICard (via CardData) and ICheat share these
     public override string Id => id;

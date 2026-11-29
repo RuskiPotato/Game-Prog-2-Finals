@@ -9,6 +9,9 @@ public class LoadedDiceCheat : CheatData {
         description = "Remove 2 Malice dice before a roll, or cancel a miss and reroll once.";
     }
 
-    public override bool CanUse(ICheatHost host) => host.RemovedMaliceDice == 0;
+    public override bool CanUse(ICheatHost host) {
+        var battle = host as IBattleCheatHost;
+        return battle != null ? !battle.LoadedDiceUsed : host.RemovedMaliceDice == 0;   // Dice Lab has no battle host
+    }
     public override void Apply(ICheatHost host) => host.RemoveMaliceDice(diceRemoved);
 }

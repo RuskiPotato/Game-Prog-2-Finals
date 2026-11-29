@@ -272,6 +272,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec536a8f443bdc94aa1b38583d00c945, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  button: {fileID: 0}
-  label: {fileID: 0}
+  button: {fileID: 4885173134524295944}
+  label: {fileID: 9026799966901535714}
   detail: {fileID: 0}

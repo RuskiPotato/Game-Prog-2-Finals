@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe697de527f5d6d42a922d31978c01a9, type: 3}
   m_Name: BargainWithFate
   m_EditorClassIdentifier: 
-  art: {fileID: 8288426215254106694, guid: ee3df0d84caa4b14e8517c4370804dc0, type: 3}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: bargain_fate
   displayName: Bargain with Fate
   description: Pay gold to reset Fate to 0.
   audacityCost: 0
   needsSuspicionCheck: 0
+  unlockAtAct: 0

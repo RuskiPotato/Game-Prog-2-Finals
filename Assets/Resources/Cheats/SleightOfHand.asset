@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f8d499eaaf19c9438008a248673b33e, type: 3}
   m_Name: SleightOfHand
   m_EditorClassIdentifier: 
-  art: {fileID: 2960402581040015946, guid: a15b0c8f2086bf64693f675e9836a542, type: 3}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: sleight_of_hand
   displayName: Sleight of Hand
   description: Roll twice and keep the better result.
   audacityCost: 2
   needsSuspicionCheck: 1
+  unlockAtAct: 0

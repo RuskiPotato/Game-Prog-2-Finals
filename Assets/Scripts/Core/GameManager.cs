@@ -60,7 +60,12 @@ public class GameManager : Singleton<GameManager> {
     }
 
     public void EnterAct(int act) {
-        if (act == 1) foreach (var id in ActTwoUnlocks) Progress.Unlock(id);
+        // Each cheat asset says which Act unlocks it (CheatData.unlockAtAct, 1-based). Without a registry, fall back to the Act 2 list.
+        var registry = Config != null ? Config.cheats : null;
+        if (registry != null) {
+            foreach (var cheat in registry.cheats)
+                if (cheat != null && cheat.unlockAtAct >= 2 && cheat.unlockAtAct <= act + 1) Progress.Unlock(cheat.id);
+        } else if (act == 1) foreach (var id in ActTwoUnlocks) Progress.Unlock(id);
         Fate.Suspicion = 0;
         Fate.Notify();
     }

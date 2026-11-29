@@ -10,6 +10,7 @@ public class RunState
     public readonly List<CombatCardData> Deck = new List<CombatCardData>();   // the run's combat-card deck (grows with loot/shop)
     public ShopStock Shop;                                                    // current shop's stock (null when not in a shop)
     public List<CombatCardData> PendingReward;                                // loot waiting to be picked on the map
+    public int ResetsUsed;                                                    // Reset Encounter uses this act
     public bool RetryPending;                                                 // a Table Wipe is waiting for a Savestate decision
     public string SelectedNodeId { get; private set; }
 
@@ -66,7 +67,7 @@ public class RunState
         if (node.type == NodeType.Boss)
         {
             int nextAct = node.act + 1;
-            if (Map.Exists(n => n.act == nextAct)) CurrentAct = nextAct;
+            if (Map.Exists(n => n.act == nextAct)) { CurrentAct = nextAct; ResetsUsed = 0; }
         }
 
         SelectedNodeId = null;

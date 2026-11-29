@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      125px-CardLowatNightHighatDayArt_0: -8426899603124887312
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
