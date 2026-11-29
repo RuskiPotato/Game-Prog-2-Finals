@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperboardGod_FoldReality
   m_EditorClassIdentifier: 
-  moveName: 'Fold Reality'
+  moveName: Fold Space
   art: {fileID: 0}
-  description: 'Folds the space between you in half.'
+  description: Folds the space between you in half.
   moveType: 1
   selectionWeight: 1
   damageDie: 4

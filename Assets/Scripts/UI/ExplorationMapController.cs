@@ -42,6 +42,24 @@ public class ExplorationMapController : MonoBehaviour
     public ChoicePanel choicePanel;
     public TMP_Text savestateText, deckText;
 
+    [Header("Node Tokens (leave a slot empty to fall back to the plain button for that type)")]
+    public Sprite fightToken;
+    public Sprite eliteToken;
+    public Sprite shopToken;
+    public Sprite snackToken;
+    public Sprite eventToken;
+    public Sprite bossToken;
+    [Tooltip("Use a whole multiple of the sprite size (64 or 128) to keep pixel art crisp.")]
+    public float tokenSize = 64f;
+    public float selectedScale = 1.2f;
+    public bool showLabelsWithTokens = false;
+    public Color tokenAvailable = new Color(0.88f, 0.88f, 0.82f, 1f);
+    public Color tokenSelected = Color.white;
+    public Color tokenVisited = new Color(0.45f, 0.5f, 0.45f, 0.7f);
+    public Color tokenLocked = new Color(0.30f, 0.30f, 0.30f, 0.75f);
+    [Tooltip("Optional. Shows the selected node's token in the details panel.")]
+    public Image nodeIcon;
+
     GameManager gm;
     CampaignConfig cfg;
     MapNode selected;
@@ -190,7 +208,19 @@ public class ExplorationMapController : MonoBehaviour
             rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
             rt.pivot = new Vector2(0.5f, 0.5f);
             rt.anchoredPosition = nodePositions[node.id];
-            rt.sizeDelta = new Vector2(nodeWidth, nodeHeight);
+            Sprite token = TokenFor(node.type);
+            rt.sizeDelta = token != null ? new Vector2(tokenSize, tokenSize) : new Vector2(nodeWidth, nodeHeight);
+            if (token != null)
+            {
+                Image tokenImage = button.targetGraphic as Image;
+                if (tokenImage == null) tokenImage = button.GetComponent<Image>();
+                if (tokenImage != null)
+                {
+                    tokenImage.sprite = token;
+                    tokenImage.type = Image.Type.Simple;
+                    tokenImage.preserveAspect = true;
+                }
+            }
 
             TMP_Text label = button.GetComponentInChildren<TMP_Text>(true);
             if (label)
@@ -200,6 +230,7 @@ public class ExplorationMapController : MonoBehaviour
                 label.alignment = TextAlignmentOptions.Center;
                 label.textWrappingMode = TMPro.TextWrappingModes.NoWrap;
                 label.fontSize = Mathf.Min(label.fontSize, 22f);
+                if (token != null && !showLabelsWithTokens) label.gameObject.SetActive(false);
             }
 
             MapNode captured = node;
@@ -216,6 +247,7 @@ public class ExplorationMapController : MonoBehaviour
 
         selected = node;
         if (nodeTitleText) nodeTitleText.text = $"ACT {node.act + 1}  /  {NodeLabel(node)}";
+        if (nodeIcon) { nodeIcon.sprite = TokenFor(node.type); nodeIcon.enabled = nodeIcon.sprite != null; }
         if (nodeDescriptionText) nodeDescriptionText.text = Description(node);
         if (actionButtonText) actionButtonText.text = ActionLabel(node);
         if (actionButton) actionButton.interactable = true;
@@ -230,14 +262,17 @@ public class ExplorationMapController : MonoBehaviour
             if (!nodeButtons.TryGetValue(node.id, out Button button) || button == null) continue;
 
             button.interactable = node.unlocked && !node.visited;
+            bool hasToken = TokenFor(node.type) != null;
+            bool isSelected = selected != null && selected.id == node.id;
+            button.transform.localScale = Vector3.one * (hasToken && isSelected ? selectedScale : 1f);
             Image image = button.targetGraphic as Image;
             if (image == null) image = button.GetComponent<Image>();
             if (image != null)
             {
-                if (node.visited) image.color = visitedColor;
-                else if (selected != null && selected.id == node.id) image.color = selectedColor;
-                else if (node.unlocked) image.color = availableColor;
-                else image.color = lockedColor;
+                if (node.visited) image.color = hasToken ? tokenVisited : visitedColor;
+                else if (selected != null && selected.id == node.id) image.color = hasToken ? tokenSelected : selectedColor;
+                else if (node.unlocked) image.color = hasToken ? tokenAvailable : availableColor;
+                else image.color = hasToken ? tokenLocked : lockedColor;
             }
 
             TMP_Text label = button.GetComponentInChildren<TMP_Text>(true);
@@ -285,7 +320,7 @@ public class ExplorationMapController : MonoBehaviour
         choicePanel.Show("Table Wipe", "Destiny wins this round. Rewind?", new List<ChoiceOption> {
             new ChoiceOption($"Use a Savestate ({run.Savestates} left)",
                 gm.SoloMode ? "Retry this node at full HP" : $"Retry at full HP, -{cfg.retryMoraleLoss} Morale",
-                () => { RetryLogic.Retry(cfg, run, gm.Fate, gm.Hero); gm.LoadScene("Battle"); }),
+                () => { RetryLogic.Retry(cfg, run, gm.Fate, gm.Party); gm.LoadScene("Battle"); }),
             new ChoiceOption("Give up the run", "", () => gm.LoadScene("MainMenu"))
         });
     }
@@ -398,7 +433,22 @@ public class ExplorationMapController : MonoBehaviour
 
         if (actionButton) actionButton.interactable = selected != null && selected.unlocked && !selected.visited;
         if (nodeTitleText) nodeTitleText.text = "SELECT A DESTINATION";
+        if (nodeIcon) nodeIcon.enabled = false;
         if (nodeDescriptionText) nodeDescriptionText.text = "Choose one of the highlighted connected nodes to continue your journey.";
+    }
+
+    Sprite TokenFor(NodeType type)
+    {
+        switch (type)
+        {
+            case NodeType.Fight: return fightToken;
+            case NodeType.Elite: return eliteToken;
+            case NodeType.Shop: return shopToken;
+            case NodeType.SnackBreak: return snackToken;
+            case NodeType.RulesDispute: return eventToken;
+            case NodeType.Boss: return bossToken;
+            default: return null;
+        }
     }
 
     void ClearMap()

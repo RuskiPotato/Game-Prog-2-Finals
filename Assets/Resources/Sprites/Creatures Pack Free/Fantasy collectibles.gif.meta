@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Fantasy collectibles_0: 6206296046754341404
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

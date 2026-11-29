@@ -5,7 +5,10 @@ public class EnemyUnit : Unit {
     public EnemyData Data { get; }
     public EnemyMoveData CurrentMove { get; private set; }
 
-    public EnemyUnit(EnemyData data) { Data = data; MaxHp = Hp = data.hp; }
+    public EnemyUnit(EnemyData data, float hpScale = 1f) {
+        Data = data;
+        MaxHp = Hp = hpScale == 1f ? data.hp : Mathf.Max(1, Mathf.RoundToInt(data.hp * hpScale));
+    }
 
     public override string DisplayName => Data.displayName;
     public override int BaseAgi => Data.agi;

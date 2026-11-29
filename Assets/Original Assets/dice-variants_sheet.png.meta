@@ -209,7 +209,11 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      dice-variants_sheet_0: -9178739946733978245
+      dice-variants_sheet_1: 2511180589419855428
+      dice-variants_sheet_2: -1632275449544752574
+      dice-variants_sheet_3: -5974461781627420494
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

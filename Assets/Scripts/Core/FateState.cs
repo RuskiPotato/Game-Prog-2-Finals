@@ -59,6 +59,24 @@ public class FateState
     public int CheatCostBump =>
         (!SoloMode && Morale < 30) ? 1 : 0;
 
+    // Party mode: several heroes roll each round, so roll-driven Fate changes are scaled down (with a carry so +3 never rounds to 0).
+    float rollRampScale = 1f, rollCarry;
+    public float RollRampScale => rollRampScale;
+
+    // partyRamp = how fast Fate climbs per round compared with solo play (0.35 = 35%), whatever the party size.
+    public void ConfigureRollRamp(float partyRamp, int heroCount) {
+        rollCarry = 0f;
+        rollRampScale = heroCount <= 1 ? 1f : Mathf.Clamp(partyRamp, 0.05f, 1f) / heroCount;
+    }
+
+    int ScaleRollDelta(int delta) {
+        if (rollRampScale >= 1f || delta == 0) return delta;
+        float v = delta * rollRampScale + rollCarry;
+        int whole = (int)v;                       // truncates toward zero, so losses and gains scale the same way
+        rollCarry = v - whole;
+        return whole;
+    }
+
     public void AddFate(int d)
     {
         if (FateLocked) return;
@@ -87,11 +105,11 @@ public class FateState
     public void ApplyRollOutcome(bool success, int margin, bool fumble)
     {
         if (fumble)
-            AddFate(FumbleDelta);
+            AddFate(ScaleRollDelta(FumbleDelta));
         else if (!success)
-            AddFate(FailDelta);
+            AddFate(ScaleRollDelta(FailDelta));
         else
-            AddFate(margin >= 10 ? LargeSuccessDelta : SuccessDelta);
+            AddFate(ScaleRollDelta(margin >= 10 ? LargeSuccessDelta : SuccessDelta));
     }
 
     // New roll-tier outcome method.
@@ -100,16 +118,16 @@ public class FateState
         switch (band)
         {
             case RollBand.Miss:
-                AddFate(FailDelta);
+                AddFate(ScaleRollDelta(FailDelta));
                 break;
 
             case RollBand.Glancing:
             case RollBand.Standard:
-                AddFate(SuccessDelta);
+                AddFate(ScaleRollDelta(SuccessDelta));
                 break;
 
             case RollBand.Crushing:
-                AddFate(LargeSuccessDelta);
+                AddFate(ScaleRollDelta(LargeSuccessDelta));
                 break;
         }
     }

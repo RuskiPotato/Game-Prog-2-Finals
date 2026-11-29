@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      125px-CardFocusedStrikesArt_0: -1148946991472476036
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

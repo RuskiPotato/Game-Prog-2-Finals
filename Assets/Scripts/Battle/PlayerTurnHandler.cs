@@ -5,11 +5,13 @@ public class PlayerTurnHandler : ITurnHandler {
     readonly BattleInput input;
     readonly HeroAttackResolver attack;
     readonly CardDeck deck;
+    readonly HeroUnit hero;          // whose turn this handler runs (null = whoever is active, for single-hero tests)
 
-    public PlayerTurnHandler(BattleInput input, HeroAttackResolver attack, CardDeck deck) {
+    public PlayerTurnHandler(BattleInput input, HeroAttackResolver attack, CardDeck deck, HeroUnit hero = null) {
         this.input = input;
         this.attack = attack;
         this.deck = deck;
+        this.hero = hero;
     }
 
     // Art of the permanent Attack / Defend card (the ones listed in GameConfig.hand).
@@ -26,6 +28,7 @@ public class PlayerTurnHandler : ITurnHandler {
 
     public IEnumerator Run(BattleContext ctx) {
         ctx.State = BattleState.HeroTurn;
+        if (hero != null) ctx.SetActiveHero(hero);
         ctx.ResetTurnModifiers();
         input.ChosenAction = PlayerAction.None;
         input.ChosenCombatCard = null;
@@ -36,7 +39,7 @@ public class PlayerTurnHandler : ITurnHandler {
         ctx.ChosenCardArt = null;
         ctx.HeroLanded = false;
         ctx.CanAct = true;
-        ctx.Log("Your turn.");
+        ctx.Log(ctx.Party.IsParty ? $"{ctx.Hero.DisplayName}'s turn." : "Your turn.");
         ctx.RaiseChanged();
 
         yield return new WaitUntil(() => input.ChosenAction != PlayerAction.None);
@@ -73,6 +76,7 @@ public class PlayerTurnHandler : ITurnHandler {
             if (input.ChosenCombatCard.Data.exhaustOnPlay) deck.Exhaust(input.ChosenCombatCard);
             else deck.Play(input.ChosenCombatCard);
         }
+        ctx.CommitHeroTurn(ctx.Hero);     // the enemy resolves its attack on the target after every hero has acted
         ctx.RaiseChanged();
     }
 }

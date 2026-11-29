@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      125px-CardThrustArt_0: 8784835191402790122
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

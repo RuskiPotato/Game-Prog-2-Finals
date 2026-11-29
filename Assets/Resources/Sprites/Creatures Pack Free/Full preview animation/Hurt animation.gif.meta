@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Hurt animation_0: -5801040238697870890
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

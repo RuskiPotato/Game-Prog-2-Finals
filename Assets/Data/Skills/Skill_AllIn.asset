@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cc018009c1451a418d427916d0f4b9f, type: 3}
   m_Name: Skill_AllIn
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -8426899603124887312, guid: f17a15de9f9cb1b42a21ca75e2ca1696, type: 3}
   id: all_in
   displayName: All In
-  description: 'Spend it all on one huge swing. Double damage, but the roll is harder (-3).
+  description: 'Spend it all on one huge swing. Double damage, but the roll is harder
+    (-3).
 
-(Design: also spends all Gall. Needs code.)'
+    (Design: also spends all Gall. Needs code.)'
   cooldown: 3
   kind: 0
   hits: 1

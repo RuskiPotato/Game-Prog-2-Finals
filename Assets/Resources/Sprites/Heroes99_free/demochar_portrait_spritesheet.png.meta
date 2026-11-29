@@ -484,7 +484,22 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      demochar_portrait_spritesheet_0: 5321333834735399546
+      demochar_portrait_spritesheet_1: -3451639029109450899
+      demochar_portrait_spritesheet_10: 2532707133686505237
+      demochar_portrait_spritesheet_11: -8165040571097752218
+      demochar_portrait_spritesheet_12: -8117450124982811816
+      demochar_portrait_spritesheet_13: -6147055533296311568
+      demochar_portrait_spritesheet_14: 1216236985647564009
+      demochar_portrait_spritesheet_2: -490291662462096102
+      demochar_portrait_spritesheet_3: 6062189292395370122
+      demochar_portrait_spritesheet_4: 6883506279413085612
+      demochar_portrait_spritesheet_5: -6353893460485400162
+      demochar_portrait_spritesheet_6: 7052614522262052960
+      demochar_portrait_spritesheet_7: 1101235725969069174
+      demochar_portrait_spritesheet_8: 7573710570292453098
+      demochar_portrait_spritesheet_9: -3190692888919634628
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

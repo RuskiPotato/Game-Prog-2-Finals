@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Gambler
   displayName: Gambler
-  description: 'Damage that grows from failure.'
-  portrait: {fileID: 0}
+  description: The House Always Wins.
+  portrait: {fileID: -4800415805732847163, guid: 70924c2fb2e276144a12e1650d9ab085, type: 3}
   baseStats:
     hp: 32
     str: 4

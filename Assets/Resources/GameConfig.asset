@@ -32,6 +32,9 @@ MonoBehaviour:
   fights:
   - {fileID: 11400000, guid: 0751932315cdce74784cbe87b22d23dc, type: 2}
   - {fileID: 11400000, guid: 3170b500668fcf0489d99ca4ac243555, type: 2}
+  - {fileID: 11400000, guid: 68c8290b7c31b9e44b4d7bbca6e949d6, type: 2}
+  - {fileID: 11400000, guid: 3170b500668fcf0489d99ca4ac243555, type: 2}
+  - {fileID: 11400000, guid: 3170b500668fcf0489d99ca4ac243555, type: 2}
   elites:
   - {fileID: 11400000, guid: 14ed76594098e2f4a87bb45f8e80c919, type: 2}
   bosses:

@@ -44,6 +44,13 @@ public class BattleInput {
         CheatRequested?.Invoke(cheat);
     }
 
+    // Click an ally to aim the next Ally-targeted skill at them (before choosing the skill).
+    public void SelectAlly(HeroUnit hero) {
+        if (hero == null || hero.IsDead || !ctx.CanAct) return;
+        ctx.AllyTarget = hero;
+        ctx.RaiseChanged();
+    }
+
     public void PressAccept() { if (AcceptingReaction) ChosenReaction = Reaction.Accept; }
     public void PressReroll() { if (AcceptingReaction) ChosenReaction = Reaction.Reroll; }
     public void PressContinue() { ContinuePressed = true; }

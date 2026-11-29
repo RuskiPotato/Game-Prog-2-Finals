@@ -80,6 +80,7 @@
     <Compile Include="Assets\Scripts\Campaign\NodeEventLogic.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleHud.Legacy.cs" />
     <Compile Include="Assets\Scripts\Battle\ITurnHandler.cs" />
+    <Compile Include="Assets\Scripts\Tests\PartyTests.cs" />
     <Compile Include="Assets\Scripts\Core\ICard.cs" />
     <Compile Include="Assets\Scripts\Core\FateState.cs" />
     <Compile Include="Assets\Scripts\Core\ProgressState.cs" />
@@ -94,7 +95,6 @@
     <Compile Include="Assets\Scripts\Core\Unit.cs" />
     <Compile Include="Assets\Scripts\Data\BargainCheat.cs" />
     <Compile Include="Assets\Scripts\Core\CheatRunner.cs" />
-    <Compile Include="Assets\Week10\Tween.cs" />
     <Compile Include="Assets\pg\Tests\EditMode\OddsTests.cs" />
     <Compile Include="Assets\Scripts\Battle\SuspicionTier.cs" />
     <Compile Include="Assets\Scripts\UI\DiceLabController.cs" />
@@ -118,6 +118,7 @@
     <Compile Include="Assets\Scripts\UI\DiamondMeter.cs" />
     <Compile Include="Assets\Scripts\Battle\IBattleView.cs" />
     <Compile Include="Assets\Scripts\UI\HandView.cs" />
+    <Compile Include="Assets\Scripts\Battle\EnemyTargeting.cs" />
     <Compile Include="Assets\Scripts\Data\EnemyUnit.cs" />
     <Compile Include="Assets\Scripts\UI\ExplorationMapController.cs" />
     <Compile Include="Assets\Scripts\Battle\EncounterOutcome.cs" />
@@ -132,7 +133,6 @@
     <Compile Include="Assets\Scripts\Battle\EncounterSelector.cs" />
     <Compile Include="Assets\Scripts\Battle\RoundFlow.cs" />
     <Compile Include="Assets\Scripts\Core\CardDeck.cs" />
-    <Compile Include="Assets\Week10\Week10PauseMenuController.cs" />
     <Compile Include="Assets\Scripts\Core\ICheat.cs" />
     <Compile Include="Assets\Scripts\UI\SceneButton.cs" />
     <Compile Include="Assets\pg\Tests\EditMode\BalanceTests.cs" />
@@ -155,6 +155,7 @@
     <Compile Include="Assets\Scripts\Core\StatusTracker.cs" />
     <Compile Include="Assets\Scripts\Core\GameManager.cs" />
     <Compile Include="Assets\Scripts\Campaign\ShopLogic.cs" />
+    <Compile Include="Assets\Scripts\Core\PartyState.cs" />
     <Compile Include="Assets\Scripts\Core\Singleton.cs" />
     <Compile Include="Assets\Scripts\Core\EnemyFakeRoll.cs" />
     <Compile Include="Assets\Scripts\Data\EnemyData.cs" />

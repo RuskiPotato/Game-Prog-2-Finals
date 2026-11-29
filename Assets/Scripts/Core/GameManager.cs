@@ -9,7 +9,12 @@ public class GameManager : Singleton<GameManager> {
     public CampaignConfig Campaign { get; private set; }
     public FateState Fate;
     public ProgressState Progress;
-    public HeroUnit Hero;
+    public PartyState Party;
+    // The party leader (first hero). Campaign code that predates parties still reads this.
+    public HeroUnit Hero {
+        get { return Party != null ? Party.Leader : null; }
+        set { Party = new PartyState(); if (value != null) Party.Heroes.Add(value); }
+    }
     public RunState Run;
     public bool SoloMode = true;
 
@@ -25,7 +30,7 @@ public class GameManager : Singleton<GameManager> {
         else Campaign = Config.campaign != null ? Config.campaign : ScriptableObject.CreateInstance<CampaignConfig>();
     }
 
-    public void NewRun(int seed = 0, bool solo = true, bool prologue = true) {
+    public void NewRun(int seed = 0, bool solo = true, bool prologue = true, System.Collections.Generic.IList<ClassData> partyClasses = null) {
         if (seed == 0) seed = System.Environment.TickCount;
         Rng.Seed(seed);
         SoloMode = solo;
@@ -38,7 +43,9 @@ public class GameManager : Singleton<GameManager> {
             Fate.SetPhase(GamePhase.Normal);
             Fate.Fate = Config.run.startingFate;
         }
-        Hero = new HeroUnit(Config.classes.Default);
+        Party = (partyClasses != null && partyClasses.Count > 0) ? new PartyState(partyClasses) : new PartyState(new[] { Config.classes.Default });
+        if (Party.IsParty) { SoloMode = false; Fate.SoloMode = false; }       // Morale only matters with a party
+        Fate.ConfigureRollRamp(Config.run.partyFateRamp, Party.Count);
         Fate.Audacity = Hero.Class.startingAudacity;
         Run = new RunState(seed, MapGenerator.Generate(Config.run), Config.run.savestatesPerRun);
         Run.Deck.AddRange(Config.combatDeck);

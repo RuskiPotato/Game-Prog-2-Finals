@@ -20,8 +20,9 @@ public enum EnemyMoveEffectType
 
 public enum EnemyEffectTarget
 {
-    Player,
-    Self
+    Player,      // the hero the enemy is attacking this round
+    Self,
+    AllHeroes    // every living hero (appended so existing move assets keep their values)
 }
 
 public enum EnemyStatusEffectType

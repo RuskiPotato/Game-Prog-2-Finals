@@ -14,7 +14,7 @@ public class AttackCardData : CardData
         if (ctx.Scripted)
             return "";
 
-        if (!ctx.Enemy.AttacksThisTurn)
+        if (!ctx.Enemy.AttacksThisTurn || !ctx.IsTarget(ctx.Hero))
         {
             float chance = Odds.HitChance(
                 ctx.Enemy.DefenseDc,
@@ -42,7 +42,7 @@ public class AttackCardData : CardData
         if (ctx.Scripted)
             return "Roll the dice and hope.";
 
-        if (!ctx.Enemy.AttacksThisTurn)
+        if (!ctx.Enemy.AttacksThisTurn || !ctx.IsTarget(ctx.Hero))
         {
             return
                 $"d20 {ctx.RollMod:+0;-0} vs DC {ctx.Enemy.DefenseDc}\n" +

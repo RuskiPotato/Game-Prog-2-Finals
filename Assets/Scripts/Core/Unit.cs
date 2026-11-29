@@ -55,6 +55,12 @@ public abstract class Unit : IDamageable {
 
     public void ClearBattleState() { Shield = 0; Statuses.Clear(); }
 
+    // Back up from 0 HP (party members who went down in a won fight).
+    public void Revive(float fractionOfMax) {
+        if (!IsDead) return;
+        Hp = Mathf.Max(1, Mathf.RoundToInt(MaxHp * Mathf.Clamp01(fractionOfMax)));
+    }
+
     // End of round: Regeneration heals, then every status loses a turn.
     public int EndRound() {
         int regen = IsDead ? 0 : Mathf.Max(0, Statuses.Total(EnemyStatusEffectType.Regeneration));

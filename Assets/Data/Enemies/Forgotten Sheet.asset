@@ -10,23 +10,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 98405159460ad6b46aaa2dd453a842b6, type: 3}
-  m_Name: Enemy_LoadedDieGoblin
+  m_Name: Forgotten Sheet
   m_EditorClassIdentifier: 
-  id: loaded_die_goblin
-  displayName: 'Loaded Die Goblin'
-  hp: 40
+  id: ink_blot
+  displayName: Inky Forgotten Sheet
+  hp: 34
   defenseDc: 10
   agi: 4
   attackMod: 2
-  damageDie: 6
+  damageDie: 4
   damageBonus: 1
-  goldReward: 16
+  goldReward: 12
   attacks: 1
-  attackName: 'Rigged Throw'
+  attackName: Splatter
   portrait: {fileID: 0}
   moves:
-  - {fileID: 11400000, guid: 4fe322f8ac41ed2fa53ed204b9d97d31, type: 2}
-  - {fileID: 11400000, guid: 6ac081804fa11b9326a9ab5858fd5f11, type: 2}
-  - {fileID: 11400000, guid: e362e953bacf832042b90696a9defd41, type: 2}
+  - {fileID: 11400000, guid: 61cd8ccc48db798701acb4ae7d9a262e, type: 2}
+  - {fileID: 11400000, guid: 39612f9c8362c999550dfbe04ed724c9, type: 2}
+  - {fileID: 11400000, guid: 39a8d74172aee28a464ca1ebf0bbcb4a, type: 2}
   passives:
-  - 'Cheater: its hits can drain your Audacity.'
+  - 'Seeping: Seep heals it back up.'

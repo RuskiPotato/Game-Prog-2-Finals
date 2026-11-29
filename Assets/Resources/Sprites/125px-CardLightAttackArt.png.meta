@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      125px-CardLightAttackArt_0: -2386801500476652372
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

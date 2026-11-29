@@ -32,7 +32,18 @@ public static class EnemyMoveRunner {
         if (move.effects == null) return;
         foreach (var e in move.effects) {
             if (e == null || !EffectOps.Passes(e.chancePercent)) continue;
-            Unit target = e.target == EnemyEffectTarget.Self ? (Unit)ctx.Enemy : ctx.Hero;
+            if (e.effectType == EnemyMoveEffectType.ModifyAudacity) { EffectOps.ChangeAudacity(ctx, e.amount); continue; }   // shared pool, applied once
+            var targets = new System.Collections.Generic.List<Unit>();
+            if (e.target == EnemyEffectTarget.Self) targets.Add(ctx.Enemy);
+            else if (e.target == EnemyEffectTarget.AllHeroes) foreach (var h in ctx.Party.LivingHeroes()) targets.Add(h);
+            else targets.Add(ctx.Target != null && !ctx.Target.IsDead ? ctx.Target : ctx.Hero);
+            foreach (var target in targets) ApplyEffect(ctx, e, target, extraTurns);
+        }
+        ctx.RaiseChanged();
+    }
+
+    static void ApplyEffect(BattleContext ctx, EnemyMoveEffect e, Unit target, int extraTurns) {
+        {
             switch (e.effectType) {
                 case EnemyMoveEffectType.DealDamage:
                     int dealt = target.ReceiveHit(e.amount);
@@ -51,11 +62,7 @@ public static class EnemyMoveRunner {
                 case EnemyMoveEffectType.RemoveStatus:
                     target.Statuses.Remove(e.statusEffect);
                     break;
-                case EnemyMoveEffectType.ModifyAudacity:
-                    EffectOps.ChangeAudacity(ctx, e.amount);
-                    break;
             }
         }
-        ctx.RaiseChanged();
     }
 }

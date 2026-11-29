@@ -9,7 +9,7 @@ public enum SkillKind {
 }
 
 public enum SkillEffectType { Heal, Shield, ApplyStatus, RemoveStatus, ModifyAudacity }
-public enum SkillEffectTarget { Self, Enemy }
+public enum SkillEffectTarget { Self, Enemy, Ally, Party }   // Ally = another hero (see BattleContext.AllyTargetOrDefault), Party = every living hero
 
 [Serializable]
 public class SkillEffect {
@@ -81,7 +81,9 @@ public class SkillData : CardData {
     }
 
     public static string Describe(SkillEffect e) {
-        string who = e.target == SkillEffectTarget.Self ? "self" : "enemy";
+        string who = e.target == SkillEffectTarget.Self ? "self"
+                   : e.target == SkillEffectTarget.Ally ? "ally"
+                   : e.target == SkillEffectTarget.Party ? "party" : "enemy";
         switch (e.effectType) {
             case SkillEffectType.Heal: return $"heal {e.amount}";
             case SkillEffectType.Shield: return $"shield {e.amount}";

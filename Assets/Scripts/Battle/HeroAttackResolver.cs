@@ -58,8 +58,13 @@ public class HeroAttackResolver
         // whose currently selected move is an attack.
         bool hasEnemyAttack = enemy.AttacksThisTurn;
 
+        // With a party, only the hero the enemy is attacking this round clashes with it.
+        // Everyone else just rolls against the enemy's DC.
+        bool heroIsTarget = ctx.IsTarget(ctx.Hero);
+
         bool opposed =
             hasEnemyAttack &&
+            heroIsTarget &&
             enemyDiceMode == EnemyDiceMode.Real;
 
         int enemyDiceCount = 0;
@@ -344,7 +349,7 @@ public class HeroAttackResolver
             ctx.Log(
                 roll.Fumble
                     ? $"FUMBLE! ({comparison})"
-                    : $"Clash Lost. ({comparison})"
+                    : (hasEnemyAttack && !heroIsTarget ? $"Miss. ({comparison})" : $"Clash Lost. ({comparison})")
             );
 
             var taunts = ctx.Game.Config.taunts;
@@ -367,7 +372,7 @@ public class HeroAttackResolver
             !tiedClash;
 
         // In Visual mode, a missed hero attack still lets the enemy land.
-        if (enemyDiceMode == EnemyDiceMode.Visual && hasEnemyAttack)
+        if (enemyDiceMode == EnemyDiceMode.Visual && hasEnemyAttack && heroIsTarget)
             enemyWinsClash = !wonClash;
 
         yield return ctx.View.ClashOutcome(

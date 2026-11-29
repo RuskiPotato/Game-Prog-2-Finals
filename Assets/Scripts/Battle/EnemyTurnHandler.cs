@@ -18,6 +18,9 @@ public class EnemyTurnHandler : ITurnHandler
 
         yield return new WaitForSeconds(0.3f);
 
+        // The targeted hero becomes the active one, with what it did this round put back.
+        ctx.BeginEnemyResolution(ctx.Target);
+
         var enemy = ctx.Enemy;
         var hero = ctx.Hero;
         var fate = ctx.Fate;

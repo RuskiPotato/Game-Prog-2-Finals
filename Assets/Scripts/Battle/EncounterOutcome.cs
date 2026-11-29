@@ -11,7 +11,7 @@ public class EncounterOutcome {
 
     public IEnumerator Victory(BattleContext ctx) {
         var gm = ctx.Game; var fate = ctx.Fate;
-        ctx.State = BattleState.Victory; ctx.RaiseChanged(); fate.EndEncounter(ctx.CheatedThisFight, ctx.FailedThisFight);
+        ctx.Party.ReviveDowned(); ctx.State = BattleState.Victory; ctx.RaiseChanged(); fate.EndEncounter(ctx.CheatedThisFight, ctx.FailedThisFight);
         if (ctx.Progress.Phase == GamePhase.Tutorial) {
             yield return WaitContinue(ctx, "Dummy defeated. Your training is complete.");
             ctx.Progress.Phase = GamePhase.FirstEncounter; fate.SetPhase(GamePhase.FirstEncounter);
@@ -45,7 +45,7 @@ public class EncounterOutcome {
         if (ctx.Scripted) {
             ctx.View.SetGm("Destiny: \"Is that really the best you can do?\"");
             yield return WaitContinue(ctx, "Table Wipe.");
-            gm.BeginCampaignAfterPrologue(); gm.Hero.FullHeal(); ctx.RaiseChanged();
+            gm.BeginCampaignAfterPrologue(); gm.Party.FullHealAll(); ctx.RaiseChanged();
             yield return WaitContinue(ctx, "The Fate bar appears. Destiny is rigging every roll. Time to cheat back.");
             gm.LoadScene(gm.Campaign.mapScene);
         } else if (RetryLogic.CanRetry(gm.Run)) {
