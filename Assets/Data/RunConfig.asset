@@ -20,6 +20,10 @@ MonoBehaviour:
   maxSnackPerAct: 1
   startingFate: 45
   savestatesPerRun: 2
+  partyFateRamp: 1
+  enemyHpPerExtraHero: 0.8
+  extraEnemyAttackPerExtraHero: 0.25
+  maxExtraEnemyAttacks: 2
   fightWeight: 4
   eliteWeight: 1
   snackWeight: 2

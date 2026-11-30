@@ -47,8 +47,10 @@ public class AudioManager : Singleton<AudioManager>
         musicB = NewSource("Music B", true);
         musicLive = musicA;
 
-        Report();
     }
+
+    // Runs on the first frame, when the scene's objects (and its AudioListener) exist.
+    void Start() { Report(); }
 
     // One summary line in the Console at startup so a silent game can be diagnosed in seconds.
     void Report()
@@ -72,7 +74,7 @@ public class AudioManager : Singleton<AudioManager>
         foreach (var m in Bank.music) if (m != null && m.clip != null) music++;
 
         Debug.Log($"AudioManager: bank '{Bank.name}' loaded. {withClips} sound cues have clips ({silentVolume} with Volume 0), {music} music tracks. " +
-                  $"Master {master:0.00}, Music {musicVol:0.00}, SFX {sfxVol:0.00}. AudioListeners in scene: {FindObjectsByType<AudioListener>(FindObjectsSortMode.None).Length}.");
+                  $"Master {master:0.00}, Music {musicVol:0.00}, SFX {sfxVol:0.00}.");
         if (master <= 0.001f || sfxVol <= 0.001f)
             Debug.LogWarning("AudioManager: a saved volume is 0 (PlayerPrefs). Open the pause menu and raise the sliders, or delete the keys audio.master / audio.music / audio.sfx.");
     }
@@ -137,7 +139,7 @@ public class AudioManager : Singleton<AudioManager>
     // ---------------- Music ----------------
     public void PlayMusic(MusicCue cue, float fade = 0.8f)
     {
-        if (cue == currentMusic) return;
+        if (cue == currentMusic && (cue == MusicCue.None || musicLive.isPlaying)) return;
         currentMusic = cue;
 
         var outgoing = musicLive;
@@ -146,9 +148,19 @@ public class AudioManager : Singleton<AudioManager>
         outgoing.DOKill();
         outgoing.DOFade(0f, fade).SetUpdate(true).OnComplete(() => { if (outgoing != musicLive) outgoing.Stop(); });
 
-        MusicEntry e;
-        if (cue == MusicCue.None || !HasBank() || !Bank.TryGet(cue, out e) || e.clip == null) return;
+        if (cue == MusicCue.None) return;
+        if (!HasBank()) return;
 
+        MusicEntry e;
+        if (!Bank.TryGet(cue, out e) || e.clip == null)
+        {
+            Debug.LogWarning($"AudioManager: music cue {cue} has no clip in the SoundBank (Music list), so nothing plays.");
+            return;
+        }
+        if (e.volume * musicVol * master <= 0.001f)
+            Debug.LogWarning($"AudioManager: music {cue} is inaudible: track Volume {e.volume:0.00} x Music {musicVol:0.00} x Master {master:0.00}.");
+
+        Debug.Log($"AudioManager: playing music {cue} ({e.clip.name}).");
         musicLive.DOKill();
         musicLive.clip = e.clip;
         musicLive.loop = e.loop;

@@ -5,9 +5,8 @@ public class RoundFlow {
     // The enemy picks its move first (weighted random), so the clash card can show it and Defend moves take effect before you act.
     public void Begin(BattleContext ctx) {
         ctx.Enemy.ChooseMove();
-        ctx.ClearRecords();
-        ctx.SetTarget(EnemyTargeting.Pick(ctx));
-        if (ctx.Party.IsParty && ctx.Target != null) ctx.Log($"{ctx.Enemy.DisplayName} has its eye on {ctx.Target.DisplayName}.");
+        // The active hero is the enemy's clash target for this action.
+        // There is no round-level random target anymore.
         EnemyMoveRunner.OnRoundStart(ctx);
         ctx.RaiseChanged();
     }

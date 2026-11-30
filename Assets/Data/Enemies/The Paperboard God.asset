@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: The Paperboard God
   m_EditorClassIdentifier: 
   id: paperboard_god
-  displayName: 'The Paperboard God'
+  displayName: The Paperboard God
   hp: 120
   defenseDc: 15
   agi: 6
@@ -22,8 +22,8 @@ MonoBehaviour:
   damageBonus: 2
   goldReward: 150
   attacks: 1
-  attackName: 'Divine Decree'
-  portrait: {fileID: 0}
+  attackName: Divine Decree
+  portrait: {fileID: -3124075476508171385, guid: b8de028679746154c9e250404cd794fd, type: 3}
   moves:
   - {fileID: 11400000, guid: 0151ef7e42a55d2bf621b032d2144e4c, type: 2}
   - {fileID: 11400000, guid: 05b5a25a77505ac72f26e26aa2c5334e, type: 2}
@@ -31,5 +31,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f46b3a7f524f5b253ff9fd84969cc037, type: 2}
   - {fileID: 11400000, guid: a84cc61b1ce2648c4bc549c6dc17f360, type: 2}
   passives:
-  - 'Rewrites the rules mid-fight.'
-  - 'Mend the Page is rare, but restores a lot.'
+  - Rewrites the rules mid-fight.
+  - Mend the Page is rare, but restores a lot.

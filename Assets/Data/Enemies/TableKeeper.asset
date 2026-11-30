@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: TableKeeper
   m_EditorClassIdentifier: 
   id: table_keeper
-  displayName: 'The Table Keeper'
+  displayName: The Table Keeper
   hp: 111
   defenseDc: 13
   agi: 4
@@ -22,13 +22,13 @@ MonoBehaviour:
   damageBonus: 2
   goldReward: 60
   attacks: 1
-  attackName: 'Gavel Strike'
-  portrait: {fileID: 0}
+  attackName: Gavel Strike
+  portrait: {fileID: -5286487755315787460, guid: c5d5d019653618d44bb890e9127e606f, type: 3}
   moves:
   - {fileID: 11400000, guid: 3d203dde652e83adc6e465c25ebeeb42, type: 2}
   - {fileID: 11400000, guid: 95a53d8af5c373be170737f51086f794, type: 2}
   - {fileID: 11400000, guid: 22eead6bd2fa09f6922f270a5d94fd2a, type: 2}
   - {fileID: 11400000, guid: d12cacc3dff8e0c9f8ae66ff2eac0e5f, type: 2}
   passives:
-  - 'Enforces the House Rules.'
-  - 'Reshuffle restores health and guard.'
+  - Enforces the House Rules.
+  - Reshuffle restores health and guard.

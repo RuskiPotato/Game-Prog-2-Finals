@@ -11,7 +11,11 @@ public class SceneMusic : MonoBehaviour
 
     void Start()
     {
-        if (AudioManager.Instance == null) return;
+        if (AudioManager.Instance == null)
+        {
+            Debug.LogWarning("SceneMusic: no AudioManager yet, so no music.", this);
+            return;
+        }
 
         var chosen = cue;
         var gm = GameManager.Instance;

@@ -118,9 +118,11 @@
     <Compile Include="Assets\Scripts\Audio\UiButtonFx.cs" />
     <Compile Include="Assets\Scripts\Data\HeroUnit.cs" />
     <Compile Include="Assets\Scripts\Core\ICheatHost.cs" />
+    <Compile Include="Assets\Scripts\UI\OptionsMenu.cs" />
     <Compile Include="Assets\Scripts\Battle\RoundEnemyRoll.cs" />
     <Compile Include="Assets\Scripts\Battle\EnemyTurnHandler.cs" />
     <Compile Include="Assets\Scripts\Data\CheatRegistry.cs" />
+    <Compile Include="Assets\Scripts\UI\OptionsMenuController.cs" />
     <Compile Include="Assets\Scripts\UI\DiamondMeter.cs" />
     <Compile Include="Assets\Scripts\Battle\IBattleView.cs" />
     <Compile Include="Assets\Scripts\UI\HandView.cs" />

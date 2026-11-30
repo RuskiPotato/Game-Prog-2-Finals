@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Wizard
   displayName: Wizard
-  description: Support and control.
+  description: Uses magic to deal damage, or support the team
   portrait: {fileID: 830018559113606779, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 22

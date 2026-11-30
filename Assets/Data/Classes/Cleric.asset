@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Cleric
   displayName: Cleric
-  description: Healing and mitigation.
+  description: Healer and Buffs
   portrait: {fileID: 7109449565318258993, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 34

@@ -24,7 +24,10 @@ MonoBehaviour:
   attacks: 1
   attackName: Smite
   portrait: {fileID: 7366379002384445315, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
-  moves: []
+  moves:
+  - {fileID: 11400000, guid: 3d203dde652e83adc6e465c25ebeeb42, type: 2}
+  - {fileID: 11400000, guid: dc03f58ef5f8297c55dd0b67e8712f6b, type: 2}
+  - {fileID: 11400000, guid: 05b5a25a77505ac72f26e26aa2c5334e, type: 2}
   passives:
   - 'Your doom
 

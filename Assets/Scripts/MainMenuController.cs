@@ -9,9 +9,13 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private RectTransform menuPanel;
     [SerializeField] private RectTransform[] buttons;
 
-    [Header("Party select")]
-    [SerializeField] private RectTransform partySelectPanel;   
+    [Header("Party select (New Game opens this panel)")]
+    [SerializeField] private RectTransform partySelectPanel;   // has PartySelectController on it; leave inactive in the scene
     [SerializeField] private float swapDuration = 0.25f;
+
+    [Header("Options / Credits (OPTIONS and CREDITS buttons open these; leave a slot empty to skip it)")]
+    [SerializeField] private RectTransform optionsPanel;       
+    [SerializeField] private RectTransform creditsPanel;
 
     [Header("Timings")]
     [SerializeField] private float bootDelay = 0.5f;
@@ -21,8 +25,10 @@ public class MainMenuController : MonoBehaviour
 
     private Sequence openingSequence;
     private Tween swapTween;
-    private Vector3 menuScale = Vector3.one;     // each panel pops back to the size you authored, not to 1
+    private Vector3 menuScale = Vector3.one;     
     private Vector3 partyScale = Vector3.one;
+    private Vector3 optionsScale = Vector3.one;
+    private Vector3 creditsScale = Vector3.one;
 
     private static Vector3 AuthoredScale(RectTransform rt)
     {
@@ -30,6 +36,7 @@ public class MainMenuController : MonoBehaviour
         return Mathf.Approximately(s.x, 0f) || Mathf.Approximately(s.y, 0f) ? Vector3.one : s;
     }
 
+    // New Game button: hide the main panel, pop the party select panel in.
     public void OpenPartySelect()
     {
         if (partySelectPanel == null) return;
@@ -52,9 +59,41 @@ public class MainMenuController : MonoBehaviour
             .Append(menuPanel.DOScale(menuScale, swapDuration).SetEase(Ease.OutBack));
     }
 
+    // OPTIONS button / the Options panel's Back button.
+    public void OpenOptions() => OpenPanel(optionsPanel, optionsScale);
+    public void CloseOptions() => ClosePanel(optionsPanel);
+
+    // CREDITS button / the Credits panel's Back button.
+    public void OpenCredits() => OpenPanel(creditsPanel, creditsScale);
+    public void CloseCredits() => ClosePanel(creditsPanel);
+
+    // Same swap the party select uses: the main panel shrinks away, the other pops in (and the reverse on close).
+    private void OpenPanel(RectTransform panel, Vector3 scale)
+    {
+        if (panel == null) return;
+        swapTween?.Kill();
+        panel.gameObject.SetActive(true);
+        panel.localScale = Vector3.zero;
+        swapTween = DOTween.Sequence()
+            .Append(menuPanel.DOScale(Vector3.zero, swapDuration).SetEase(Ease.InBack))
+            .Append(panel.DOScale(scale, swapDuration).SetEase(Ease.OutBack));
+    }
+
+    private void ClosePanel(RectTransform panel)
+    {
+        if (panel == null) return;
+        swapTween?.Kill();
+        swapTween = DOTween.Sequence()
+            .Append(panel.DOScale(Vector3.zero, swapDuration).SetEase(Ease.InBack))
+            .AppendCallback(() => panel.gameObject.SetActive(false))
+            .Append(menuPanel.DOScale(menuScale, swapDuration).SetEase(Ease.OutBack));
+    }
+
     private void Start()
     {
         menuScale = AuthoredScale(menuPanel);
+        if (optionsPanel != null) { optionsScale = AuthoredScale(optionsPanel); optionsPanel.gameObject.SetActive(false); }
+        if (creditsPanel != null) { creditsScale = AuthoredScale(creditsPanel); creditsPanel.gameObject.SetActive(false); }
         if (partySelectPanel != null) partyScale = AuthoredScale(partySelectPanel);
         menuPanel.localScale = Vector3.zero;
         if (partySelectPanel != null) partySelectPanel.gameObject.SetActive(false);
