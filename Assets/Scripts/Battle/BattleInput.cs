@@ -1,4 +1,5 @@
 using System;
+using UnityEngine;
 
 // Turns button presses into state the turn handlers can wait on.
 public class BattleInput {

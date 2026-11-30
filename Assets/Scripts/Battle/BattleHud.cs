@@ -38,6 +38,8 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     public Button acceptBtn;
     public Button rerollBtn;
     public Button continueBtn;
+    
+    AudioManager audioManager;
 
     public event Action AcceptClicked;
     public event Action RerollClicked;
@@ -64,6 +66,8 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
     void Awake()
     {
+        audioManager = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+
         if (statusView == null)
             statusView = GetComponentInChildren<BattleStatusView>(true);
 
@@ -92,7 +96,7 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
         if (continueBtn != null)
             {
-                Debug.Log("Button Clicked");
+                audioManager.PlaySFX(audioManager.Click);
                 continueBtn.onClick.AddListener(() => ContinueClicked?.Invoke());
             }
 
