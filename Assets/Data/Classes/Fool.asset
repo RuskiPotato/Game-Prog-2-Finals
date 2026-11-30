@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Fool
   displayName: Fool
-  description: 'Wild card. (Unlockable)'
-  portrait: {fileID: 0}
+  description: Wild card. (Unlockable)
+  portrait: {fileID: -911253960056275915, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 28
     str: 3
@@ -28,6 +28,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 3ad0ca47be65fec2ac6d33de59b47407, type: 2}
   passives:
   - 'Destiny''s Pity: Malice dice are capped at 2.'
-  - 'Cannot use cheats at all.'
+  - Cannot use cheats at all.
   startingAudacity: 0
   cheatCostMods: []

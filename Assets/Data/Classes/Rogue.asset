@@ -17,7 +17,7 @@ MonoBehaviour:
   description: 'Backstabber
 
 '
-  portrait: {fileID: 7298423405903491175, guid: ebfda6b02d0eaee4d93e1416b86c9e0e, type: 3}
+  portrait: {fileID: 563793659871899668, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 30
     str: 4

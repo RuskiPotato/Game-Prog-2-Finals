@@ -13,6 +13,72 @@ public class EnemyTurnHandler : ITurnHandler
 
     public IEnumerator Run(BattleContext ctx)
     {
+        yield return RunPrimary(ctx);
+        yield return RunExtraAttacks(ctx);
+    }
+
+    // Bigger parties draw extra enemy attacks. Each one targets a random living hero, rolls its own attack against that
+    // hero's Defense DC (no clash: the heroes' clash is with the main attack), and its damage goes through the normal hit pipeline.
+    IEnumerator RunExtraAttacks(BattleContext ctx)
+    {
+        var enemy = ctx.Enemy;
+        var run = ctx.Game != null && ctx.Game.Config != null ? ctx.Game.Config.run : null;
+
+        if (run == null || ctx.Scripted || enemy == null || enemy.IsDead || !enemy.AttacksThisTurn)
+            yield break;
+
+        int heroes = ctx.Party.Count;
+        float expected = run.extraEnemyAttackPerExtraHero * Mathf.Max(0, heroes - 1);
+        int count = Mathf.FloorToInt(expected);
+        if (Random.value < expected - count) count++;
+        count = Mathf.Min(count, Mathf.Max(0, run.maxExtraEnemyAttacks));
+
+        for (int i = 0; i < count; i++)
+        {
+            var living = ctx.Party.LivingHeroes();
+            if (living.Count == 0) yield break;
+
+            var target = living[Random.Range(0, living.Count)];
+            ctx.BeginEnemyResolution(target);
+            var hero = ctx.Hero;
+
+            int n = 1 + ctx.Fate.MaliceDice;
+            int best = DiceService.RollHighestDice(n, out int[] dice, out int kept);
+            int total = best + enemy.AttackModifier;
+
+            yield return ctx.View.TumbleEnemy(n);
+            ctx.View.ShowEnemyRoll(dice, kept);
+            yield return ctx.View.ShowFinalPower(int.MinValue, 0, int.MinValue, best, enemy.AttackModifier, total);
+
+            int def = hero.DefenseDc;
+
+            if (total < def)
+            {
+                ctx.Log($"{enemy.DisplayName} strikes again at {hero.DisplayName} ({total} vs {def}): misses.");
+            }
+            else
+            {
+                int dmg = enemy.RollDamage();
+
+                if (ctx.Defending)
+                    dmg = Mathf.Max(0, (dmg + 1) / 2 - ctx.CardDefendReduction);
+
+                dmg = hero.ReceiveHit(dmg);
+                ctx.Log($"{enemy.DisplayName} strikes again at {hero.DisplayName} ({total} vs {def}): {dmg} damage.");
+
+                if (!hero.IsDead)
+                    EnemyMoveRunner.OnLand(ctx);
+                else
+                    ctx.Fate.AddFate(ctx.Fate.HeroKODelta);
+            }
+
+            ctx.RaiseChanged();
+            yield return new WaitForSeconds(0.6f);
+        }
+    }
+
+    IEnumerator RunPrimary(BattleContext ctx)
+    {
         ctx.State = BattleState.EnemyTurn;
         ctx.RaiseChanged();
 
@@ -58,6 +124,16 @@ public class EnemyTurnHandler : ITurnHandler
 
         if (mode == EnemyDiceMode.Real)
         {
+            // Another hero may already have clashed with this round's enemy roll even if the target did not attack.
+            if (!ctx.EnemyClashRollPrepared &&
+                RoundEnemyRoll.TryGet(ctx, out int sharedBest, out int[] sharedDice, out int sharedKept))
+            {
+                ctx.EnemyClashBest = sharedBest;
+                ctx.EnemyClashDice = sharedDice;
+                ctx.EnemyClashKeptIndex = sharedKept;
+                ctx.EnemyClashRollPrepared = true;
+            }
+
             // The real enemy roll may already have been prepared
             // during the hero's opposed attack roll.
             if (!ctx.EnemyClashRollPrepared)
@@ -71,8 +147,21 @@ public class EnemyTurnHandler : ITurnHandler
                 );
 
                 ctx.EnemyClashRollPrepared = true;
+                RoundEnemyRoll.Set(ctx, ctx.EnemyClashBest, ctx.EnemyClashDice, ctx.EnemyClashKeptIndex);
 
                 yield return ctx.View.TumbleEnemy(n);
+
+                ctx.View.ShowEnemyRoll(
+                    ctx.EnemyClashDice,
+                    ctx.EnemyClashKeptIndex
+                );
+            }
+
+            else if (ctx.Party != null && ctx.Party.IsParty && ctx.EnemyClashDice != null)
+            {
+                // Party: the enemy's roll was made during this hero's turn, but the other heroes have acted since
+                // and the dice tray was cleared. Show the stored roll again so the enemy visibly rolls its attack.
+                yield return ctx.View.TumbleEnemy(ctx.EnemyClashDice.Length);
 
                 ctx.View.ShowEnemyRoll(
                     ctx.EnemyClashDice,
@@ -84,6 +173,11 @@ public class EnemyTurnHandler : ITurnHandler
                 ctx.EnemyClashBest + enemy.AttackModifier;
 
             ctx.EnemyClashTotal = total;
+
+            // Final power on the enemy's kept die (the hero side is skipped).
+            yield return ctx.View.ShowFinalPower(
+                int.MinValue, 0, int.MinValue,
+                ctx.EnemyClashBest, enemy.AttackModifier, total);
 
             ctx.ResolveEnemyAttackRollDefense(total);
 

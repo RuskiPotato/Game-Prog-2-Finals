@@ -7,7 +7,7 @@ public static class RewardLogic {
         var pool = new List<CombatCardData>();
         foreach (var c in cfg.lootPool) if (c != null) pool.Add(c);
         var result = new List<CombatCardData>();
-        int count = cfg.rewardChoices + (bonus ? cfg.eliteExtraChoices : 0);
+        int count = System.Math.Min(cfg.rewardChoices + (bonus ? cfg.eliteExtraChoices : 0), System.Math.Max(1, cfg.maxRewardChoices));
         for (int i = 0; i < count && pool.Count > 0; i++) {
             int pick = rng.Next(pool.Count);
             result.Add(pool[pick]);

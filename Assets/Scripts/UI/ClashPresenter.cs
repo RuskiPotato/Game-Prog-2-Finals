@@ -29,6 +29,16 @@ public class ClashPresenter : MonoBehaviour
     public float cardScaleUp = 1.06f;
     public float cardLoserAlpha = 0.55f;
 
+    [Header("Final power (die + attack modifier)")]
+    public bool powerOnDice = true;          // true: the kept die itself shows the final power (see Dice > Mod Label)
+    public TMP_Text heroPowerText;           // optional text fallback / extra readout under the hero tray
+    public TMP_Text enemyPowerText;          // same for the enemy tray
+    public int powerDelayFrames = 8;         // frames to wait after the dice settle
+    public float powerCountDuration = 0.35f; // die value ticks up to the final total
+    public string powerLabel = "POWER";
+    public Color positiveModColor = new Color(0.45f, 1f, 0.55f);
+    public Color negativeModColor = new Color(1f, 0.45f, 0.4f);
+
     Vector2 heroHome, enemyHome;
     bool clashPositionsCached;
     Canvas rootCanvas;
@@ -69,6 +79,9 @@ public class ClashPresenter : MonoBehaviour
 
     public void ClearDice()
     {
+        HidePower(heroPowerText);
+        HidePower(enemyPowerText);
+
         if (diceTray != null)
             diceTray.Clear();
 
@@ -122,6 +135,66 @@ public class ClashPresenter : MonoBehaviour
 
         if (enemy != null)
             yield return enemy;
+    }
+
+    // The modifier never changes the dice themselves, so the total is shown separately:
+    // a few frames after the dice land, "POWER 9" pops in and counts up with the modifier beside it.
+    public IEnumerator ShowFinalPower(int heroDie, int heroMod, int heroTotal, int enemyDie, int enemyMod, int enemyTotal)
+    {
+        bool onDice = powerOnDice && (diceTray != null || enemyDiceTray != null);
+        if (!onDice && heroPowerText == null && enemyPowerText == null)
+            yield break;
+
+        for (int i = 0; i < powerDelayFrames; i++)
+            yield return null;
+
+        if (onDice)
+        {
+            if (diceTray != null && heroTotal != int.MinValue) diceTray.ShowPower(heroDie, heroMod, heroTotal);
+            if (enemyTotal >= 0 && enemyDiceTray != null) enemyDiceTray.ShowPower(enemyDie, enemyMod, enemyTotal);
+            yield return new WaitForSeconds(0.9f);
+            yield break;
+        }
+
+        if (heroTotal != int.MinValue) PopPower(heroPowerText, heroDie, heroMod, heroTotal);
+        if (enemyTotal >= 0)
+            PopPower(enemyPowerText, enemyDie, enemyMod, enemyTotal);
+
+        yield return new WaitForSeconds(powerCountDuration + 0.2f);
+    }
+
+    void PopPower(TMP_Text label, int die, int mod, int total)
+    {
+        if (label == null)
+            return;
+
+        label.DOKill();
+        label.transform.DOKill();
+        label.gameObject.SetActive(true);
+        label.alpha = 0f;
+        label.transform.localScale = Vector3.one * 0.6f;
+
+        string modHex = ColorUtility.ToHtmlStringRGB(mod < 0 ? negativeModColor : positiveModColor);
+        string modPart = mod == 0 ? "" : $"  <size=65%><color=#{modHex}>({die}{mod:+0;-0})</color></size>";
+
+        label.DOFade(1f, 0.12f).SetUpdate(true);
+        label.transform.DOScale(1f, 0.25f).SetEase(Ease.OutBack).SetUpdate(true);
+
+        int shown = die;
+        DOTween.To(() => shown, v => {
+            shown = v;
+            if (label != null) label.text = $"{powerLabel} {shown}{(shown == total ? modPart : "")}";
+        }, total, mod == 0 ? 0.01f : powerCountDuration).SetEase(Ease.OutCubic).SetUpdate(true).SetTarget(label);
+    }
+
+    void HidePower(TMP_Text label)
+    {
+        if (label == null)
+            return;
+
+        label.DOKill();
+        label.transform.DOKill();
+        label.gameObject.SetActive(false);
     }
 
     void CacheClashPositions()

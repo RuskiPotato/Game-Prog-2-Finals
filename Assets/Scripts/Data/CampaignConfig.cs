@@ -18,12 +18,15 @@ public class CampaignConfig : ScriptableObject {
     [Header("Loot (after each win)")]
     public List<CombatCardData> lootPool = new List<CombatCardData>();
     [Min(1)] public int rewardChoices = 3;
+    [Min(1)] public int maxRewardChoices = 3;    // hard cap on cards offered, elites and bosses included
     [Min(0)] public int eliteExtraChoices = 1;    // Elites and Bosses offer this many extra cards
     public int skipRewardGold = 10;               // gold for skipping the card reward
 
     [Header("Shop")]
     public List<ShopEntry> shopStock = new List<ShopEntry>();
-    [Min(0)] public int shopCardSlots = 3;
+    [Min(0)] public int shopCardSlots = 3;       // most cards a shop can roll (also limited by Shop Max Options)
+    [Min(1)] public int shopMaxOptions = 3;      // a shop rolls at most this many offers (cards + services); Leave is always there
+    [Min(0)] public int shopServiceSlots = 1;    // how many of those offers are services (Heal / Lay low), picked at random
     public int healPrice = 15, healAmount = 10;
     public int layLowPrice = 20, layLowSuspicion = 15;   // pay gold to cut Suspicion
 

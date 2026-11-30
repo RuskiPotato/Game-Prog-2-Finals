@@ -15,14 +15,12 @@ MonoBehaviour:
   art: {fileID: -8426899603124887312, guid: f17a15de9f9cb1b42a21ca75e2ca1696, type: 3}
   id: all_in
   displayName: All In
-  description: 'Spend it all on one huge swing. Double damage, but the roll is harder
-    (-3).
-
-    (Design: also spends all Gall. Needs code.)'
+  description: 'Spend it all on one huge swing. Double damage, but the roll is harder (-3). Spends all your Audacity, hit or miss.'
   cooldown: 3
   kind: 0
   hits: 1
   damageMultiplier: 2
   flatDamage: 0
   attackRollModifier: -3
+  spendsAllAudacity: 1
   effects: []

@@ -9,6 +9,7 @@ public class DiceTray : MonoBehaviour {
     public bool extrasAreMalice = true;
     Dice[] dice;
     Vector3[] baseScales;
+    int lastKept = -1;
 
     void Awake() {
         // Fate can produce Malice dice plus the Fortune Die; Focused Roll can add more, and the tray grows on demand.
@@ -64,6 +65,7 @@ public class DiceTray : MonoBehaviour {
         EnsureCapacity(r.Dice == null ? 0 : r.Dice.Length);
         for (int i = 0; i < dice.Length; i++) {
             if (i < r.Dice.Length) {
+                if (i == 0) lastKept = r.KeptIndex;
                 bool kept = i == r.KeptIndex;
                 bool isFortune = IsBonus(i, r.FortuneIndex);
                 dice[i].Show(r.Dice[i], kept, IsMalice(i, r.FortuneIndex), isFortune);
@@ -77,6 +79,7 @@ public class DiceTray : MonoBehaviour {
         EnsureCapacity(values == null ? 0 : values.Length);
         for (int i = 0; i < dice.Length; i++) {
             if (i < values.Length) {
+                if (i == 0) lastKept = keptIndex;
                 bool kept = i == keptIndex;
                 dice[i].Show(values[i], kept, IsMalice(i));
                 dice[i].transform.localScale = baseScales[i] * (kept ? 1.18f : 0.82f);
@@ -84,7 +87,15 @@ public class DiceTray : MonoBehaviour {
         }
     }
 
+    // The attack modifier lands on the kept die itself: its face becomes the final power.
+    public bool ShowPower(int die, int mod, int total) {
+        if (dice == null || lastKept < 0 || lastKept >= dice.Length || !dice[lastKept].gameObject.activeSelf) return false;
+        dice[lastKept].ShowPower(die, mod, total);
+        return true;
+    }
+
     public void Clear() {
+        lastKept = -1;
         if (dice == null) return;
         for (int i = 0; i < dice.Length; i++) {
             dice[i].Hide();

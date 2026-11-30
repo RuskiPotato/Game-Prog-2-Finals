@@ -8,8 +8,11 @@ public enum SkillKind {
     Support     // no roll: effects apply immediately (heal, shield, buff, debuff). The enemy's attack still comes.
 }
 
-public enum SkillEffectType { Heal, Shield, ApplyStatus, RemoveStatus, ModifyAudacity }
-public enum SkillEffectTarget { Self, Enemy, Ally, Party }   // Ally = another hero (see BattleContext.AllyTargetOrDefault), Party = every living hero
+
+//   RemoveMaliceDice: amount = dice removed from every roll this round (heroes and enemy), never below one die.
+//   ModifyFate:       amount = Fate change, applied when the round ends (so it can't cancel the dice removal mid-round).
+public enum SkillEffectType { Heal, Shield, ApplyStatus, RemoveStatus, ModifyAudacity, RemoveMaliceDice, ModifyFate }
+public enum SkillEffectTarget { Self, Enemy, Ally, Party }   // Ally = another hero 
 
 [Serializable]
 public class SkillEffect {
@@ -23,14 +26,14 @@ public class SkillEffect {
     [Range(0, 100)] public int chancePercent = 100;
 }
 
-// A hero skill. It is a card, so it sits in the hand beside Attack/Defend and the combat cards.
-// All numbers are left for you to fill in the Inspector.
+// Hero Skills
+
 [CreateAssetMenu(menuName = "Paperboard God/Skill", fileName = "NewSkill")]
 public class SkillData : CardData {
     public string id;
     public string displayName;
     [TextArea] public string description;
-    [Min(0)] public int cooldown = 3;     // skills use cooldowns, never mana. 0 = no cooldown
+    [Min(0)] public int cooldown = 3;     // skills use cooldowns
 
     [Header("Kind")]
     public SkillKind kind = SkillKind.Attack;
@@ -41,6 +44,10 @@ public class SkillData : CardData {
     public int flatDamage = 0;                    // added to each hit before the multiplier
     public int attackRollModifier = 0;            // added to the hit roll while this skill is used
 
+    [Header("Cost")]
+    [Tooltip("Paid when the skill is chosen, hit or miss: the shared Audacity pool drops to 0.")]
+    public bool spendsAllAudacity = false;
+
     [Header("Effects")]
     [Tooltip("Attack skills: applied when the skill hits. Support skills: applied immediately.")]
     public List<SkillEffect> effects = new List<SkillEffect>();
@@ -48,7 +55,8 @@ public class SkillData : CardData {
     public override string Id => id;
     public override string Title => displayName;
     public override CardKind Kind => CardKind.Action;
-    public override bool CanPlay(BattleContext ctx) => ctx.CanAct && ctx.Cooldowns.IsReady(this);
+    public override bool CanPlay(BattleContext ctx) =>
+         ctx.CanAct && ctx.Cooldowns.IsReady(this) && (!spendsAllAudacity || ctx.Fate.Audacity > 0);
     public override string CostText(BattleContext ctx) {
         int cd = ctx.Cooldowns.Remaining(this);
         return cd > 0 ? $"CD {cd}" : (cooldown > 0 ? $"SKILL  CD {cooldown}" : "SKILL");
@@ -66,7 +74,7 @@ public class SkillData : CardData {
         return total;
     }
 
-    // Auto text for the card / clash panel.
+    
     public string Summary() {
         var sb = new StringBuilder();
         if (kind == SkillKind.Attack) {
@@ -77,6 +85,7 @@ public class SkillData : CardData {
             if (e == null) continue;
             sb.Append(", ").Append(Describe(e));
         }
+        if (spendsAllAudacity) sb.Append(", spends all Audacity");
         return sb.ToString();
     }
 
@@ -89,6 +98,8 @@ public class SkillData : CardData {
             case SkillEffectType.Shield: return $"shield {e.amount}";
             case SkillEffectType.ApplyStatus: return $"{StatusTracker.NameOf(e.statusEffect)} {e.amount} on {who} ({e.durationTurns}t)";
             case SkillEffectType.RemoveStatus: return $"remove {StatusTracker.NameOf(e.statusEffect)} from {who}";
+            case SkillEffectType.RemoveMaliceDice: return $"-{e.amount} Malice die this round";
+            case SkillEffectType.ModifyFate: return $"Fate {e.amount:+0;-0} at round end";
             default: return $"Audacity {e.amount:+0;-0}";
         }
     }

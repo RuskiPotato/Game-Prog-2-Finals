@@ -15,9 +15,8 @@ MonoBehaviour:
   art: {fileID: 0}
   id: slapstick
   displayName: Slapstick
-  description: 'Pure chaos. Several wild effects, each might or might not happen.
-
-(Design: random effect from a table of 12.)'
+  description: A skill that gives random effects to its target, may be positive or
+    negative.
   cooldown: 2
   kind: 1
   hits: 1

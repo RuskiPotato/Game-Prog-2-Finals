@@ -91,6 +91,17 @@ public class FateState
         Changed?.Invoke();
     }
 
+    // Skills that "spend it all" (All In). Returns how much Audacity was spent.
+    public int SpendAllAudacity()
+    {
+        int spent = Audacity;
+        if (spent <= 0) return 0;
+
+        Audacity = 0;
+        Changed?.Invoke();
+        return spent;
+    }
+
     public void AddMorale(int d)
     {
         if (SoloMode) return;

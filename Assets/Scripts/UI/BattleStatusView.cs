@@ -74,6 +74,7 @@ public class BattleStatusView : MonoBehaviour
     enum Selected { None, Hero, Enemy }
 
     Selected selected = Selected.None;
+    HeroUnit inspectedHero;                  // party: the hero whose passives are showing (null = the acting hero)
     BattleContext lastCtx;
     List<Unit> turnOrder = new List<Unit>();
 
@@ -99,7 +100,7 @@ public class BattleStatusView : MonoBehaviour
             enemySprite = FindSpriteView(enemySelectable);
 
         if (heroSelectable != null)
-            heroSelectable.Clicked += _ => Select(Selected.Hero);
+            heroSelectable.Clicked += _ => { inspectedHero = null; Select(Selected.Hero); };
 
         if (enemySelectable != null)
             enemySelectable.Clicked += _ => Select(Selected.Enemy);
@@ -125,12 +126,35 @@ public class BattleStatusView : MonoBehaviour
     void Select(Selected which)
     {
         selected = selected == which ? Selected.None : which;
+        if (selected != Selected.Hero) inspectedHero = null;
 
         if (lastCtx != null)
             RefreshSelection(lastCtx);
     }
 
     public void ClearSelection() => Select(selected);
+
+    // Party: clicking a hero's slot opens that hero's passives (click again to close). Works for any hero, not just the acting one.
+    public void InspectHero(HeroUnit hero)
+    {
+        if (hero == null) return;
+
+        if (selected == Selected.Hero && inspectedHero == hero)
+        {
+            inspectedHero = null;
+            selected = Selected.None;
+        }
+        else
+        {
+            inspectedHero = hero;
+            selected = Selected.Hero;
+        }
+
+        if (lastCtx != null)
+            RefreshSelection(lastCtx);
+    }
+
+    public HeroUnit InspectedHero => inspectedHero;
 
     // Finds the UnitSpriteView on a unit's Selectable object, adding one if the object has an Image or SpriteRenderer.
     static UnitSpriteView FindSpriteView(UnitSelectable selectable)
@@ -449,13 +473,14 @@ public class BattleStatusView : MonoBehaviour
 
         if (selected == Selected.Hero && heroPassives != null)
         {
-            var lines = new List<string>(ctx.Hero.Class.passives);
+            var shownHero = inspectedHero != null ? inspectedHero : ctx.Hero;
+            var lines = new List<string>(shownHero.Class.passives);
 
             if (ctx.Progress.FateBarRevealed && ctx.Fate.MaliceDice > 0)
                 lines.Insert(0,
                     $"Jinxed: Destiny adds {ctx.Fate.MaliceDice} Malice dice (keep lowest)");
 
-            heroPassives.Show(ctx.Hero.DisplayName, lines);
+            heroPassives.Show(shownHero.DisplayName, lines);
         }
         else if (heroPassives != null)
         {

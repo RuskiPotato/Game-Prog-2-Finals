@@ -15,7 +15,8 @@ MonoBehaviour:
   art: {fileID: 0}
   id: reset_encounter
   displayName: Reset Encounter
-  description: 'Re-randomize the enemy for a different one at full HP. 3 per act. Not on bosses.'
+  description: Re-randomize the enemy for a different one at full HP, 3 uses per
+    act, doesn't work on bosses.
   audacityCost: 3
   needsSuspicionCheck: 1
   unlockAtAct: 2

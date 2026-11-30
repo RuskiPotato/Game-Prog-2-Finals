@@ -55,6 +55,10 @@ public class PlayerTurnHandler : ITurnHandler {
         if (skill != null) {
             ctx.Cooldowns.Start(skill);
             if (skill.kind == SkillKind.Attack) ctx.AddCardRollModifier(skill.attackRollModifier);
+            if (skill.spendsAllAudacity) {
+                int spent = ctx.Fate.SpendAllAudacity();
+                ctx.Log(spent > 0 ? $"{skill.Title}: you spend all {spent} Audacity." : $"{skill.Title}: no Audacity left to spend.");
+            }
         }
         ctx.RaiseChanged();
 

@@ -16,6 +16,10 @@ public class RunConfig : ScriptableObject {
     [Header("Party")]
     [Range(0.05f, 1f)] public float partyFateRamp = 0.35f;   // Fate ramps at this share of the solo speed per round, however many heroes are rolling
     public float enemyHpPerExtraHero = 0.8f;                 // enemy max HP grows by this fraction of base per extra hero (placeholder, tune with a sim)
+    [Tooltip("Extra enemy attacks per round = this x (heroes - 1). 0.25 with 3 heroes = a 50% chance of a second attack each round. 0 = off.")]
+    [Range(0f, 1f)] public float extraEnemyAttackPerExtraHero = 0.25f;
+    [Tooltip("Never more than this many extra attacks in one round.")]
+    public int maxExtraEnemyAttacks = 2;
     [Header("Weights for the free slots")]
     public int fightWeight = 4, eliteWeight = 1, snackWeight = 2, disputeWeight = 2;
 }

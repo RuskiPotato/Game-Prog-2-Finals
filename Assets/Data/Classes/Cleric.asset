@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Cleric
   displayName: Cleric
-  description: 'Healing and mitigation.'
-  portrait: {fileID: 0}
+  description: Healing and mitigation.
+  portrait: {fileID: 7109449565318258993, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 34
     str: 3
@@ -28,6 +28,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: e82475db626b5acd522b6b5f64487a92, type: 2}
   passives:
   - 'Hopeful: heals 1 extra HP per fail on the party''s rolls.'
-  - 'Bribe the Snacks gives -30 Suspicion.'
+  - Bribe the Snacks gives -30 Suspicion.
   startingAudacity: 3
   cheatCostMods: []

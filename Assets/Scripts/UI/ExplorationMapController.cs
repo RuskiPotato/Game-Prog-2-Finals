@@ -4,8 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-// Displays one Act at a time as a bottom-to-top, three-lane branching map.
-// Assign MapRoot to the map area only (do not include the right-hand details panel).
+
 public class ExplorationMapController : MonoBehaviour
 {
     [Header("Map")]
@@ -38,18 +37,17 @@ public class ExplorationMapController : MonoBehaviour
     public TMP_Text actionButtonText;
     public TMP_Text statusText;
 
-    [Header("Campaign pop-up (optional: leave empty to keep the old auto-resolve behaviour)")]
+    [Header("Campaign pop-up")]
     public ChoicePanel choicePanel;
     public TMP_Text savestateText, deckText;
 
-    [Header("Node Tokens (leave a slot empty to fall back to the plain button for that type)")]
+    [Header("Node Tokens")]
     public Sprite fightToken;
     public Sprite eliteToken;
     public Sprite shopToken;
     public Sprite snackToken;
     public Sprite eventToken;
     public Sprite bossToken;
-    [Tooltip("Use a whole multiple of the sprite size (64 or 128) to keep pixel art crisp.")]
     public float tokenSize = 64f;
     public float selectedScale = 1.2f;
     public bool showLabelsWithTokens = false;
@@ -57,7 +55,6 @@ public class ExplorationMapController : MonoBehaviour
     public Color tokenSelected = Color.white;
     public Color tokenVisited = new Color(0.45f, 0.5f, 0.45f, 0.7f);
     public Color tokenLocked = new Color(0.30f, 0.30f, 0.30f, 0.75f);
-    [Tooltip("Optional. Shows the selected node's token in the details panel.")]
     public Image nodeIcon;
 
     GameManager gm;
@@ -283,6 +280,14 @@ public class ExplorationMapController : MonoBehaviour
     void ConfirmNode()
     {
         if (selected == null || gm == null || gm.Run == null) return;
+
+        if (gm.Run.RetryPending ||
+            (gm.Run.PendingReward != null && gm.Run.PendingReward.Count > 0))
+        {
+            Route();
+            return;
+        }
+
         if (!gm.Run.SelectNode(selected.id)) return;
 
         if (selected.IsCombat)
@@ -349,12 +354,20 @@ public class ExplorationMapController : MonoBehaviour
                 () => { ShopLogic.BuyCard(o, fate, run); RefreshHeader(); ShowShop(); },
                 !o.sold && fate.Gold >= o.entry.price));
         }
-        options.Add(new ChoiceOption($"Heal {cfg.healAmount}", $"{cfg.healPrice} gold",
-            () => { ShopLogic.BuyHeal(cfg, fate, gm.Hero); RefreshHeader(); ShowShop(); },
-            fate.Gold >= cfg.healPrice && gm.Hero.Hp < gm.Hero.MaxHp));
-        options.Add(new ChoiceOption($"Lay low (-{cfg.layLowSuspicion} Suspicion)", $"{cfg.layLowPrice} gold",
-            () => { ShopLogic.BuyLayLow(cfg, fate); RefreshHeader(); ShowShop(); },
-            fate.Gold >= cfg.layLowPrice && fate.Suspicion > 0));
+        if (run.Shop.offersHeal) {
+            // A party heals whoever is hurt the most (lowest share of max HP).
+            HeroUnit patient = gm.Hero;
+            foreach (var h in gm.Party.Heroes)
+                if (!h.IsDead && (patient == null || patient.IsDead || (float)h.Hp / h.MaxHp < (float)patient.Hp / patient.MaxHp)) patient = h;
+            var p = patient;
+            options.Add(new ChoiceOption($"Heal {p.DisplayName} {cfg.healAmount}", $"{cfg.healPrice} gold",
+                () => { ShopLogic.BuyHeal(cfg, fate, p); RefreshHeader(); ShowShop(); },
+                fate.Gold >= cfg.healPrice && p.Hp < p.MaxHp));
+        }
+        if (run.Shop.offersLayLow)
+            options.Add(new ChoiceOption($"Lay low (-{cfg.layLowSuspicion} Suspicion)", $"{cfg.layLowPrice} gold",
+                () => { ShopLogic.BuyLayLow(cfg, fate); RefreshHeader(); ShowShop(); },
+                fate.Gold >= cfg.layLowPrice && fate.Suspicion > 0));
         options.Add(new ChoiceOption("Leave the shop", "", () => FinishNode("Shop", "You leave the shop.")));
         choicePanel.Show("Shop", $"Gold: {fate.Gold}", options);
     }

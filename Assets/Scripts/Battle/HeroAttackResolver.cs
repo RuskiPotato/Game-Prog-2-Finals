@@ -62,9 +62,10 @@ public class HeroAttackResolver
         // Everyone else just rolls against the enemy's DC.
         bool heroIsTarget = ctx.IsTarget(ctx.Hero);
 
+        // Every hero's attack clashes with the enemy's attack roll, not only the targeted hero's.
+        // The enemy rolls once per round (RoundEnemyRoll); only the targeted hero's result can cancel the enemy's attack.
         bool opposed =
             hasEnemyAttack &&
-            heroIsTarget &&
             enemyDiceMode == EnemyDiceMode.Real;
 
         int enemyDiceCount = 0;
@@ -76,11 +77,23 @@ public class HeroAttackResolver
         {
             enemyDiceCount = 1 + fate.MaliceDice;
 
-            ctx.EnemyClashBest = DiceService.RollHighestDice(
-                enemyDiceCount,
-                out ctx.EnemyClashDice,
-                out ctx.EnemyClashKeptIndex
-            );
+            if (RoundEnemyRoll.TryGet(ctx, out int sharedBest, out int[] sharedDice, out int sharedKept))
+            {
+                ctx.EnemyClashBest = sharedBest;
+                ctx.EnemyClashDice = sharedDice;
+                ctx.EnemyClashKeptIndex = sharedKept;
+                enemyDiceCount = sharedDice.Length;
+            }
+            else
+            {
+                ctx.EnemyClashBest = DiceService.RollHighestDice(
+                    enemyDiceCount,
+                    out ctx.EnemyClashDice,
+                    out ctx.EnemyClashKeptIndex
+                );
+
+                RoundEnemyRoll.Set(ctx, ctx.EnemyClashBest, ctx.EnemyClashDice, ctx.EnemyClashKeptIndex);
+            }
 
             ctx.EnemyClashRollPrepared = true;
 
@@ -140,11 +153,18 @@ public class HeroAttackResolver
                 ctx.EnemyClashDice,
                 ctx.EnemyClashKeptIndex
             );
+
+            yield return ctx.View.ShowFinalPower(
+                roll.KeptValue, mod, roll.KeptValue + mod,
+                ctx.EnemyClashBest, enemy.AttackModifier, enemyTotal);
         }
         else
         {
             yield return ctx.View.Tumble(shownHeroDiceCount, fortuneIndex);
             ctx.View.ShowRoll(roll);
+
+            yield return ctx.View.ShowFinalPower(
+                roll.KeptValue, mod, roll.KeptValue + mod, 0, 0, -1);
         }
 
         ctx.State = BattleState.Resolve;
@@ -222,6 +242,12 @@ public class HeroAttackResolver
 
                 yield return ctx.View.Tumble(shownHeroDiceCount, fortuneIndex);
                 ctx.View.ShowRoll(roll);
+
+                yield return ctx.View.ShowFinalPower(
+                    roll.KeptValue, mod, roll.KeptValue + mod,
+                    opposed ? ctx.EnemyClashBest : 0,
+                    opposed ? enemy.AttackModifier : 0,
+                    opposed ? enemyTotal : -1);
 
                 total = roll.KeptValue + mod;
 

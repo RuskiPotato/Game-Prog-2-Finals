@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Bard
   displayName: Bard
-  description: 'Suspicion control.'
-  portrait: {fileID: 0}
+  description: Suspicion control.
+  portrait: {fileID: -6206642020593833427, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 26
     str: 2
@@ -28,6 +28,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 2e3899ce5d541c842182b072a79e1201, type: 2}
   passives:
   - 'Smooth Talker: -3 Suspicion per round.'
-  - 'Reverse Psychology.'
+  - Reverse Psychology.
   startingAudacity: 3
   cheatCostMods: []

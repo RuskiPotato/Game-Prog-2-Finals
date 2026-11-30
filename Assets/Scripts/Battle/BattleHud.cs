@@ -100,7 +100,14 @@ public partial class BattleHud : MonoBehaviour, IBattleView
             cheatPanel.CardClicked += card => CardClicked?.Invoke(card);
 
         if (partyView != null)
-            partyView.HeroClicked += hero => HeroClicked?.Invoke(hero);
+            partyView.HeroClicked += hero =>
+            {
+                // A support skill that needs an ally: the click picks that ally. Otherwise it opens the hero's passives.
+                if (NeedsAllyPick(lastCtx))
+                    HeroClicked?.Invoke(hero);
+                else if (statusView != null)
+                    statusView.InspectHero(hero);
+            };
 
         SetActive(reactionPanel, false);
 
@@ -287,6 +294,15 @@ public partial class BattleHud : MonoBehaviour, IBattleView
         yield return clashPresenter.Tumble(diceCount, fortuneIndex);
     }
 
+    static bool NeedsAllyPick(BattleContext ctx)
+    {
+        var skill = ctx != null ? ctx.ActiveSkill : null;
+        if (skill == null || skill.effects == null) return false;
+        foreach (var e in skill.effects)
+            if (e.target == SkillEffectTarget.Ally) return true;
+        return false;
+    }
+
     public void ShowRoll(RollResult roll)
     {
         if (clashPresenter != null)
@@ -299,6 +315,14 @@ public partial class BattleHud : MonoBehaviour, IBattleView
             yield break;
 
         yield return clashPresenter.TumbleEnemy(diceCount);
+    }
+
+    public IEnumerator ShowFinalPower(int heroDie, int heroMod, int heroTotal, int enemyDie, int enemyMod, int enemyTotal)
+    {
+        if (clashPresenter == null)
+            yield break;
+
+        yield return clashPresenter.ShowFinalPower(heroDie, heroMod, heroTotal, enemyDie, enemyMod, enemyTotal);
     }
 
     public void ShowEnemyRoll(int[] dice, int keptIndex)
