@@ -1,5 +1,6 @@
 
 using System.Collections;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 
@@ -20,6 +21,13 @@ public class ClashPresenter : MonoBehaviour
     public float clashResultDuration = 0.95f;
     public float clashWinnerPushPixels = 82f;
     public float clashLoserPushPixels = 80f;
+
+    [Header("Clash cards (optional): the hero and enemy action cards beside the dice")]
+    public RectTransform heroCard;           // the panel BattleStatusView > Hero Action Panel
+    public RectTransform enemyCard;          // BattleStatusView > Enemy Action Panel
+    public float cardApproachPixels = 36f;
+    public float cardScaleUp = 1.06f;
+    public float cardLoserAlpha = 0.55f;
 
     Vector2 heroHome, enemyHome;
     bool clashPositionsCached;
@@ -46,6 +54,16 @@ public class ClashPresenter : MonoBehaviour
         if (rootCanvas == null)
             rootCanvas = FindFirstObjectByType<Canvas>();
 
+        CacheClashPositions();
+    }
+
+    // Party mode: the hero that clashes is whichever slot is active, so BattleHud hands it over here.
+    public void SetHeroCombatant(RectTransform combatant)
+    {
+        if (combatant == null || combatant == heroCombatant)
+            return;
+
+        heroCombatant = combatant;
         CacheClashPositions();
     }
 
@@ -121,6 +139,8 @@ public class ClashPresenter : MonoBehaviour
 
     public IEnumerator ClashApproach()
     {
+        CardsApproach();
+
         // Re-read in case layout groups moved the units since Awake.
         CacheClashPositions();
 
@@ -178,6 +198,16 @@ public class ClashPresenter : MonoBehaviour
 
     // New overload supports ties.
     public IEnumerator ClashOutcome(
+        bool heroWon,
+        bool enemyWon,
+        bool tied)
+    {
+        CardsOutcome(heroWon, enemyWon, tied);
+        yield return ClashOutcomeCore(heroWon, enemyWon, tied);
+        CardsReset(0.22f);
+    }
+
+    IEnumerator ClashOutcomeCore(
         bool heroWon,
         bool enemyWon,
         bool tied)
@@ -263,6 +293,113 @@ public class ClashPresenter : MonoBehaviour
                 clashResultDuration
             );
         }
+    }
+
+    // ---------------- Clash cards (DOTween) ----------------
+    Vector2 heroCardHome, enemyCardHome;
+    Vector3 heroCardScale = Vector3.one, enemyCardScale = Vector3.one;
+    bool cardsOut;
+
+    void CacheCards()
+    {
+        if (cardsOut)
+            return;                          // already displaced: keep the real home positions
+
+        if (heroCard != null) { heroCardHome = heroCard.anchoredPosition; heroCardScale = heroCard.localScale; }
+        if (enemyCard != null) { enemyCardHome = enemyCard.anchoredPosition; enemyCardScale = enemyCard.localScale; }
+    }
+
+    static CanvasGroup GroupOf(RectTransform r)
+    {
+        var g = r.GetComponent<CanvasGroup>();
+        return g != null ? g : r.gameObject.AddComponent<CanvasGroup>();
+    }
+
+    // Both cards slide toward the middle and grow a little as the combatants close in.
+    void CardsApproach()
+    {
+        if (heroCard == null && enemyCard == null)
+            return;
+
+        CacheCards();
+        cardsOut = true;
+
+        if (heroCard != null)
+        {
+            heroCard.DOKill();
+            heroCard.DOAnchorPos(heroCardHome + Vector2.right * cardApproachPixels, clashMoveDuration).SetEase(Ease.OutCubic).SetUpdate(true);
+            heroCard.DOScale(heroCardScale * cardScaleUp, clashMoveDuration).SetEase(Ease.OutBack).SetUpdate(true);
+        }
+
+        if (enemyCard != null)
+        {
+            enemyCard.DOKill();
+            enemyCard.DOAnchorPos(enemyCardHome + Vector2.left * cardApproachPixels, clashMoveDuration).SetEase(Ease.OutCubic).SetUpdate(true);
+            enemyCard.DOScale(enemyCardScale * cardScaleUp, clashMoveDuration).SetEase(Ease.OutBack).SetUpdate(true);
+        }
+    }
+
+    // Winner's card punches; loser's card shakes and dims. A tie gives both a small bump.
+    void CardsOutcome(bool heroWon, bool enemyWon, bool tied)
+    {
+        if (heroCard == null && enemyCard == null)
+            return;
+
+        CacheCards();
+        cardsOut = true;
+
+        ResolveCard(heroCard, heroCardHome + Vector2.right * cardApproachPixels, heroCardScale, tied ? 0 : heroWon ? 1 : enemyWon ? -1 : 0);
+        ResolveCard(enemyCard, enemyCardHome + Vector2.left * cardApproachPixels, enemyCardScale, tied ? 0 : enemyWon ? 1 : heroWon ? -1 : 0);
+    }
+
+    // result: 1 = won, -1 = lost, 0 = tie or nobody
+    void ResolveCard(RectTransform card, Vector2 pos, Vector3 baseScale, int result)
+    {
+        if (card == null)
+            return;
+
+        card.DOKill();
+        card.anchoredPosition = pos;
+        card.localScale = baseScale * cardScaleUp;
+
+        if (result > 0)
+        {
+            card.DOPunchScale(baseScale * 0.16f, 0.4f, 6, 0.6f).SetUpdate(true);
+        }
+        else if (result < 0)
+        {
+            card.DOShakeAnchorPos(0.35f, 14f, 22, 90f, false, true).SetUpdate(true);
+            GroupOf(card).DOFade(cardLoserAlpha, 0.2f).SetUpdate(true);
+        }
+        else
+        {
+            card.DOPunchScale(baseScale * 0.07f, 0.3f, 5, 0.6f).SetUpdate(true);
+        }
+    }
+
+    // Cards glide home and return to full opacity.
+    void CardsReset(float duration)
+    {
+        ResetCard(heroCard, heroCardHome, heroCardScale, duration);
+        ResetCard(enemyCard, enemyCardHome, enemyCardScale, duration);
+        cardsOut = false;
+    }
+
+    static void ResetCard(RectTransform card, Vector2 home, Vector3 baseScale, float duration)
+    {
+        if (card == null)
+            return;
+
+        card.DOKill();
+        card.DOAnchorPos(home, duration).SetEase(Ease.InOutQuad).SetUpdate(true);
+        card.DOScale(baseScale, duration).SetEase(Ease.InOutQuad).SetUpdate(true);
+        GroupOf(card).DOFade(1f, duration).SetUpdate(true);
+    }
+
+    void OnDestroy()
+    {
+        if (heroCard != null) heroCard.DOKill();
+        if (enemyCard != null) enemyCard.DOKill();
     }
 
     void ShowFloatingClashText(

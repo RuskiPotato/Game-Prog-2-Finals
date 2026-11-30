@@ -30,6 +30,9 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     [Header("Cheat Panel")]
     public CheatPanelView cheatPanel;
 
+    [Header("Party row (optional)")]
+    public PartyHudView partyView;
+
     [Header("Pop-ups")]
     public GameObject reactionPanel;
     public Button acceptBtn;
@@ -40,6 +43,7 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     public event Action RerollClicked;
     public event Action ContinueClicked;
     public event Action<ICard> CardClicked;
+    public event Action<HeroUnit> HeroClicked;      // a party portrait was clicked
 
     readonly List<ICard> lastCombatCards = new List<ICard>();
 
@@ -94,6 +98,9 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
         if (cheatPanel != null)
             cheatPanel.CardClicked += card => CardClicked?.Invoke(card);
+
+        if (partyView != null)
+            partyView.HeroClicked += hero => HeroClicked?.Invoke(hero);
 
         SetActive(reactionPanel, false);
 
@@ -213,6 +220,16 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
         if (cheatPanel != null)
             cheatPanel.Refresh(ctx);
+
+        if (partyView != null)
+        {
+            partyView.Refresh(ctx);
+
+            // The clash slide animates the active hero's slot in a party.
+            RectTransform activeSlot = partyView.ActiveSlotRect(ctx);
+            if (activeSlot != null && clashPresenter != null)
+                clashPresenter.SetHeroCombatant(activeSlot);
+        }
     }
 
     // --------------------------------------------------

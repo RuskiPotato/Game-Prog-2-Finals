@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Wax Warden
   m_EditorClassIdentifier: 
   id: wax_seal_warden
-  displayName: 'Wax Seal Warden'
+  displayName: Wax Seal Warden
   hp: 94
   defenseDc: 13
   agi: 3
@@ -22,12 +22,12 @@ MonoBehaviour:
   damageBonus: 1
   goldReward: 38
   attacks: 1
-  attackName: 'Wax Drip'
-  portrait: {fileID: 0}
+  attackName: Wax Drip
+  portrait: {fileID: 594226362358986438, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: 11e367c048c143b616c423cdf1e518d6, type: 2}
   - {fileID: 11400000, guid: 6677c1aad3cb560a15da19a9bc52db85, type: 2}
   - {fileID: 11400000, guid: 34ce05c98d071822d33f9fc7e2244977, type: 2}
   passives:
   - 'Sticky: Wax Drip slows you.'
-  - 'Seal Fate weakens your attacks and mends itself.'
+  - Seal Fate weakens your attacks and mends itself.

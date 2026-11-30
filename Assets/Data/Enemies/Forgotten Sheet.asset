@@ -23,7 +23,7 @@ MonoBehaviour:
   goldReward: 12
   attacks: 1
   attackName: Splatter
-  portrait: {fileID: 0}
+  portrait: {fileID: -4618276645573263733, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: 61cd8ccc48db798701acb4ae7d9a262e, type: 2}
   - {fileID: 11400000, guid: 39612f9c8362c999550dfbe04ed724c9, type: 2}

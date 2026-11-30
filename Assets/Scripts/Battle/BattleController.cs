@@ -40,6 +40,7 @@ public class BattleController : MonoBehaviour {
     }
     void OnDestroy() { if (gm != null && gm.Fate != null) gm.Fate.Changed -= RefreshHud; }
     void WireInput() {
+        hud.HeroClicked += input.SelectAlly;
         hud.CardClicked += card => card.Play(ctx, input); hud.AcceptClicked += input.PressAccept;
         hud.RerollClicked += input.PressReroll; hud.ContinueClicked += input.PressContinue;
         input.CheatRequested += cheat => ctx.PlayCheat(cheat); input.ActionChosen += ctx.RaiseChanged;

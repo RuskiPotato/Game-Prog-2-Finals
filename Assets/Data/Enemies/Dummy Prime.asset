@@ -23,6 +23,8 @@ MonoBehaviour:
   goldReward: 0
   attacks: 1
   attackName: Smite
+  portrait: {fileID: 7366379002384445315, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
+  moves: []
   passives:
   - 'Your doom
 

@@ -7,6 +7,8 @@ using UnityEngine;
 public class GameConfig : ScriptableObject {
     public ClassRegistry classes;
     public RunConfig run;
+    [Tooltip("Classes the run starts with when no party was picked (1-4). Empty = the registry's default class, solo.")]
+    public List<ClassData> startingParty = new List<ClassData>();
     public CheatRegistry cheats;
     public CampaignConfig campaign;    // optional: loot, shop, events, Savestate retry (defaults are used when empty)
 

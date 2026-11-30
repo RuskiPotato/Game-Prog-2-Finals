@@ -64,6 +64,7 @@
     <Analyzer Include="C:\Users\jason\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Data\GaslightCheat.cs" />
     <Compile Include="Assets\Scripts\Core\Dice.cs" />
     <Compile Include="Assets\Scripts\Campaign\RetryLogic.cs" />
     <Compile Include="Assets\Scripts\Data\ClassData.cs" />
@@ -77,10 +78,12 @@
     <Compile Include="Assets\Scripts\UI\PassivesPanel.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleContext.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\Settings.cs" />
+    <Compile Include="Assets\Scripts\UI\PartySelectController.cs" />
     <Compile Include="Assets\Scripts\Campaign\NodeEventLogic.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleHud.Legacy.cs" />
     <Compile Include="Assets\Scripts\Battle\ITurnHandler.cs" />
     <Compile Include="Assets\Scripts\Tests\PartyTests.cs" />
+    <Compile Include="Assets\Scripts\Data\BriberyCheat.cs" />
     <Compile Include="Assets\Scripts\Core\ICard.cs" />
     <Compile Include="Assets\Scripts\Core\FateState.cs" />
     <Compile Include="Assets\Scripts\Core\ProgressState.cs" />
@@ -96,6 +99,7 @@
     <Compile Include="Assets\Scripts\Data\BargainCheat.cs" />
     <Compile Include="Assets\Scripts\Core\CheatRunner.cs" />
     <Compile Include="Assets\pg\Tests\EditMode\OddsTests.cs" />
+    <Compile Include="Assets\Scripts\Data\ResetEncounterCheat.cs" />
     <Compile Include="Assets\Scripts\Battle\SuspicionTier.cs" />
     <Compile Include="Assets\Scripts\UI\DiceLabController.cs" />
     <Compile Include="Assets\Scripts\Tests\CampaignTests.cs" />
@@ -120,6 +124,7 @@
     <Compile Include="Assets\Scripts\UI\HandView.cs" />
     <Compile Include="Assets\Scripts\Battle\EnemyTargeting.cs" />
     <Compile Include="Assets\Scripts\Data\EnemyUnit.cs" />
+    <Compile Include="Assets\Scripts\Core\IBattleCheatHost.cs" />
     <Compile Include="Assets\Scripts\UI\ExplorationMapController.cs" />
     <Compile Include="Assets\Scripts\Battle\EncounterOutcome.cs" />
     <Compile Include="Assets\Scripts\Data\EnemyMoveData.cs" />
@@ -130,9 +135,11 @@
     <Compile Include="Assets\Scripts\Core\RunState.cs" />
     <Compile Include="Assets\Scripts\Data\SkillData.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleController.cs" />
+    <Compile Include="Assets\Scripts\Data\ReadYourFateCheat.cs" />
     <Compile Include="Assets\Scripts\Battle\EncounterSelector.cs" />
     <Compile Include="Assets\Scripts\Battle\RoundFlow.cs" />
     <Compile Include="Assets\Scripts\Core\CardDeck.cs" />
+    <Compile Include="Assets\Scripts\UI\PartyMemberSlot.cs" />
     <Compile Include="Assets\Scripts\Core\ICheat.cs" />
     <Compile Include="Assets\Scripts\UI\SceneButton.cs" />
     <Compile Include="Assets\pg\Tests\EditMode\BalanceTests.cs" />
@@ -162,16 +169,20 @@
     <Compile Include="Assets\Scripts\Core\IDamageable.cs" />
     <Compile Include="Assets\Scripts\Battle\RollBand.cs" />
     <Compile Include="Assets\Scripts\Battle\SkillEffectRunner.cs" />
+    <Compile Include="Assets\Scripts\UI\PartyHudView.cs" />
     <Compile Include="Assets\Scripts\Battle\EnemyDiceMode.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Scripts\Arrow.cs" />
     <Compile Include="Assets\Scripts\Data\ClassRegistry.cs" />
     <Compile Include="Assets\Scripts\ParallaxLayer.cs" />
+    <Compile Include="Assets\Scripts\Data\FlashbackCheat.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Resources\Sprites\Weapon pack Free\Short important note to read.txt" />
     <None Include="Assets\Resources\Sprites\RPG CHARACTERS\Credits.txt" />
     <None Include="Assets\Resources\Sprites\RPG CHARACTERS\AUTHORS.txt" />
     <None Include="Assets\Resources\Sprites\Creatures Pack Free\Short important note to read.txt" />
+    <None Include="Assets\ProjectSettings\ProjectVersion.txt" />
+    <None Include="Assets\README.txt" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

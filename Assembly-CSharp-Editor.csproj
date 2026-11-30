@@ -64,7 +64,9 @@
     <Analyzer Include="C:\Users\jason\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Editor\AddActTwoCheats.cs" />
     <Compile Include="Assets\Main menu with parallax FREE\Editor\MenuEditor.cs" />
+    <Compile Include="Assets\Editor\AssignCampaignConfig.cs" />
     <Compile Include="Assets\Scripts\Editor\AddSampleEnemiesToConfig.cs" />
     <Compile Include="Assets\Scripts\Editor\BattleHudMigrator.cs" />
   </ItemGroup>

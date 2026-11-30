@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Golem
   m_EditorClassIdentifier: 
   id: stapler_golem
-  displayName: 'Stapler Golem'
+  displayName: Stapler Golem
   hp: 70
   defenseDc: 13
   agi: 2
@@ -22,12 +22,12 @@ MonoBehaviour:
   damageBonus: 2
   goldReward: 35
   attacks: 1
-  attackName: 'Staple Slam'
-  portrait: {fileID: 0}
+  attackName: Staple Slam
+  portrait: {fileID: 5026969763103436143, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: 7dfbc3c82485469179b78dde4eadba3c, type: 2}
   - {fileID: 11400000, guid: f2fb9d2c9c14f786c29520c9dc67ac24, type: 2}
   - {fileID: 11400000, guid: 4ab97b86ce39dd8edea4af17b40247ad, type: 2}
   passives:
   - 'Armored: Steel Plating gives guard and damage reduction.'
-  - 'Clamp Down saps your strength.'
+  - Clamp Down saps your strength.

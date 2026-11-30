@@ -14,6 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   classes: {fileID: 11400000, guid: a262d7ecd13cb804a9fe906297b8421a, type: 2}
   run: {fileID: 11400000, guid: 781f1b2364c3f414f8d28fcf1f5c62f7, type: 2}
+  startingParty:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   cheats: {fileID: 11400000, guid: 78b621ca541a8b243a8ab0b9f94e1d14, type: 2}
   campaign: {fileID: 11400000, guid: 49c4adc60a1195a48b200e4f22001fe6, type: 2}
   hand:

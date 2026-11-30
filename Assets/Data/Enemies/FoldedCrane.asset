@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: FoldedCrane
   m_EditorClassIdentifier: 
   id: folded_crane
-  displayName: 'Folded Crane'
+  displayName: Folded Crane
   hp: 36
   defenseDc: 11
   agi: 5
@@ -22,11 +22,11 @@ MonoBehaviour:
   damageBonus: 2
   goldReward: 14
   attacks: 1
-  attackName: 'Peck'
-  portrait: {fileID: 0}
+  attackName: Peck
+  portrait: {fileID: -6666878025672350654, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: 6274b6d864ff2eb3004b0ba1a5368f63, type: 2}
   - {fileID: 11400000, guid: f768a529c3639ecf95738bcee40b9ef2, type: 2}
   - {fileID: 11400000, guid: 660f3a60f2e69895051b4301a9d8692a, type: 2}
   passives:
-  - 'Unfolds to mend itself over several turns.'
+  - Unfolds to mend itself over several turns.

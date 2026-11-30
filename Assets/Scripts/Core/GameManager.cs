@@ -43,7 +43,11 @@ public class GameManager : Singleton<GameManager> {
             Fate.SetPhase(GamePhase.Normal);
             Fate.Fate = Config.run.startingFate;
         }
-        Party = (partyClasses != null && partyClasses.Count > 0) ? new PartyState(partyClasses) : new PartyState(new[] { Config.classes.Default });
+        if (partyClasses == null || partyClasses.Count == 0)
+            partyClasses = Config.startingParty != null && Config.startingParty.Count > 0
+                ? (System.Collections.Generic.IList<ClassData>)Config.startingParty
+                : new[] { Config.classes.Default };
+        Party = new PartyState(partyClasses);
         if (Party.IsParty) { SoloMode = false; Fate.SoloMode = false; }       // Morale only matters with a party
         Fate.ConfigureRollRamp(Config.run.partyFateRamp, Party.Count);
         Fate.Audacity = Hero.Class.startingAudacity;

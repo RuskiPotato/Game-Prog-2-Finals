@@ -23,7 +23,7 @@ MonoBehaviour:
   goldReward: 14
   attacks: 1
   attackName: Snip
-  portrait: {fileID: 0}
+  portrait: {fileID: -6666878025672350654, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: 3193f5cdb0c6dc4e84aae2d41b486486, type: 2}
   - {fileID: 11400000, guid: 6740365484bfcb563bbccbac370a8ff1, type: 2}
