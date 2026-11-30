@@ -5,10 +5,14 @@ using UnityEngine;
 public class EnemyTurnHandler : ITurnHandler
 {
     readonly EnemyDiceMode mode;
+    AudioManager audioManager;
 
     public EnemyTurnHandler(EnemyDiceMode mode = EnemyDiceMode.Visual)
     {
         this.mode = mode;
+        GameObject audioObject = GameObject.FindGameObjectWithTag("Audio");
+        if (audioObject != null)
+            audioManager = audioObject.GetComponent<AudioManager>();
     }
 
     public IEnumerator Run(BattleContext ctx)
@@ -344,6 +348,8 @@ public class EnemyTurnHandler : ITurnHandler
 
         ctx.RecordEnemyHit(hero);          // so Flashback can put the hit back
         // Preserve statuses and shields.
+        if (audioManager != null)
+            audioManager.PlaySFX(audioManager.Damage);
         dmg = hero.ReceiveHit(dmg);
 
         ctx.Log(

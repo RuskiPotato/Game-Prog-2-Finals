@@ -91,7 +91,10 @@ public partial class BattleHud : MonoBehaviour, IBattleView
             rerollBtn.onClick.AddListener(() => RerollClicked?.Invoke());
 
         if (continueBtn != null)
-            continueBtn.onClick.AddListener(() => ContinueClicked?.Invoke());
+            {
+                Debug.Log("Button Clicked");
+                continueBtn.onClick.AddListener(() => ContinueClicked?.Invoke());
+            }
 
         if (hand != null)
             hand.CardClicked += card => CardClicked?.Invoke(card);

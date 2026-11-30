@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "paperboard_project.sln"
+    "dotnet.defaultSolution": "Game-Prog-2-Finals.sln"
 }

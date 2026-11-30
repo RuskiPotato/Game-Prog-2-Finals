@@ -7,7 +7,6 @@ public abstract class Unit : IDamageable {
     public int Shield { get; private set; }
     public StatusTracker Statuses { get; } = new StatusTracker();
     public bool IsDead => Hp <= 0;
-
     public abstract string DisplayName { get; }
     public abstract int BaseAgi { get; }
     public abstract int BaseDefenseDc { get; }   // DC an attacker must meet, before statuses

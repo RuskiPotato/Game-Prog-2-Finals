@@ -8,6 +8,8 @@ public class HeroAttackResolver
     readonly ICheat rerollCheat;
     readonly EnemyDiceMode enemyDiceMode;
 
+    AudioManager audioManager;
+
     public HeroAttackResolver(
         BattleInput input,
         ICheat rerollCheat,
@@ -16,6 +18,10 @@ public class HeroAttackResolver
         this.input = input;
         this.rerollCheat = rerollCheat;
         this.enemyDiceMode = enemyDiceMode;
+
+        GameObject audioObject = GameObject.FindGameObjectWithTag("Audio");
+        if (audioObject != null)
+            audioManager = audioObject.GetComponent<AudioManager>();
     }
 
     static RollResult Roll(
@@ -317,6 +323,8 @@ public class HeroAttackResolver
             );
 
             // Preserve the existing damage/status/shield pipeline.
+            if (audioManager != null)
+                audioManager.PlaySFX(audioManager.Hit);
             damage = enemy.ReceiveHit(damage);
 
             string comparison = opposed
