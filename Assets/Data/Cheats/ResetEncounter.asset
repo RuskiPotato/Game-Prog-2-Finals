@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 001f8324bfbc9a848948dce5c33c1f1a, type: 3}
+  m_Name: ResetEncounter
+  m_EditorClassIdentifier: 
+  art: {fileID: 0}
+  id: reset_encounter
+  displayName: Reset Encounter
+  description: 'Re-randomize the enemy for a different one at full HP. 3 per act. Not on bosses.'
+  audacityCost: 3
+  needsSuspicionCheck: 1
+  unlockAtAct: 2
+  usesPerAct: 3

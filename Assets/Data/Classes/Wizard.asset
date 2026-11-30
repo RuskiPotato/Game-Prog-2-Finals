@@ -31,5 +31,5 @@ MonoBehaviour:
   - 'Read the Tell costs 0 Gall.'
   startingAudacity: 3
   cheatCostMods:
-  - cheatId: read_the_tell
+  - cheatId: read_your_fate
     delta: -9

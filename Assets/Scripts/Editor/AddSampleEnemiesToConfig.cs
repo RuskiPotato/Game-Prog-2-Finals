@@ -11,9 +11,9 @@ public static class AddSampleEnemiesToConfig
     const string Dir = "Assets/Data/Enemies/";
 
     static readonly string[] Fights =
-        { "PaperRat", "CardboardKnight", "InkBlot", "ScissorSprite", "LoadedDieGoblin", "FoldedCrane" };
-    static readonly string[] Elites = { "StaplerGolem", "CardSharp", "WaxSealWarden" };
-    static readonly string[] Bosses = { "TableKeeper", "PaperDragon", "PaperboardGod" };   // act 1, 2, 3
+        { "Paper Rat", "Knight", "Forgotten Sheet", "Floating Scissor", "Dice Goblin", "FoldedCrane" };
+    static readonly string[] Elites = { "Golem", "Enemy_CardSharp", "Wax Warden" };
+    static readonly string[] Bosses = { "TableKeeper", "Paper Dragon", "The Paperboard God" };   // act 1, 2, 3
 
     [MenuItem("Paperboard God/Add Sample Enemies To GameConfig")]
     static void Run()
@@ -36,10 +36,10 @@ public static class AddSampleEnemiesToConfig
         int added = 0;
         foreach (var n in names)
         {
-            var e = AssetDatabase.LoadAssetAtPath<EnemyData>(Dir + "Enemy_" + n + ".asset");
+            var e = AssetDatabase.LoadAssetAtPath<EnemyData>(Dir + n + ".asset");
             if (e == null)
             {
-                Debug.LogWarning("Missing enemy asset: Enemy_" + n);
+                Debug.LogWarning("Missing enemy asset: " + n);
                 continue;
             }
 

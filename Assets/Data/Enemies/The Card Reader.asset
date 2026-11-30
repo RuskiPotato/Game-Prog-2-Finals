@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: The Card Reader
   m_EditorClassIdentifier: 
   id: card_sharp
-  displayName: 'The Card Sharp'
+  displayName: The Card Sharp
   hp: 69
   defenseDc: 14
   agi: 5
@@ -22,12 +22,12 @@ MonoBehaviour:
   damageBonus: 1
   goldReward: 40
   attacks: 1
-  attackName: 'Marked Deal'
-  portrait: {fileID: 0}
+  attackName: Marked Deal
+  portrait: {fileID: 7366379002384445315, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: d2458d9a1ac78d744428a02e5dba3a78, type: 2}
   - {fileID: 11400000, guid: b1069d35d552aa31b66addbe99312b58, type: 2}
   - {fileID: 11400000, guid: 6ec51ad5f5b8efe1623fcf58eff65e62, type: 2}
   passives:
   - 'Reads you: Cold Read lowers your defense and sharpens its aim.'
-  - 'Palm Trick steals Audacity.'
+  - Palm Trick steals Audacity.

@@ -262,6 +262,8 @@ public class EnemyTurnHandler : ITurnHandler
         if (hero.IsDead)
             fate.AddFate(fate.HeroKODelta);
 
+        ScriptedLoss.SweepOthers(ctx, hero);     // the scripted fight takes the whole party down
+
         ctx.RaiseChanged();
 
         yield return new WaitForSeconds(0.6f);

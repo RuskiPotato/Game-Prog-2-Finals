@@ -20,7 +20,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   cheats: {fileID: 11400000, guid: 78b621ca541a8b243a8ab0b9f94e1d14, type: 2}
-  campaign: {fileID: 11400000, guid: 49c4adc60a1195a48b200e4f22001fe6, type: 2}
+  campaign: {fileID: 11400000, guid: 6d8b0ab7e8903b427a42041686c2e3d7, type: 2}
   hand:
   - {fileID: 11400000, guid: 9ed530e777325e54c9fdf22b8b490510, type: 2}
   - {fileID: 11400000, guid: cf5c8184debdb0d40913ae8322f81990, type: 2}
@@ -35,15 +35,19 @@ MonoBehaviour:
   dummy: {fileID: 11400000, guid: 65edf6642ad14a74a8e914781b793154, type: 2}
   scriptedBrute: {fileID: 11400000, guid: 14ed76594098e2f4a87bb45f8e80c919, type: 2}
   fights:
-  - {fileID: 11400000, guid: 0751932315cdce74784cbe87b22d23dc, type: 2}
-  - {fileID: 11400000, guid: 3170b500668fcf0489d99ca4ac243555, type: 2}
-  - {fileID: 11400000, guid: 68c8290b7c31b9e44b4d7bbca6e949d6, type: 2}
-  - {fileID: 11400000, guid: 3170b500668fcf0489d99ca4ac243555, type: 2}
-  - {fileID: 11400000, guid: 3170b500668fcf0489d99ca4ac243555, type: 2}
+  - {fileID: 11400000, guid: 3edf08b47aa160ca10f4dc4b49280157, type: 2}
+  - {fileID: 11400000, guid: afd1d237251c9bac38a21de421561428, type: 2}
+  - {fileID: 11400000, guid: fc8d5c1a2ee3b24d6ec8ce5c8ff1f42a, type: 2}
+  - {fileID: 11400000, guid: cbaf04aa9839311799602b8c59c0ebe6, type: 2}
+  - {fileID: 11400000, guid: aa62a2bd9a24ba8d041533de40f64264, type: 2}
+  - {fileID: 11400000, guid: 9835e05ba1e3461463551f16ba71d308, type: 2}
   elites:
   - {fileID: 11400000, guid: 14ed76594098e2f4a87bb45f8e80c919, type: 2}
-  bosses:
+  - {fileID: 11400000, guid: 103eb7acd6e039e0d8dd1f2080144ba6, type: 2}
+  - {fileID: 11400000, guid: 3ceaf8c704917f94aa92f60d559516ac, type: 2}
   - {fileID: 11400000, guid: 99e7d5646bbe8ae86e9661a84a5d7a2a, type: 2}
+  bosses:
+  - {fileID: 11400000, guid: 7eb0833692dbe74c955050d28fb2f32c, type: 2}
   - {fileID: 11400000, guid: a4553d272850a16557654f3922e724f2, type: 2}
   - {fileID: 11400000, guid: 3d15d05ccce412274485190ee5f93728, type: 2}
   scriptedLossRounds: 4

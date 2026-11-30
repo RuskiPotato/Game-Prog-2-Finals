@@ -23,4 +23,6 @@ MonoBehaviour:
   goldReward: 25
   attacks: 1
   attackName: Slice
+  portrait: {fileID: 1744423561293315081, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
+  moves: []
   passives: []

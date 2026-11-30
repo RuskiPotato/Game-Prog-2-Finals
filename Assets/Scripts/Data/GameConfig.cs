@@ -30,7 +30,7 @@ public class GameConfig : ScriptableObject {
     public List<EnemyData> bosses = new List<EnemyData>();    // one per act, in order
 
     [Header("Battle tuning (placeholders)")]
-    public int scriptedLossRounds = 4;
+    public int scriptedLossRounds = 5;        // the scripted fight wipes the whole party by this round
     public int snackHeal = 10;
     [TextArea] public string[] taunts = {
         "Oh, was that supposed to hit?",

@@ -19,7 +19,13 @@ public class PartyMemberSlot : MonoBehaviour {
 
     public void Bind(HeroUnit hero, Action<HeroUnit> clicked) {
         Hero = hero;
-        if (portrait != null && hero.Class != null && hero.Class.portrait != null) { portrait.sprite = hero.Class.portrait; portrait.enabled = true; }
+        if (portrait != null) {
+            // No portrait on the class: hide the Image instead of showing a white box. Assign ClassData > Portrait.
+            Sprite art = hero.Class != null ? hero.Class.portrait : null;
+            portrait.sprite = art;
+            portrait.enabled = art != null;
+            if (art == null) Debug.LogWarning($"PartyMemberSlot: {hero.DisplayName} has no portrait on its ClassData.", this);
+        }
         if (nameText != null) nameText.text = hero.DisplayName;
         if (button != null) {
             button.onClick.RemoveAllListeners();

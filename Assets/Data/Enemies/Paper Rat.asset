@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Paper Rat
   m_EditorClassIdentifier: 
   id: paper_rat
-  displayName: 'Paper Rat'
+  displayName: Paper Rat
   hp: 28
   defenseDc: 9
   agi: 3
@@ -22,8 +22,8 @@ MonoBehaviour:
   damageBonus: 1
   goldReward: 10
   attacks: 1
-  attackName: 'Nibble'
-  portrait: {fileID: 0}
+  attackName: Nibble
+  portrait: {fileID: 2210579228148971081, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: d184f85a4818746d4f0c8059cee957ce, type: 2}
   - {fileID: 11400000, guid: 22a61912b9ddc643f5f0e65608bf7d23, type: 2}

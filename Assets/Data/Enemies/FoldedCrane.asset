@@ -23,7 +23,7 @@ MonoBehaviour:
   goldReward: 14
   attacks: 1
   attackName: Peck
-  portrait: {fileID: -6666878025672350654, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
+  portrait: {fileID: -4246366368982624782, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves:
   - {fileID: 11400000, guid: 6274b6d864ff2eb3004b0ba1a5368f63, type: 2}
   - {fileID: 11400000, guid: f768a529c3639ecf95738bcee40b9ef2, type: 2}

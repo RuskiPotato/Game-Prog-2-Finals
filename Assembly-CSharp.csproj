@@ -98,6 +98,7 @@
     <Compile Include="Assets\Scripts\Core\Unit.cs" />
     <Compile Include="Assets\Scripts\Data\BargainCheat.cs" />
     <Compile Include="Assets\Scripts\Core\CheatRunner.cs" />
+    <Compile Include="Assets\Scripts\UI\TurnOrderIcon.cs" />
     <Compile Include="Assets\pg\Tests\EditMode\OddsTests.cs" />
     <Compile Include="Assets\Scripts\Data\ResetEncounterCheat.cs" />
     <Compile Include="Assets\Scripts\Battle\SuspicionTier.cs" />
@@ -139,6 +140,7 @@
     <Compile Include="Assets\Scripts\Battle\EncounterSelector.cs" />
     <Compile Include="Assets\Scripts\Battle\RoundFlow.cs" />
     <Compile Include="Assets\Scripts\Core\CardDeck.cs" />
+    <Compile Include="Assets\Scripts\UI\TurnOrderView.cs" />
     <Compile Include="Assets\Scripts\UI\PartyMemberSlot.cs" />
     <Compile Include="Assets\Scripts\Core\ICheat.cs" />
     <Compile Include="Assets\Scripts\UI\SceneButton.cs" />
@@ -150,6 +152,7 @@
     <Compile Include="Assets\Scripts\Battle\EnemyMoveRunner.cs" />
     <Compile Include="Assets\Scripts\MainMenuController.cs" />
     <Compile Include="Assets\Scripts\UI\CardView.cs" />
+    <Compile Include="Assets\Scripts\Battle\ScriptedLoss.cs" />
     <Compile Include="Assets\Scripts\Core\DiceTray.cs" />
     <Compile Include="Assets\Scripts\Battle\BattleTypes.cs" />
     <Compile Include="Assets\Scripts\Data\DefendCardData.cs" />

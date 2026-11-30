@@ -22,7 +22,7 @@ MonoBehaviour:
   damageCalculation: 0
   fixedDamage: 0
   damageDiceFormula: 1d8 + 2
-  defenseCalculation: 2
+  defenseCalculation: 0
   fixedDefense: 2
   defenseDiceFormula: 1d6 + 1
   exhaustOnPlay: 0

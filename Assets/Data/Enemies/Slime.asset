@@ -23,6 +23,6 @@ MonoBehaviour:
   goldReward: 10
   attacks: 1
   attackName: Attack
-  portrait: {fileID: -1165160126693205279, guid: c4f9f4538f1ed0a4bb8a2aecd512f135, type: 3}
+  portrait: {fileID: 5821244591464595760, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
   moves: []
   passives: []

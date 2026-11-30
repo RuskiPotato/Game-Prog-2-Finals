@@ -225,6 +225,10 @@ public partial class BattleHud : MonoBehaviour, IBattleView
         {
             partyView.Refresh(ctx);
 
+            // The old single hero image and tag only show for a solo hero.
+            if (statusView != null)
+                statusView.SetSoloHeroVisible(!ctx.Party.IsParty);
+
             // The clash slide animates the active hero's slot in a party.
             RectTransform activeSlot = partyView.ActiveSlotRect(ctx);
             if (activeSlot != null && clashPresenter != null)

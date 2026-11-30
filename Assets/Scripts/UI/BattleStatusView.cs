@@ -48,6 +48,7 @@ public class BattleStatusView : MonoBehaviour
     [Header("Odds / turn order")]
     public TMP_Text oddsText;
     public TMP_Text turnOrderText;
+    public TurnOrderView turnOrderView;      // optional: a row of portraits. When set, the text above is hidden.
     public string activeColorHex = "FFD35A";
     public string turnOrderSeparator = "  vs  ";
     public bool showEnemyLandChance = false;
@@ -469,8 +470,22 @@ public class BattleStatusView : MonoBehaviour
 
     // ---- Turn order ----
 
+    // A party plays with the PartyHudView stage slots, so the single hero image and its tag step aside.
+    public void SetSoloHeroVisible(bool visible)
+    {
+        if (heroSelectable != null) SetActive(heroSelectable.gameObject, visible);
+        if (heroHpTag != null) SetActive(heroHpTag.gameObject, visible);
+    }
+
     void RefreshTurnOrder(BattleContext ctx)
     {
+        if (turnOrderView != null)
+        {
+            turnOrderView.Refresh(ctx, turnOrder);
+            if (turnOrderText != null) SetActive(turnOrderText.gameObject, false);
+            return;
+        }
+
         if (turnOrderText == null) return;
 
         if (turnOrder.Count == 0)

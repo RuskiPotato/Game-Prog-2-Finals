@@ -19,7 +19,7 @@ MonoBehaviour:
   action: 0
   effect: 3
   effectValue: 2
-  damageCalculation: 0
+  damageCalculation: 3
   fixedDamage: 0
   damageDiceFormula: 1d8 + 2
   defenseCalculation: 0

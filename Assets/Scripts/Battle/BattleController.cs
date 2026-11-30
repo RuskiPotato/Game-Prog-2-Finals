@@ -84,6 +84,7 @@ public class BattleController : MonoBehaviour {
                 if (ctx.Enemy.IsDead) { yield return outcome.Victory(ctx); yield break; }
             }
             yield return handlers[ctx.Enemy].Run(ctx);
+            ScriptedLoss.ForceWipeIfDue(ctx);
             if (ctx.Party.AllDown) { yield return outcome.Defeat(ctx); yield break; }
             round.End(ctx); RefreshHud();
         }
