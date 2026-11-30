@@ -351,7 +351,7 @@ public class ExplorationMapController : MonoBehaviour
             var o = offer;
             options.Add(new ChoiceOption(o.entry.card.Title,
                 o.sold ? "Sold" : $"{o.entry.price} gold  -  {o.entry.card.description}",
-                () => { ShopLogic.BuyCard(o, fate, run); RefreshHeader(); ShowShop(); },
+                () => { Sfx.Play(ShopLogic.BuyCard(o, fate, run) ? SoundCue.ShopBuy : SoundCue.ShopDenied); RefreshHeader(); ShowShop(); },
                 !o.sold && fate.Gold >= o.entry.price));
         }
         if (run.Shop.offersHeal) {

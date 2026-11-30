@@ -5443,6 +5443,54 @@ MonoBehaviour:
   label: {fileID: 337299210}
   bar: {fileID: 887995525}
   showName: 1
+--- !u!1 &962065904
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 962065906}
+  - component: {fileID: 962065905}
+  m_Layer: 0
+  m_Name: SceneMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &962065905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 962065904}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ed29123eda08004fafd17f0deb63f8f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cue: 3
+  useBossCue: 1
+  bossCue: 4
+  fade: 0.8
+--- !u!4 &962065906
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 962065904}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 539.6138, y: 446.30353, z: -6.1995163}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1004302785
 GameObject:
   m_ObjectHideFlags: 0
@@ -12632,7 +12680,7 @@ MonoBehaviour:
   turnOrderText: {fileID: 1719148461}
   turnOrderView: {fileID: 0}
   activeColorHex: FFD35A
-  turnOrderSeparator: VS
+  turnOrderSeparator: 
   showEnemyLandChance: 0
   heroActionPanel: {fileID: 665579510}
   heroActionNameText: {fileID: 1332705414}
@@ -12677,7 +12725,7 @@ MonoBehaviour:
   powerOnDice: 1
   heroPowerText: {fileID: 1717065822}
   enemyPowerText: {fileID: 1496474849}
-  powerDelayFrames: 8
+  powerDelayFrames: 25
   powerCountDuration: 0.35
   powerLabel: POWER
   positiveModColor: {r: 0.45, g: 1, b: 0.55, a: 1}
@@ -14061,3 +14109,4 @@ SceneRoots:
   - {fileID: 1908927365}
   - {fileID: 350798970}
   - {fileID: 1921339481}
+  - {fileID: 962065906}

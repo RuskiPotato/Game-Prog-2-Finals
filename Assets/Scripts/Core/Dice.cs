@@ -64,6 +64,7 @@ public class Dice : MonoBehaviour {
     public void ShowPower(int die, int mod, int total) {
         if (!gameObject.activeSelf) return;
         ClearPower();
+        Sfx.Play(SoundCue.PowerTick);
 
         if (powerGlow != null) {
             powerGlow.gameObject.SetActive(true);
@@ -75,6 +76,7 @@ public class Dice : MonoBehaviour {
         if (mod != 0 && modLabel != null) {
             modLabel.gameObject.SetActive(true);
             modLabel.text = mod.ToString("+0;-0");
+            Sfx.Play(SoundCue.PowerMod);
             modLabel.color = mod < 0 ? negativeModColor : positiveModColor;
             var rt = modLabel.rectTransform;
             Vector2 home = rt.anchoredPosition;
@@ -92,7 +94,7 @@ public class Dice : MonoBehaviour {
         int shown = die;
         seq.Append(DOTween.To(() => shown, v => { shown = v; label.text = shown.ToString(); }, total, mod == 0 ? 0.01f : powerCountDuration).SetEase(Ease.OutCubic));
         seq.Join(transform.DOPunchScale(Vector3.one * 0.25f, 0.3f, 6, 0.6f));
-        seq.AppendCallback(() => label.text = total.ToString());
+        seq.AppendCallback(() => { label.text = total.ToString(); Sfx.Play(SoundCue.PowerLand); });
     }
 
     void ClearPower() {

@@ -55,6 +55,7 @@ public class CardView : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 
     
     public void FadeIn(float delay) {
+        Sfx.Play(SoundCue.CardDraw);
         KillAlpha();
         fading = true;
         canvasGroup.alpha = 0f;

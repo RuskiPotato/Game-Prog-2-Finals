@@ -9,8 +9,8 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private RectTransform menuPanel;
     [SerializeField] private RectTransform[] buttons;
 
-    [Header("Party select (New Game opens this panel)")]
-    [SerializeField] private RectTransform partySelectPanel;   // has PartySelectController on it; leave inactive in the scene
+    [Header("Party select")]
+    [SerializeField] private RectTransform partySelectPanel;   
     [SerializeField] private float swapDuration = 0.25f;
 
     [Header("Timings")]
@@ -24,14 +24,12 @@ public class MainMenuController : MonoBehaviour
     private Vector3 menuScale = Vector3.one;     // each panel pops back to the size you authored, not to 1
     private Vector3 partyScale = Vector3.one;
 
-    // The scale you set in the editor; a panel saved at zero scale falls back to 1.
     private static Vector3 AuthoredScale(RectTransform rt)
     {
         Vector3 s = rt.localScale;
         return Mathf.Approximately(s.x, 0f) || Mathf.Approximately(s.y, 0f) ? Vector3.one : s;
     }
 
-    // New Game button: hide the main panel, pop the party select panel in.
     public void OpenPartySelect()
     {
         if (partySelectPanel == null) return;

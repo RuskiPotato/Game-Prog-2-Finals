@@ -65,7 +65,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\Editor\AddActTwoCheats.cs" />
-    <Compile Include="Assets\Main menu with parallax FREE\Editor\MenuEditor.cs" />
+    <Compile Include="Assets\Scripts\Editor\CreateSoundBank.cs" />
     <Compile Include="Assets\Editor\AssignCampaignConfig.cs" />
     <Compile Include="Assets\Scripts\Editor\AddSampleEnemiesToConfig.cs" />
     <Compile Include="Assets\Scripts\Editor\BattleHudMigrator.cs" />

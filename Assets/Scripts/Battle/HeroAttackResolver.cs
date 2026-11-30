@@ -289,12 +289,22 @@ public class HeroAttackResolver
 
         ctx.ResolvePlayerAttackRollDamage(total);
 
+        if (wonClash)
+            Sfx.Play(band == RollBand.Crushing ? SoundCue.HitCrushing : band == RollBand.Glancing ? SoundCue.HitGlancing : SoundCue.HitStandard);
+        else if (roll.Fumble)
+            Sfx.Play(SoundCue.Fumble);
+        else if (!tiedClash)
+            Sfx.Play(SoundCue.Miss);
+
         ctx.HeroLanded = wonClash;
         ctx.ClashTie = tiedClash;
 
         bool defiant =
             band == RollBand.Crushing &&
             boosted;
+
+        if (defiant && wonClash)
+            Sfx.Play(SoundCue.DefiantCrush);
 
         if (defiant)
             fate.AddFate(fate.DefiantCritDelta);
@@ -357,7 +367,10 @@ public class HeroAttackResolver
                 SkillEffectRunner.Apply(ctx, skill);
 
             if (enemy.IsDead)
+            {
+                Sfx.Play(SoundCue.EnemyDown);
                 fate.AddFate(fate.EnemyDefeatedDelta);
+            }
         }
         else if (tiedClash)
         {

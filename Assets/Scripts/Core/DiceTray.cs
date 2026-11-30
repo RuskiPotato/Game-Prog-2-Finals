@@ -43,6 +43,7 @@ public class DiceTray : MonoBehaviour {
         float step = 0.06f,
         int fortuneIndex = -1) {
         EnsureCapacity(count);
+        Sfx.Play(SoundCue.DiceTumble);
         for (float t = 0; t < seconds; t += step) {
             for (int i = 0; i < dice.Length; i++) {
                 if (i < count) {
@@ -62,6 +63,7 @@ public class DiceTray : MonoBehaviour {
     }
 
     public void ShowRoll(RollResult r) {
+        Sfx.Play(SoundCue.DiceSettle);
         EnsureCapacity(r.Dice == null ? 0 : r.Dice.Length);
         for (int i = 0; i < dice.Length; i++) {
             if (i < r.Dice.Length) {
@@ -76,6 +78,7 @@ public class DiceTray : MonoBehaviour {
 
     // Show fixed values (used for the enemy's clash dice). keptIndex gets the highlight colour.
     public void ShowValues(int[] values, int keptIndex) {
+        Sfx.Play(SoundCue.DiceSettle);
         EnsureCapacity(values == null ? 0 : values.Length);
         for (int i = 0; i < dice.Length; i++) {
             if (i < values.Length) {

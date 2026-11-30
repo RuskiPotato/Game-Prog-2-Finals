@@ -32,6 +32,7 @@ public class EncounterOutcome {
         }
         if (!run.Finished)                                      // loot waits for you on the map
             run.PendingReward = RewardLogic.Roll(gm.Campaign, Rng.Get(RngStream.Loot), bonusLoot);
+        Sfx.Play(SoundCue.Victory);
         yield return WaitContinue(ctx, $"{ctx.Enemy.DisplayName} defeated. +{reward} Gold.{extra}");
         if (run.Finished) {
             yield return WaitContinue(ctx, "Campaign complete! You have reached the end of Destiny's table.");
@@ -42,6 +43,7 @@ public class EncounterOutcome {
     public IEnumerator Defeat(BattleContext ctx) {
         var gm = ctx.Game; var fate = ctx.Fate;
         ctx.State = BattleState.Defeat; ctx.RaiseChanged();
+        Sfx.Play(SoundCue.Defeat);
         if (ctx.Scripted) {
             ctx.View.SetGm("Destiny: \"Is that really the best you can do?\"");
             yield return WaitContinue(ctx, "Table Wipe.");

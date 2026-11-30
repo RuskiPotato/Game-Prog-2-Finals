@@ -48,6 +48,8 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     readonly List<ICard> lastCombatCards = new List<ICard>();
 
     BattleContext lastCtx;
+    int lastFateTier = -1;
+    public static int EscapeHandledFrame = -1;     // PauseMenu skips Esc on a frame this script used it
     Coroutine gmHide;
 
     static void SetText(TMP_Text t, string s)
@@ -94,10 +96,10 @@ public partial class BattleHud : MonoBehaviour, IBattleView
             continueBtn.onClick.AddListener(() => ContinueClicked?.Invoke());
 
         if (hand != null)
-            hand.CardClicked += card => CardClicked?.Invoke(card);
+            hand.CardClicked += card => { Sfx.Play(SoundCue.CardPlay); CardClicked?.Invoke(card); };
 
         if (cheatPanel != null)
-            cheatPanel.CardClicked += card => CardClicked?.Invoke(card);
+            cheatPanel.CardClicked += card => { Sfx.Play(SoundCue.CheatUse); CardClicked?.Invoke(card); };
 
         if (partyView != null)
             partyView.HeroClicked += hero =>
@@ -135,10 +137,12 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
         if (cheatPanel != null && cheatPanel.IsOpen)
         {
+            EscapeHandledFrame = Time.frameCount;
             cheatPanel.Close();
         }
         else if (statusView != null && statusView.HasSelection)
         {
+            EscapeHandledFrame = Time.frameCount;
             statusView.ClearSelection();
         }
     }
@@ -212,6 +216,11 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     public void Refresh(BattleContext ctx)
     {
         lastCtx = ctx;
+
+        int fateTier = (int)FateState.TierOf(ctx.Fate.Fate);
+        if (lastFateTier >= 0 && fateTier != lastFateTier)
+            Sfx.Play(fateTier > lastFateTier ? SoundCue.FateTierUp : SoundCue.FateTierDown);
+        lastFateTier = fateTier;
 
         if (statusView != null)
             statusView.Refresh(ctx);

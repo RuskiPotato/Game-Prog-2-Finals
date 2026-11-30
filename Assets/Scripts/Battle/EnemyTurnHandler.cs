@@ -64,6 +64,7 @@ public class EnemyTurnHandler : ITurnHandler
                     dmg = Mathf.Max(0, (dmg + 1) / 2 - ctx.CardDefendReduction);
 
                 dmg = hero.ReceiveHit(dmg);
+                Sfx.Play(hero.IsDead ? SoundCue.HeroDown : SoundCue.HeroHit);
                 ctx.Log($"{enemy.DisplayName} strikes again at {hero.DisplayName} ({total} vs {def}): {dmg} damage.");
 
                 if (!hero.IsDead)
@@ -345,6 +346,7 @@ public class EnemyTurnHandler : ITurnHandler
         ctx.RecordEnemyHit(hero);          // so Flashback can put the hit back
         // Preserve statuses and shields.
         dmg = hero.ReceiveHit(dmg);
+        Sfx.Play(hero.IsDead ? SoundCue.HeroDown : SoundCue.HeroHit);
 
         ctx.Log(
             $"{enemy.DisplayName} uses {enemy.CurrentMoveName}: {dmg} damage."

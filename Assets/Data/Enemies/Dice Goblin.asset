@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dice Goblin
   m_EditorClassIdentifier: 
   id: loaded_die_goblin
-  displayName: 'Loaded Die Goblin'
+  displayName: Loaded Die Goblin
   hp: 40
   defenseDc: 10
   agi: 4
@@ -22,8 +22,8 @@ MonoBehaviour:
   damageBonus: 1
   goldReward: 16
   attacks: 1
-  attackName: 'Rigged Throw'
-  portrait: {fileID: 0}
+  attackName: Rigged Throw
+  portrait: {fileID: -789897171325816712, guid: c5d5d019653618d44bb890e9127e606f, type: 3}
   moves:
   - {fileID: 11400000, guid: 4fe322f8ac41ed2fa53ed204b9d97d31, type: 2}
   - {fileID: 11400000, guid: 6ac081804fa11b9326a9ab5858fd5f11, type: 2}

@@ -27,6 +27,7 @@ public class ChoicePanel : MonoBehaviour {
     void Awake() { if (root != null) root.SetActive(false); }
 
     public void Show(string title, string body, IList<ChoiceOption> options) {
+        Sfx.Play(SoundCue.PanelOpen);
         if (buttonPrefab == null || optionRoot == null) {
             Debug.LogError("ChoicePanel: assign Button Prefab and Option Root.", this);
             return;

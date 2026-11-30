@@ -213,6 +213,7 @@ public class ClashPresenter : MonoBehaviour
     public IEnumerator ClashApproach()
     {
         CardsApproach();
+        Sfx.Play(SoundCue.ClashApproach);
 
         // Re-read in case layout groups moved the units since Awake.
         CacheClashPositions();
@@ -276,6 +277,8 @@ public class ClashPresenter : MonoBehaviour
         bool tied)
     {
         CardsOutcome(heroWon, enemyWon, tied);
+        Sfx.Play(SoundCue.ClashImpact);
+        Sfx.Play(tied ? SoundCue.ClashTied : heroWon ? SoundCue.ClashWon : enemyWon ? SoundCue.ClashLost : SoundCue.Miss);
         yield return ClashOutcomeCore(heroWon, enemyWon, tied);
         CardsReset(0.22f);
     }

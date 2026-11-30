@@ -23,7 +23,7 @@ MonoBehaviour:
   goldReward: 15
   attacks: 1
   attackName: Club Pummel
-  portrait: {fileID: -7681572885522729204, guid: 86b8083ee307a36428c0d8f53b1426bb, type: 3}
+  portrait: {fileID: -8263163825340657688, guid: c5d5d019653618d44bb890e9127e606f, type: 3}
   moves:
   - {fileID: 11400000, guid: b9e9637766b81684f89f8e24f9fe0eee, type: 2}
   - {fileID: 11400000, guid: ceba3f09f4bc45747b034de908ee6b37, type: 2}
