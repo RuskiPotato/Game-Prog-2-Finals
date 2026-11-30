@@ -65,6 +65,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\Editor\AddActTwoCheats.cs" />
+    <Compile Include="Assets\Editor\Why.cs" />
+    <Compile Include="Assets\Editor\BuildScript.cs" />
     <Compile Include="Assets\Scripts\Editor\CreateSoundBank.cs" />
     <Compile Include="Assets\Editor\AssignCampaignConfig.cs" />
     <Compile Include="Assets\Scripts\Editor\AddSampleEnemiesToConfig.cs" />
