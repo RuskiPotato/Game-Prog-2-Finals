@@ -10,11 +10,26 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
-  m_Name: Skull Clubbing
+  m_Name: Move_Orc_Grab
   m_EditorClassIdentifier: 
-  moveName: Skull Clubbing
-  description: 
+  moveName: Grab
+  art: {fileID: 0}
+  description: 'Player gets grabbed
+
+
+    Strength Down'
+  moveType: 0
   selectionWeight: 1
   damageDie: 6
   damageBonus: 1
-  attackModifier: 0
+  attackModifier: 3
+  guardAmount: 0
+  damageReductionPercent: 0
+  defenseDurationTurns: 1
+  effects:
+  - effectType: 0
+    target: 0
+    statusEffect: 0
+    amount: 2
+    durationTurns: 3
+    chancePercent: 100

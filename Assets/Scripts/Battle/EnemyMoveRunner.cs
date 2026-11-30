@@ -54,7 +54,11 @@ public static class EnemyMoveRunner {
                     ctx.Log($"{target.DisplayName}: {StatusTracker.NameOf(e.statusEffect)} {e.amount} ({e.durationTurns}t).");
                     break;
                 case EnemyMoveEffectType.Heal:
-                    target.Heal(e.amount);
+                    int healAmount = e.healPercentMaxHp > 0f
+                        ? Mathf.RoundToInt(target.MaxHp * e.healPercentMaxHp / 100f)
+                        : e.amount;
+                    target.Heal(healAmount);
+                    ctx.Log($"{target.DisplayName} heals {healAmount} HP.");
                     break;
                 case EnemyMoveEffectType.GainGuard:
                     target.AddShield(e.amount);

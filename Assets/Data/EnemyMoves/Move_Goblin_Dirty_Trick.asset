@@ -10,17 +10,22 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
-  m_Name: NewEnemyMove
+  m_Name: Move_Goblin_Dirty_Trick
   m_EditorClassIdentifier: 
-  moveName: New Move
-  art: {fileID: 0}
+  moveName: Dirty Trick
   description: 
   moveType: 0
   selectionWeight: 1
-  damageDie: 4
+  damageDie: 2
   damageBonus: 1
   attackModifier: 0
   guardAmount: 0
   damageReductionPercent: 0
   defenseDurationTurns: 1
-  effects: []
+  effects:
+  - effectType: 1
+    target: 0
+    statusEffect: 4
+    amount: 1
+    durationTurns: 1
+    chancePercent: 0

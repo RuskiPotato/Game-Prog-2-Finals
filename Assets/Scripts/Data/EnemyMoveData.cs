@@ -60,6 +60,11 @@ public class EnemyMoveEffect
     [Header("Values")]
     public int amount = 1;
 
+    [Header("Healing")]
+    [Tooltip("For Heal effects only. 0 = use the flat amount above. Otherwise heals this percent of the target's Max HP.")]
+    [Range(0f, 100f)]
+    public float healPercentMaxHp = 0f;
+
     [Min(1)]
     public int durationTurns = 1;
 

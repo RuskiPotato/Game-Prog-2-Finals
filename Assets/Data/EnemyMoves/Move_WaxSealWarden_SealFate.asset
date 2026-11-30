@@ -34,5 +34,6 @@ MonoBehaviour:
     target: 1
     statusEffect: 0
     amount: 3
+    healPercentMaxHp: 15
     durationTurns: 1
     chancePercent: 100

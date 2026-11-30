@@ -18,40 +18,92 @@ public class BattleInput {
 
     public void PressAttack() => Choose(PlayerAction.Attack);
     public void PressDefend() => Choose(PlayerAction.Defend);
+
     public void PressSkill(SkillData skill) {
-        if (skill == null || !ctx.CanAct || ChosenAction != PlayerAction.None || !ctx.Cooldowns.IsReady(skill)) return;
+        if (skill == null || !ctx.CanAct || ChosenAction != PlayerAction.None || !ctx.Cooldowns.IsReady(skill))
+            return;
+
         ChosenSkill = skill;
+
+        // Support skills that target another hero 
+        if (NeedsAllyTarget(skill)) {
+            ctx.ActiveSkill = skill;
+            ctx.AllyTarget = null;
+            ctx.RaiseChanged();
+            return;
+        }
+
         Choose(PlayerAction.Skill);
     }
+
     public void PressCombatCard(CombatCardData card) {
-        if (card != null) PressCombatCard(new CombatCardInstance(card));
+        if (card != null)
+            PressCombatCard(new CombatCardInstance(card));
     }
+
     public void PressCombatCard(CombatCardInstance card) {
-        if (card == null || !ctx.CanAct || ChosenAction != PlayerAction.None) return;
+        if (card == null || !ctx.CanAct || ChosenAction != PlayerAction.None)
+            return;
+
         ChosenCombatCard = card;
-        Choose(card.Data.action == CombatCardAction.Attack ? PlayerAction.Attack : PlayerAction.Defend);
+        Choose(card.Data.action == CombatCardAction.Attack
+            ? PlayerAction.Attack
+            : PlayerAction.Defend);
     }
 
     void Choose(PlayerAction a) {
-        if (!ctx.CanAct || ChosenAction != PlayerAction.None) return;
+        if (!ctx.CanAct || ChosenAction != PlayerAction.None)
+            return;
+
         ChosenAction = a;
         ctx.CanAct = false;
         ActionChosen?.Invoke();
     }
 
     public void PressCheat(CheatData cheat) {
-        if (!ctx.CanAct || ChosenAction != PlayerAction.None) return;
+        if (!ctx.CanAct || ChosenAction != PlayerAction.None)
+            return;
+
         CheatRequested?.Invoke(cheat);
     }
 
-    // Click an ally to aim the next Ally-targeted skill at them (before choosing the skill).
     public void SelectAlly(HeroUnit hero) {
-        if (hero == null || hero.IsDead || !ctx.CanAct) return;
+        if (hero == null || hero.IsDead || !ctx.CanAct)
+            return;
+
+        if (!NeedsAllyTarget(ctx.ActiveSkill))
+            return;
+
+        if (hero == ctx.Hero)
+            return;
+
         ctx.AllyTarget = hero;
-        ctx.RaiseChanged();
+        Choose(PlayerAction.Skill);
     }
 
-    public void PressAccept() { if (AcceptingReaction) ChosenReaction = Reaction.Accept; }
-    public void PressReroll() { if (AcceptingReaction) ChosenReaction = Reaction.Reroll; }
-    public void PressContinue() { ContinuePressed = true; }
+    static bool NeedsAllyTarget(SkillData skill) {
+        if (skill == null || skill.effects == null)
+            return false;
+
+        foreach (var effect in skill.effects) {
+            if (effect != null && effect.target == SkillEffectTarget.Ally)
+                return true;
+        }
+
+        return false;
+    }
+
+    public void PressAccept() {
+        if (AcceptingReaction)
+            ChosenReaction = Reaction.Accept;
+    }
+
+    public void PressReroll() {
+        if (AcceptingReaction)
+            ChosenReaction = Reaction.Reroll;
+    }
+
+    public void PressContinue() {
+        ContinuePressed = true;
+    }
 }

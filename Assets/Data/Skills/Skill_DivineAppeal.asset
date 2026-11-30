@@ -26,13 +26,13 @@ MonoBehaviour:
   attackRollModifier: 0
   effects:
   - effectType: 0
-    target: 0
+    target: 2
     statusEffect: 0
     amount: 6
     durationTurns: 1
     chancePercent: 100
   - effectType: 1
-    target: 0
+    target: 2
     statusEffect: 0
     amount: 4
     durationTurns: 1
