@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d6a1be923b56774aa52dee8697a882a, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: 
+  sounds:
+  - cue: 0
+    clips:
+    - {fileID: 8300000, guid: 52de2a265e1d67a4d98f76de1da9c7b8, type: 3}
+    volume: 0.4
+    pitch: {x: 1, y: 1}
+    cooldown: 0.3
+  - cue: 10
+    clips: []
+    volume: 0.5
+    pitch: {x: 1, y: 1}
+    cooldown: 0
+  - cue: 11
+    clips:
+    - {fileID: 8300000, guid: e68ee25dad93e044487d4b02406c652d, type: 3}
+    volume: 0.6
+    pitch: {x: 0, y: 0}
+    cooldown: 0
+  - cue: 12
+    clips:
+    - {fileID: 8300000, guid: 090b71c64189f5b4180aadc3126fe0d1, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+    cooldown: 0
+  - cue: 8
+    clips:
+    - {fileID: 8300000, guid: bfa49beb210fefb4d9ba7b72b65ab0e9, type: 3}
+    volume: 0.2
+    pitch: {x: 1, y: 1}
+    cooldown: 0
+  - cue: 7
+    clips:
+    - {fileID: 8300000, guid: 50187315e9b640743bdc8993dcbb446f, type: 3}
+    volume: 0.2
+    pitch: {x: 1, y: 1}
+    cooldown: 0
+  - cue: 30
+    clips:
+    - {fileID: 8300000, guid: 3736de6cc8a5b4e4b8d1130b228afb10, type: 3}
+    volume: 0.3
+    pitch: {x: 1, y: 1}
+    cooldown: 0.5
+  - cue: 23
+    clips:
+    - {fileID: 8300000, guid: 879d78c2d2fe95549acc674fae2f0c96, type: 3}
+    volume: 0.2
+    pitch: {x: 1, y: 1}
+    cooldown: 0
+  - cue: 31
+    clips:
+    - {fileID: 8300000, guid: 3736de6cc8a5b4e4b8d1130b228afb10, type: 3}
+    volume: 0.2
+    pitch: {x: 1, y: 1}
+    cooldown: 0
+  music:
+  - cue: 3
+    clip: {fileID: 8300000, guid: 1c2ae7a8144791a4c87b320e6ad0109f, type: 3}
+    volume: 0.2
+    loop: 1
+  - cue: 1
+    clip: {fileID: 8300000, guid: 287a2f1afc2ee9b4484879463263b3d5, type: 3}
+    volume: 0.2
+    loop: 1
+  - cue: 4
+    clip: {fileID: 8300000, guid: a5efde9e721e7724995b1c5be772dd84, type: 3}
+    volume: 0.2
+    loop: 1
+  - cue: 4
+    clip: {fileID: 8300000, guid: f17765b23600a0246883916c14464ab0, type: 3}
+    volume: 0.325
+    loop: 1
+  - cue: 2
+    clip: {fileID: 8300000, guid: f04b6985474d146498e9cecf5ef67c6f, type: 3}
+    volume: 0.325
+    loop: 1
+  - cue: 3
+    clip: {fileID: 8300000, guid: 9081142f75d69a940811f4b3d1bd6f65, type: 3}
+    volume: 0.325
+    loop: 1
+  - cue: 3
+    clip: {fileID: 8300000, guid: a20e1b95c545d5a4d84dba33587550bd, type: 3}
+    volume: 0.325
+    loop: 1

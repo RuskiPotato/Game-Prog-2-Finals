@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0615cb15946cbd8479533491fada665f, type: 3}
+  m_Name: CampaignConfig
+  m_EditorClassIdentifier: 
+  mapScene: Campaign
+  lootPool:
+  - {fileID: 11400000, guid: c45b54eefd136ec167c80cbd7db5ebb6, type: 2}
+  - {fileID: 11400000, guid: 3d4a092af7f9f77126d83499722a08dd, type: 2}
+  - {fileID: 11400000, guid: 9acf3531ccbf7a75383050115f775a44, type: 2}
+  - {fileID: 11400000, guid: 49d5f4788150e2c053237fb55386c9d6, type: 2}
+  - {fileID: 11400000, guid: 6a15a06583d46eff1a81450a195d53bc, type: 2}
+  - {fileID: 11400000, guid: da4a02466e5e0a8c3258bbedbd0af565, type: 2}
+  - {fileID: 11400000, guid: a932c16ef1907923e1d6270a80fa2ff8, type: 2}
+  - {fileID: 11400000, guid: 45eb8ee08d0632feaaef5331f2265a36, type: 2}
+  - {fileID: 11400000, guid: eb970a578a808b279db1a6aeda3a319e, type: 2}
+  - {fileID: 11400000, guid: 8496935908c3471989a140a28d78e2ed, type: 2}
+  - {fileID: 11400000, guid: 8683553e274a47c5938e3ebc8fdf7b96, type: 2}
+  - {fileID: 11400000, guid: 192e10d0bfa94d4eb1ed743c374fabcc, type: 2}
+  - {fileID: 11400000, guid: 1236011f47da4124a56b29a568cd3e27, type: 2}
+  rewardChoices: 3
+  eliteExtraChoices: 1
+  skipRewardGold: 10
+  shopStock:
+  - card: {fileID: 11400000, guid: c45b54eefd136ec167c80cbd7db5ebb6, type: 2}
+    price: 45
+  - card: {fileID: 11400000, guid: 3d4a092af7f9f77126d83499722a08dd, type: 2}
+    price: 30
+  - card: {fileID: 11400000, guid: 9acf3531ccbf7a75383050115f775a44, type: 2}
+    price: 30
+  - card: {fileID: 11400000, guid: 49d5f4788150e2c053237fb55386c9d6, type: 2}
+    price: 55
+  - card: {fileID: 11400000, guid: 6a15a06583d46eff1a81450a195d53bc, type: 2}
+    price: 55
+  - card: {fileID: 11400000, guid: da4a02466e5e0a8c3258bbedbd0af565, type: 2}
+    price: 40
+  - card: {fileID: 11400000, guid: b7dc06e04089e633d54ca84cfec11c59, type: 2}
+    price: 85
+  - card: {fileID: 11400000, guid: aee9ab6262cda738b626b6811fe6be1f, type: 2}
+    price: 80
+  - card: {fileID: 11400000, guid: a932c16ef1907923e1d6270a80fa2ff8, type: 2}
+    price: 25
+  - card: {fileID: 11400000, guid: 45eb8ee08d0632feaaef5331f2265a36, type: 2}
+    price: 25
+  - card: {fileID: 11400000, guid: eb970a578a808b279db1a6aeda3a319e, type: 2}
+    price: 45
+  - card: {fileID: 11400000, guid: 8fbe1225b156b6a109764c3d7b0cfe92, type: 2}
+    price: 70
+  - card: {fileID: 11400000, guid: 8496935908c3471989a140a28d78e2ed, type: 2}
+    price: 20
+  - card: {fileID: 11400000, guid: 8683553e274a47c5938e3ebc8fdf7b96, type: 2}
+    price: 25
+  - card: {fileID: 11400000, guid: 192e10d0bfa94d4eb1ed743c374fabcc, type: 2}
+    price: 25
+  - card: {fileID: 11400000, guid: 1236011f47da4124a56b29a568cd3e27, type: 2}
+    price: 25
+  shopCardSlots: 3
+  healPrice: 15
+  healAmount: 10
+  layLowPrice: 20
+  layLowSuspicion: 15
+  snackSuspicion: 10
+  bluffGold: 25
+  bluffFailFate: 8
+  concedeGold: 15
+  concedeFateDrop: 5
+  retryMoraleLoss: 10

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f1282b81ae8dc145891150608aa5470, type: 3}
+  m_Name: Wizard
+  m_EditorClassIdentifier: 
+  id: Wizard
+  displayName: Wizard
+  description: Uses magic to deal damage, or support the team
+  portrait: {fileID: 830018559113606779, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
+  baseStats:
+    hp: 22
+    str: 1
+    mag: 5
+    agi: 4
+    cunning: 8
+  attackStat: 1
+  weaponDie: 6
+  skills:
+  - {fileID: 11400000, guid: 543b2a9309713b5e95fa5c3242bb2c9b, type: 2}
+  passives:
+  - 'Oracle of Spite: sees the next Malice tier at all times.'
+  - Read the Tell costs 0 Gall.
+  startingAudacity: 3
+  cheatCostMods:
+  - cheatId: read_your_fate
+    delta: -9

@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 11062a720f663ec489110816fd541775
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5483092053474126783
+    second: Lezard1_0
+  - first:
+      213: -6760582506438282028
+    second: Lezard1_1
+  - first:
+      213: -7281021353674174735
+    second: Lezard1_2
+  - first:
+      213: 3059266399518662728
+    second: Lezard1_3
+  - first:
+      213: -5265859855746511293
+    second: Lezard1_4
+  - first:
+      213: -1485190572854551252
+    second: Lezard1_5
+  - first:
+      213: -3835052974758984790
+    second: Lezard1_6
+  - first:
+      213: -5915524751206045686
+    second: Lezard1_7
+  - first:
+      213: 5058356816085717092
+    second: Lezard1_8
+  - first:
+      213: 4545246465397103890
+    second: Lezard1_9
+  - first:
+      213: -6954717718992897145
+    second: Lezard1_10
+  - first:
+      213: 738940711646941416
+    second: Lezard1_11
+  - first:
+      213: 5149210246069776591
+    second: Lezard1_12
+  - first:
+      213: 2429030085783951345
+    second: Lezard1_13
+  - first:
+      213: -719538249632831646
+    second: Lezard1_14
+  - first:
+      213: 8336576548971947031
+    second: Lezard1_15
+  - first:
+      213: -441493147018928536
+    second: Lezard1_16
+  - first:
+      213: -4334090433812039325
+    second: Lezard1_17
+  - first:
+      213: -3026548170739652875
+    second: Lezard1_18
+  - first:
+      213: 4108994744096631698
+    second: Lezard1_19
+  - first:
+      213: -4177372119944632942
+    second: Lezard1_20
+  - first:
+      213: 5566690052126171220
+    second: Lezard1_21
+  - first:
+      213: 8046889182096001356
+    second: Lezard1_22
+  - first:
+      213: -718480693198484730
+    second: Lezard1_23
+  - first:
+      213: -7194772482237601748
+    second: Lezard1_24
+  - first:
+      213: 9026534086974837615
+    second: Lezard1_25
+  - first:
+      213: -3525838302997696441
+    second: Lezard1_26
+  - first:
+      213: -3180287428812724386
+    second: Lezard1_27
+  - first:
+      213: -5768209722468009308
+    second: Lezard1_28
+  - first:
+      213: -6561291480967579097
+    second: Lezard1_29
+  - first:
+      213: -6719638680823740212
+    second: Lezard1_30
+  - first:
+      213: 5013799469581029850
+    second: Lezard1_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lezard1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbba7160c2bd71c40800000000000000
+      internalID: 5483092053474126783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 230
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4b60d87069d22a0800000000000000
+      internalID: -6760582506438282028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_2
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 231
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe8734c7ad94fa90800000000000000
+      internalID: -7281021353674174735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_3
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 230
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8402998e492b47a20800000000000000
+      internalID: 3059266399518662728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_4
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 232
+        width: 66
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e4d356c58ebe6b0800000000000000
+      internalID: -5265859855746511293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_5
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 231
+        width: 65
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dde39fa0b836be0800000000000000
+      internalID: -1485190572854551252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_6
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 231
+        width: 65
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa38fa073a727cac0800000000000000
+      internalID: -3835052974758984790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_7
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 231
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a082550a495d7eda0800000000000000
+      internalID: -5915524751206045686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 155
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46017f159b4e23640800000000000000
+      internalID: 5058356816085717092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 156
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d189a1495f31f30800000000000000
+      internalID: 4545246465397103890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_10
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 156
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b305e0511eb7f90800000000000000
+      internalID: -6954717718992897145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 155
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e05ac389ae314a00800000000000000
+      internalID: 738940711646941416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_12
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 154
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc07ac6ef6ba57740800000000000000
+      internalID: 5149210246069776591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_13
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 155
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f793e35ef5a5b120800000000000000
+      internalID: 2429030085783951345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_14
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 155
+        width: 65
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267245436cfa306f0800000000000000
+      internalID: -719538249632831646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_15
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 155
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7142354c33871b370800000000000000
+      internalID: 8336576548971947031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 78
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eda2962508fd9f0800000000000000
+      internalID: -441493147018928536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_17
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 79
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369f634a6b73ad3c0800000000000000
+      internalID: -4334090433812039325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_18
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 79
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6647b597a8ff5d0800000000000000
+      internalID: -3026548170739652875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_19
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 78
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba3d903f4160930800000000000000
+      internalID: 4108994744096631698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_20
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 77
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2956418803ef606c0800000000000000
+      internalID: -4177372119944632942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_21
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 78
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4506eabdb1bd04d40800000000000000
+      internalID: 5566690052126171220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_22
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 78
+        width: 65
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4904cda31b4caf60800000000000000
+      internalID: 8046889182096001356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_23
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 78
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b8defbd917706f0800000000000000
+      internalID: -718480693198484730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28e8740c88072c90800000000000000
+      internalID: -7194772482237601748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_25
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63171f6de0b44d70800000000000000
+      internalID: 9026534086974837615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_26
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 53
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7403b5e7eb4b11fc0800000000000000
+      internalID: -3525838302997696441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_27
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e572af1fe695dd3d0800000000000000
+      internalID: -3180287428812724386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_28
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaf65691d333ffa0800000000000000
+      internalID: -5768209722468009308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_29
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a7129492c91f4a0800000000000000
+      internalID: -6561291480967579097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_30
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 0
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8c682d83c0fb2a0800000000000000
+      internalID: -6719638680823740212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lezard1_31
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad15b67ad08949540800000000000000
+      internalID: 5013799469581029850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lezard1_0: 5483092053474126783
+      Lezard1_1: -6760582506438282028
+      Lezard1_10: -6954717718992897145
+      Lezard1_11: 738940711646941416
+      Lezard1_12: 5149210246069776591
+      Lezard1_13: 2429030085783951345
+      Lezard1_14: -719538249632831646
+      Lezard1_15: 8336576548971947031
+      Lezard1_16: -441493147018928536
+      Lezard1_17: -4334090433812039325
+      Lezard1_18: -3026548170739652875
+      Lezard1_19: 4108994744096631698
+      Lezard1_2: -7281021353674174735
+      Lezard1_20: -4177372119944632942
+      Lezard1_21: 5566690052126171220
+      Lezard1_22: 8046889182096001356
+      Lezard1_23: -718480693198484730
+      Lezard1_24: -7194772482237601748
+      Lezard1_25: 9026534086974837615
+      Lezard1_26: -3525838302997696441
+      Lezard1_27: -3180287428812724386
+      Lezard1_28: -5768209722468009308
+      Lezard1_29: -6561291480967579097
+      Lezard1_3: 3059266399518662728
+      Lezard1_30: -6719638680823740212
+      Lezard1_31: 5013799469581029850
+      Lezard1_4: -5265859855746511293
+      Lezard1_5: -1485190572854551252
+      Lezard1_6: -3835052974758984790
+      Lezard1_7: -5915524751206045686
+      Lezard1_8: 5058356816085717092
+      Lezard1_9: 4545246465397103890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

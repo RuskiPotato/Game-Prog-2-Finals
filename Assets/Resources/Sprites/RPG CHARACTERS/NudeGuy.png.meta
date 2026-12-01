@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 50183a843dc23534a8c0c81e336e87bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6639569937448415543
+    second: NudeGuy_0
+  - first:
+      213: -8735225770772645126
+    second: NudeGuy_1
+  - first:
+      213: -1383430669299486952
+    second: NudeGuy_2
+  - first:
+      213: 2082256694933346227
+    second: NudeGuy_3
+  - first:
+      213: -9091014870312253757
+    second: NudeGuy_4
+  - first:
+      213: -5751731777558558254
+    second: NudeGuy_5
+  - first:
+      213: -7792479501396572092
+    second: NudeGuy_6
+  - first:
+      213: 3275647304978093947
+    second: NudeGuy_7
+  - first:
+      213: 5627085916171782755
+    second: NudeGuy_8
+  - first:
+      213: 2811480355396954322
+    second: NudeGuy_9
+  - first:
+      213: 7348104268908385753
+    second: NudeGuy_10
+  - first:
+      213: 527377987185006565
+    second: NudeGuy_11
+  - first:
+      213: 3819124209264204474
+    second: NudeGuy_12
+  - first:
+      213: 8743381556517901353
+    second: NudeGuy_13
+  - first:
+      213: -1410232384813456254
+    second: NudeGuy_14
+  - first:
+      213: -7893499169660410203
+    second: NudeGuy_15
+  - first:
+      213: -7655912193760686478
+    second: NudeGuy_16
+  - first:
+      213: -6697036188218408421
+    second: NudeGuy_17
+  - first:
+      213: -5041494538345200030
+    second: NudeGuy_18
+  - first:
+      213: -1431359513421928948
+    second: NudeGuy_19
+  - first:
+      213: -2918083134333888174
+    second: NudeGuy_20
+  - first:
+      213: -3762321611467190929
+    second: NudeGuy_21
+  - first:
+      213: -2650309346098443841
+    second: NudeGuy_22
+  - first:
+      213: 7997409253469347046
+    second: NudeGuy_23
+  - first:
+      213: -8760283132201402160
+    second: NudeGuy_24
+  - first:
+      213: -1294416241098136293
+    second: NudeGuy_25
+  - first:
+      213: -192911788824329050
+    second: NudeGuy_26
+  - first:
+      213: -4323848863515671949
+    second: NudeGuy_27
+  - first:
+      213: -2855340653589686751
+    second: NudeGuy_28
+  - first:
+      213: -6371354494070215123
+    second: NudeGuy_29
+  - first:
+      213: 8529376694227664971
+    second: NudeGuy_30
+  - first:
+      213: 974757645974924094
+    second: NudeGuy_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NudeGuy_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 232
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce4601e1528bd3a0800000000000000
+      internalID: -6639569937448415543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 231
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa3244517e36c680800000000000000
+      internalID: -8735225770772645126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 231
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fe501d2211dcce0800000000000000
+      internalID: -1383430669299486952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_3
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 231
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b75ea88e69a5ec10800000000000000
+      internalID: 2082256694933346227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_4
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 232
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c68e37442a36d180800000000000000
+      internalID: -9091014870312253757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_5
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 231
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9cb4b1c6ebd20b0800000000000000
+      internalID: -5751731777558558254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 231
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4488eb70e2d8bd390800000000000000
+      internalID: -7792479501396572092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_7
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 231
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b775fa66edf657d20800000000000000
+      internalID: 3275647304978093947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 155
+        width: 33
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ac502c3dc671e40800000000000000
+      internalID: 5627085916171782755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 156
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8ac64cc72640720800000000000000
+      internalID: 2811480355396954322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 156
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5d0d096e5b9f560800000000000000
+      internalID: 7348104268908385753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 155
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7d5843c7f915700800000000000000
+      internalID: 527377987185006565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_12
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 155
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba9946db31400530800000000000000
+      internalID: 3819124209264204474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_13
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 155
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92493f3833bb65970800000000000000
+      internalID: 8743381556517901353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 155
+        width: 31
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28421742e19dd6ce0800000000000000
+      internalID: -1410232384813456254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_15
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 155
+        width: 30
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6ec85a358a47290800000000000000
+      internalID: -7893499169660410203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_16
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 78
+        width: 33
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e005b2c6cb0c590800000000000000
+      internalID: -7655912193760686478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_17
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 79
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b124e49b1195f03a0800000000000000
+      internalID: -6697036188218408421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_18
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 79
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266ccd8ad63090ab0800000000000000
+      internalID: -5041494538345200030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_19
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 78
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c062c903b1ac22ce0800000000000000
+      internalID: -1431359513421928948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_20
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 78
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25958f899d2e087d0800000000000000
+      internalID: -2918083134333888174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_21
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 78
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d09b19d6c89cbc0800000000000000
+      internalID: -3762321611467190929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_22
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 78
+        width: 31
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb987e011b5383bd0800000000000000
+      internalID: -2650309346098443841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_23
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 78
+        width: 30
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec567c08518cfe60800000000000000
+      internalID: 7997409253469347046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d00a4db7e83d6680800000000000000
+      internalID: -8760283132201402160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_25
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 0
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1569dd694f490ee0800000000000000
+      internalID: -1294416241098136293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_26
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 0
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4042a00c3a25df0800000000000000
+      internalID: -192911788824329050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_27
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3720cab0e5a9ef3c0800000000000000
+      internalID: -4323848863515671949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_28
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1261e06cdcacf58d0800000000000000
+      internalID: -2855340653589686751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_29
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 0
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e2bd238d66497a0800000000000000
+      internalID: -6371354494070215123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_30
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 0
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b408feea9ee6e5670800000000000000
+      internalID: 8529376694227664971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NudeGuy_31
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 0
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b6e6e1ae8078d00800000000000000
+      internalID: 974757645974924094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NudeGuy_0: -6639569937448415543
+      NudeGuy_1: -8735225770772645126
+      NudeGuy_10: 7348104268908385753
+      NudeGuy_11: 527377987185006565
+      NudeGuy_12: 3819124209264204474
+      NudeGuy_13: 8743381556517901353
+      NudeGuy_14: -1410232384813456254
+      NudeGuy_15: -7893499169660410203
+      NudeGuy_16: -7655912193760686478
+      NudeGuy_17: -6697036188218408421
+      NudeGuy_18: -5041494538345200030
+      NudeGuy_19: -1431359513421928948
+      NudeGuy_2: -1383430669299486952
+      NudeGuy_20: -2918083134333888174
+      NudeGuy_21: -3762321611467190929
+      NudeGuy_22: -2650309346098443841
+      NudeGuy_23: 7997409253469347046
+      NudeGuy_24: -8760283132201402160
+      NudeGuy_25: -1294416241098136293
+      NudeGuy_26: -192911788824329050
+      NudeGuy_27: -4323848863515671949
+      NudeGuy_28: -2855340653589686751
+      NudeGuy_29: -6371354494070215123
+      NudeGuy_3: 2082256694933346227
+      NudeGuy_30: 8529376694227664971
+      NudeGuy_31: 974757645974924094
+      NudeGuy_4: -9091014870312253757
+      NudeGuy_5: -5751731777558558254
+      NudeGuy_6: -7792479501396572092
+      NudeGuy_7: 3275647304978093947
+      NudeGuy_8: 5627085916171782755
+      NudeGuy_9: 2811480355396954322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
