@@ -3,10 +3,11 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using DG.Tweening;
 
 
 public class BattleStatusView : MonoBehaviour
-{
+{ 
     [Header("Fate")]
     public GameObject fatePanel;
     public DiamondMeter fateMeter;
@@ -26,6 +27,9 @@ public class BattleStatusView : MonoBehaviour
     public Slider moraleBar;
     public TMP_Text moraleTierText;
     public TMP_Text moraleDetailText;
+
+    [Header("Animation Settings")]
+    public float barAnimDuration = 0.35f; 
 
     [Header("Under-unit HP")]
     public UnitHpTag heroHpTag, enemyHpTag;
@@ -89,6 +93,20 @@ public class BattleStatusView : MonoBehaviour
     {
         if (g != null && g.activeSelf != on)
             g.SetActive(on);
+    }
+
+    void SetSlider(Slider s, float targetValue)
+    {
+        if (s == null) return;
+        s.DOKill(); 
+
+        if (!s.gameObject.activeInHierarchy)
+        {
+            s.value = targetValue;
+            return;
+        }
+
+        s.DOValue(targetValue, barAnimDuration).SetEase(Ease.OutCubic);
     }
 
     void Awake()
@@ -206,18 +224,14 @@ public class BattleStatusView : MonoBehaviour
         SetText(goldText, $"Gold: {fate.Gold}");
 
         SetActive(suspicionPanel, revealed);
-
-        if (suspicionBar != null)
-            suspicionBar.value = fate.Suspicion / 100f;
+        SetSlider(suspicionBar, fate.Suspicion / 100f);
 
         SetText(suspicionTierText, SuspicionInfo.TierOf(fate.Suspicion).ToString());
         SetText(suspicionDetailText,
             $"{fate.Suspicion}/100  -  check DC {SuspicionInfo.CheckDc(fate.Suspicion)}");
 
         SetActive(moralePanel, revealed && !fate.SoloMode);
-
-        if (moraleBar != null)
-            moraleBar.value = fate.Morale / 100f;
+        SetSlider(moraleBar, fate.Morale / 100f);
 
         SetText(moraleTierText, MoraleName(fate.Morale));
         SetText(moraleDetailText,
@@ -240,12 +254,8 @@ public class BattleStatusView : MonoBehaviour
         SetText(heroText,
             $"{ctx.Hero.DisplayName}  HP {ctx.Hero.Hp}/{ctx.Hero.MaxHp}");
 
-        if (heroHpBar != null)
-        {
-            heroHpBar.value = ctx.Hero.MaxHp > 0
-                ? (float)ctx.Hero.Hp / ctx.Hero.MaxHp
-                : 0f;
-        }
+        SetSlider(heroHpBar, ctx.Hero.MaxHp > 0
+            ? (float)ctx.Hero.Hp / ctx.Hero.MaxHp : 0f); 
 
         SetText(audacityText, $"Audacity: {fate.Audacity}");
 
@@ -261,9 +271,9 @@ public class BattleStatusView : MonoBehaviour
         {
             enemyHpBar.gameObject.SetActive(!ctx.Scripted);
 
-            enemyHpBar.value = ctx.Enemy.MaxHp > 0
+            SetSlider(enemyHpBar, ctx.Enemy.MaxHp > 0
                 ? (float)ctx.Enemy.Hp / ctx.Enemy.MaxHp
-                : 0f;
+                : 0f); 
         }
 
         if (heroHpTag != null)
@@ -565,5 +575,13 @@ public class BattleStatusView : MonoBehaviour
         }
 
         turnOrderText.text = sb.ToString();
+    }
+
+    void OnDestroy()
+    {
+        if (suspicionBar != null) suspicionBar.DOKill();
+        if (moraleBar != null) moraleBar.DOKill();
+        if (heroHpBar != null) heroHpBar.DOKill();
+        if (enemyHpBar != null) enemyHpBar.DOKill();
     }
 }

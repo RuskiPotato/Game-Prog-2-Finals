@@ -157,9 +157,11 @@
     <Compile Include="Assets\Scripts\Battle\BattleTypes.cs" />
     <Compile Include="Assets\Scripts\Tests\AllInTests.cs" />
     <Compile Include="Assets\Scripts\Data\DefendCardData.cs" />
+    <Compile Include="Assets\Scripts\UI\PanelPopUp.cs" />
     <Compile Include="Assets\Scripts\UI\UnitSelectable.cs" />
     <Compile Include="Assets\Scripts\Data\LoadedDiceCheat.cs" />
     <Compile Include="Assets\Scripts\UI\BattleStatusView.cs" />
+    <Compile Include="Assets\Scripts\UI\CampaignIntro.cs" />
     <Compile Include="Assets\Scripts\UI\ClashPresenter.cs" />
     <Compile Include="Assets\Scripts\Data\CheatData.cs" />
     <Compile Include="Assets\Scripts\Core\StatusTracker.cs" />

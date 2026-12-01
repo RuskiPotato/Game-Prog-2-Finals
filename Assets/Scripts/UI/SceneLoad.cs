@@ -3,7 +3,7 @@ using UnityEngine;
 public class SceneLoad : MonoBehaviour
 {
     [SerializeField] private CanvasGroup fadeCanvasGroup;
-    [SerializeField] private float fadeDuration = 0.75f;
+    [SerializeField] private float fadeDuration = 0.99f;
     [SerializeField] private Ease fadeEase = Ease.OutQuad;
 
     private void Awake()

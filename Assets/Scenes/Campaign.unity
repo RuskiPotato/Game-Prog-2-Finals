@@ -777,8 +777,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -46.268677, y: 37.014893}
+  m_SizeDelta: {x: 228.2585, y: 240.5969}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &503189701
 MonoBehaviour:
@@ -793,7 +793,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.15427868, g: 0.11758632, b: 0.16981131, a: 0.68235296}
+  m_Color: {r: 0.15427868, g: 0.11758632, b: 0.16981131, a: 0.78431374}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -829,6 +829,7 @@ GameObject:
   - component: {fileID: 526777820}
   - component: {fileID: 526777822}
   - component: {fileID: 526777821}
+  - component: {fileID: 526777824}
   m_Layer: 5
   m_Name: NodesPanel
   m_TagString: Untagged
@@ -855,7 +856,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 722, y: -4.258972}
+  m_AnchoredPosition: {x: 722, y: -4.259033}
   m_SizeDelta: {x: -1571.605, y: -445.251}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &526777821
@@ -896,6 +897,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 526777819}
   m_CullTransparentMesh: 1
+--- !u!225 &526777824
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 526777819}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &624847830
 GameObject:
   m_ObjectHideFlags: 0
@@ -907,7 +920,6 @@ GameObject:
   - component: {fileID: 624847831}
   - component: {fileID: 624847833}
   - component: {fileID: 624847832}
-  - component: {fileID: 624847834}
   m_Layer: 5
   m_Name: BackgroundMap
   m_TagString: Untagged
@@ -972,20 +984,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 624847830}
   m_CullTransparentMesh: 1
---- !u!114 &624847834
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 624847830}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 22946b75a4a458148afaa8ed3782ed85, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  parallaxFactor: 0.5
-  lockVertical: 1
 --- !u!1 &715938553
 GameObject:
   m_ObjectHideFlags: 0
@@ -997,6 +995,7 @@ GameObject:
   - component: {fileID: 715938554}
   - component: {fileID: 715938556}
   - component: {fileID: 715938555}
+  - component: {fileID: 715938558}
   m_Layer: 5
   m_Name: TopPanel
   m_TagString: Untagged
@@ -1026,8 +1025,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.93725586, y: 473.4059}
-  m_SizeDelta: {x: 57.763, y: -886.869}
+  m_AnchoredPosition: {x: 0.70861816, y: 483.3814}
+  m_SizeDelta: {x: 85.807, y: -866.9181}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &715938555
 MonoBehaviour:
@@ -1067,6 +1066,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 715938553}
   m_CullTransparentMesh: 1
+--- !u!225 &715938558
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 715938553}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &938710806
 GameObject:
   m_ObjectHideFlags: 0
@@ -1707,8 +1718,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -16.35498, y: -526.47034}
-  m_SizeDelta: {x: 119.934, y: -1036.155}
+  m_AnchoredPosition: {x: -16.35498, y: -538.7186}
+  m_SizeDelta: {x: 119.934, y: -1011.6584}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1298370915
 MonoBehaviour:
@@ -2039,8 +2050,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000030518, y: 244}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 0.000019073, y: 249}
+  m_SizeDelta: {x: 242.67, y: 80.6672}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1347271305
 MonoBehaviour:
@@ -2089,7 +2100,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 47.75
+  m_fontSize: 57.95
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2288,7 +2299,6 @@ GameObject:
   - component: {fileID: 1719768669}
   - component: {fileID: 1719768672}
   - component: {fileID: 1719768671}
-  - component: {fileID: 1719768670}
   - component: {fileID: 1719768673}
   m_Layer: 5
   m_Name: SceneFade
@@ -2316,18 +2326,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!225 &1719768670
-CanvasGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1719768668}
-  m_Enabled: 1
-  m_Alpha: 1
-  m_Interactable: 1
-  m_BlocksRaycasts: 1
-  m_IgnoreParentGroups: 0
 --- !u!114 &1719768671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2363,21 +2361,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1719768668}
   m_CullTransparentMesh: 1
---- !u!114 &1719768673
-MonoBehaviour:
+--- !u!225 &1719768673
+CanvasGroup:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1719768668}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ce899602ad935c43b2e79eed55d30a5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  fadeCanvasGroup: {fileID: 1719768670}
-  fadeDuration: 0.75
-  fadeEase: 6
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1735478998
 GameObject:
   m_ObjectHideFlags: 0
@@ -2610,7 +2605,7 @@ MonoBehaviour:
   bodyText: {fileID: 58655541}
   optionRoot: {fileID: 938710807}
   buttonPrefab: {fileID: -3930202283024356213, guid: b1633abe2c5ab6c41854d1a66368ac8c, type: 3}
-  animDuration: 0.2
+  animDuration: 0.89
 --- !u!1 &1789603606
 GameObject:
   m_ObjectHideFlags: 0
@@ -2621,6 +2616,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1789603608}
   - component: {fileID: 1789603607}
+  - component: {fileID: 1789603609}
   m_Layer: 0
   m_Name: CampaignManager
   m_TagString: Untagged
@@ -2693,6 +2689,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1789603609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1789603606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e19d39219a345648b18e13e6e965180, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sceneFadeOverlay: {fileID: 1719768673}
+  popUpPanel: {fileID: 526777820}
+  panelCanvasGroup: {fileID: 526777824}
+  fadeDuration: 0.75
+  extraDelayAfterFade: 0.2
+  popDuration: 0.4
 --- !u!1 &1909788448
 GameObject:
   m_ObjectHideFlags: 0

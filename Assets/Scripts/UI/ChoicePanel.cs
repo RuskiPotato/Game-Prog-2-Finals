@@ -25,8 +25,8 @@ public class ChoicePanel : MonoBehaviour {
     public RectTransform optionRoot;       // put a Vertical Layout Group here
     public ChoiceButton buttonPrefab;
 
-    [Header("Animation)")]
-    public float animDuration = 0.2f; 
+    [Header("Animation")]
+    public float animDuration = 0.89f; 
 
     readonly List<ChoiceButton> spawned = new List<ChoiceButton>();
 
