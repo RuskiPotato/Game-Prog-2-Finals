@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: Sidestep
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -8240937950616828332, guid: 8f508fd48866013409ede7fe9d567059, type: 3}
   id: sidestep
   displayName: Sidestep
-  description: 'Defend, reduce the halved damage by 2 more, and gain 1 Audacity.'
+  description: Defend, reduce the halved damage by 2 more, and gain 1 Audacity.
   action: 1
   effect: 5
   effectValue: 1

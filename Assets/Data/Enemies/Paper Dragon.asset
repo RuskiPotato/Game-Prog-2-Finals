@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Paper Dragon
   m_EditorClassIdentifier: 
   id: paper_dragon
-  displayName: 'The Paper Dragon'
+  displayName: The Paper Dragon
   hp: 110
   defenseDc: 14
   agi: 5
@@ -22,13 +22,13 @@ MonoBehaviour:
   damageBonus: 2
   goldReward: 90
   attacks: 1
-  attackName: 'Tear'
-  portrait: {fileID: 0}
+  attackName: Tear
+  portrait: {fileID: -3350304521752699258, guid: d95025e7010cd4442a50eff9a731c7a0, type: 3}
   moves:
   - {fileID: 11400000, guid: 4a5547de8071da006c5b71b6a1163296, type: 2}
   - {fileID: 11400000, guid: 02bf60fc8770e105787d48486b0db5ff, type: 2}
   - {fileID: 11400000, guid: f6fbb8b28b0178dbdbe3f8fbd19986af, type: 2}
   - {fileID: 11400000, guid: dc4ab05232baa6ae71e20877a2b2d6fc, type: 2}
   passives:
-  - 'Papercuts leave you open to everything.'
-  - 'Origami Fold turtles up behind heavy guard.'
+  - Papercuts leave you open to everything.
+  - Origami Fold turtles up behind heavy guard.

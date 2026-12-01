@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: PerfectParry
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -1466043882807082601, guid: f14a0f3eb3103434fa88420670891d68, type: 3}
   id: perfect_parry
   displayName: Perfect Parry
-  description: 'Defend and cancel the hit using the enemy''s own attack roll. Exhausts.'
+  description: Defend and cancel the hit using the enemy's own attack roll. Exhausts.
   action: 1
   effect: 0
   effectValue: 0

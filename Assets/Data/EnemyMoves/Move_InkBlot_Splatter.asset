@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_InkBlot_Splatter
   m_EditorClassIdentifier: 
-  moveName: 'Splatter'
-  art: {fileID: 0}
-  description: 'Ink in the eyes. Hard to aim after that.'
+  moveName: Splatter
+  art: {fileID: -8745692223322668572, guid: 231a94bf76f7c75438990261de2ca34a, type: 3}
+  description: Ink in the eyes. Hard to aim after that.
   moveType: 0
   selectionWeight: 3
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 5
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100

@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_TableKeeper_Reshuffle
   m_EditorClassIdentifier: 
-  moveName: 'Reshuffle'
-  art: {fileID: 0}
-  description: 'Resets the board.'
+  moveName: Reshuffle
+  art: {fileID: 3563303151359295757, guid: 0b7c97e71fe16174a8134f78a853fc71, type: 3}
+  description: Resets the board.
   moveType: 2
   selectionWeight: 1
   damageDie: 4
@@ -35,5 +35,6 @@ MonoBehaviour:
     target: 1
     statusEffect: 0
     amount: 3
+    healPercentMaxHp: 0
     durationTurns: 1
     chancePercent: 100

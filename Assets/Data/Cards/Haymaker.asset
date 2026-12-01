@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: Haymaker
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -3351591195098072133, guid: 82d4cd679a007c844b6348ac62384592, type: 3}
   id: haymaker
   displayName: Haymaker
-  description: 'A huge swing. Deal +16 damage on a hit. Exhausts.'
+  description: A huge swing. Deal +16 damage on a hit. Exhausts.
   action: 0
   effect: 3
   effectValue: 16

@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: Adrenaline
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 2257212367284760942, guid: 2713f2c16b5555846a16f50f8c7dc683, type: 3}
   id: adrenaline
   displayName: Adrenaline
-  description: 'Attack and gain 4 Audacity. Exhausts.'
+  description: Attack and gain 4 Audacity. Exhausts.
   action: 0
   effect: 5
   effectValue: 4

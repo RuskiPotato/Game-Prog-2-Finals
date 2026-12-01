@@ -5,13 +5,15 @@ public class PlayerTurnHandler : ITurnHandler {
     readonly BattleInput input;
     readonly HeroAttackResolver attack;
     readonly CardDeck deck;
-    readonly HeroUnit hero;          // whose turn this handler runs (null = whoever is active, for single-hero tests)
+    readonly HeroUnit hero;          // whose turn this handler runs
+    readonly EnemyTurnHandler enemyTurn;
 
-    public PlayerTurnHandler(BattleInput input, HeroAttackResolver attack, CardDeck deck, HeroUnit hero = null) {
+    public PlayerTurnHandler(BattleInput input, HeroAttackResolver attack, CardDeck deck, HeroUnit hero = null, EnemyTurnHandler enemyTurn = null) {
         this.input = input;
         this.attack = attack;
         this.deck = deck;
         this.hero = hero;
+        this.enemyTurn = enemyTurn;
     }
 
     // Art of the permanent Attack / Defend card (the ones listed in GameConfig.hand).
@@ -80,7 +82,13 @@ public class PlayerTurnHandler : ITurnHandler {
             if (input.ChosenCombatCard.Data.exhaustOnPlay) deck.Exhaust(input.ChosenCombatCard);
             else deck.Play(input.ChosenCombatCard);
         }
-        ctx.CommitHeroTurn(ctx.Hero);     // the enemy resolves its attack on the target after every hero has acted
+
+        // Enemy attacks are resolved immediately against the hero whose turn just ended.
+        // This keeps the clash local to the active hero and removes the need to save
+        // and restore a target's turn state later in a separate enemy phase.
+        if (enemyTurn != null && !ctx.Enemy.IsDead && ctx.Enemy.AttacksThisTurn && !ctx.Hero.IsDead)
+            yield return enemyTurn.Run(ctx);
+
         ctx.RaiseChanged();
     }
 }

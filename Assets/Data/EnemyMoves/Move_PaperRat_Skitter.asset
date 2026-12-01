@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperRat_Skitter
   m_EditorClassIdentifier: 
-  moveName: 'Skitter'
-  art: {fileID: 0}
-  description: 'Darts out of reach.'
+  moveName: Skitter
+  art: {fileID: -7219905836447253398, guid: 5655724a296080f489b40accf9b67467, type: 3}
+  description: Darts out of reach.
   moveType: 1
   selectionWeight: 1
   damageDie: 4

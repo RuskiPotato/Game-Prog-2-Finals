@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: PowerSwing
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 2628813040617696218, guid: 8cafa4ff47b723e4da2f41be41d0113c, type: 3}
   id: power_swing
   displayName: Power Swing
-  description: 'Attack. Deal +4 damage on a hit.'
+  description: Attack. Deal +4 damage on a hit.
   action: 0
   effect: 3
   effectValue: 4

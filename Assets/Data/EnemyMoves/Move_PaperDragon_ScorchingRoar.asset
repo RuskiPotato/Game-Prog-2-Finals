@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperDragon_ScorchingRoar
   m_EditorClassIdentifier: 
-  moveName: 'Scorching Roar'
-  art: {fileID: 0}
-  description: 'The whole page curls at the edges.'
+  moveName: Scorching Roar
+  art: {fileID: 46325576062588442, guid: 4116df8313ee99742901685ad093d185, type: 3}
+  description: The whole page curls at the edges.
   moveType: 2
   selectionWeight: 1
   damageDie: 4
@@ -28,11 +28,13 @@ MonoBehaviour:
     target: 1
     statusEffect: 8
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 3
     chancePercent: 100
   - effectType: 1
     target: 0
     statusEffect: 3
     amount: 1
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100

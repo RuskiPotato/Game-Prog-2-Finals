@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_InkBlot_Seep
   m_EditorClassIdentifier: 
-  moveName: 'Seep'
-  art: {fileID: 0}
-  description: 'Soaks back together.'
+  moveName: Seep
+  art: {fileID: -8825659118399805260, guid: 67920259428dba14d9567e10a096623c, type: 3}
+  description: Soaks back together.
   moveType: 2
   selectionWeight: 1
   damageDie: 4

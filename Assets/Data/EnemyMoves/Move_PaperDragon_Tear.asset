@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperDragon_Tear
   m_EditorClassIdentifier: 
-  moveName: 'Tear'
-  art: {fileID: 0}
-  description: 'Claws like folded blades.'
+  moveName: Tear
+  art: {fileID: 46325576062588442, guid: 4116df8313ee99742901685ad093d185, type: 3}
+  description: Claws like folded blades.
   moveType: 0
   selectionWeight: 3
   damageDie: 6

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Move_Orc_Grab
   m_EditorClassIdentifier: 
   moveName: Grab
-  art: {fileID: 0}
+  art: {fileID: -7176866557272199036, guid: 1fa470565f9508d4db7d68443dcd1ba0, type: 3}
   description: 'Player gets grabbed
 
 
@@ -30,6 +30,7 @@ MonoBehaviour:
   - effectType: 0
     target: 0
     statusEffect: 0
-    amount: 2
+    amount: 4
+    healPercentMaxHp: 0
     durationTurns: 3
     chancePercent: 100

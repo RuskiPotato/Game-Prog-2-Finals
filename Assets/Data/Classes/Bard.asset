@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Bard
   displayName: Bard
-  description: Suspicion control.
+  description: Very Fun Guy
   portrait: {fileID: -6206642020593833427, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
   baseStats:
     hp: 26

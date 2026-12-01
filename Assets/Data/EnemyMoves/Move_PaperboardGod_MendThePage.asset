@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperboardGod_MendThePage
   m_EditorClassIdentifier: 
-  moveName: 'Mend the Page'
-  art: {fileID: 0}
-  description: 'Erases the damage.'
+  moveName: Mend the Page
+  art: {fileID: -8822072885365968841, guid: fbb5874a95571664f90362b062afc027, type: 3}
+  description: Erases the damage.
   moveType: 2
   selectionWeight: 0.5
   damageDie: 4
@@ -26,7 +26,7 @@ MonoBehaviour:
   effects:
   - effectType: 2
     target: 1
-    statusEffect: 0
+    statusEffect: 14
     amount: 8
     healPercentMaxHp: 15
     durationTurns: 1

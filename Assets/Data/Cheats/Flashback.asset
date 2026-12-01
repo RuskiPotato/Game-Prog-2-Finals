@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2fa7b058fa4f87c45a427810126ae654, type: 3}
   m_Name: Flashback
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: flashback
   displayName: Flashback
-  description: 'Use a Savestate to undo the last hit the enemy landed.'
+  description: Use a Savestate to undo the last hit the enemy landed.
   audacityCost: 3
   needsSuspicionCheck: 1
   unlockAtAct: 2

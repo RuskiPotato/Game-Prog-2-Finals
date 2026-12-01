@@ -43,6 +43,10 @@ public class HeroAttackResolver
     {
         ctx.State = BattleState.Roll;
 
+        // Pay for the Fortune Die now, at the moment of the roll. Defend and support skills never reach this point.
+        if (ctx.SettleFortune() == FortuneState.Settlement.PaidNow && ctx.FortuneCost > 0)
+            Sfx.Play(SoundCue.AudacitySpend);
+
         var fate = ctx.Fate;
         var enemy = ctx.Enemy;
 
@@ -58,15 +62,13 @@ public class HeroAttackResolver
         // whose currently selected move is an attack.
         bool hasEnemyAttack = enemy.AttacksThisTurn;
 
-        // With a party, only the hero the enemy is attacking this round clashes with it.
-        // Everyone else just rolls against the enemy's DC.
-        bool heroIsTarget = ctx.IsTarget(ctx.Hero);
-
-        // Every hero's attack clashes with the enemy's attack roll, not only the targeted hero's.
-        // The enemy rolls once per round (RoundEnemyRoll); only the targeted hero's result can cancel the enemy's attack.
+        // The active hero always clashes with an enemy attack.
+        // Each hero gets a fresh enemy roll on their own turn.
         bool opposed =
             hasEnemyAttack &&
             enemyDiceMode == EnemyDiceMode.Real;
+
+        ctx.HeroClashed = opposed;
 
         int enemyDiceCount = 0;
         int enemyTotal = 0;
@@ -77,23 +79,13 @@ public class HeroAttackResolver
         {
             enemyDiceCount = 1 + fate.MaliceDice;
 
-            if (RoundEnemyRoll.TryGet(ctx, out int sharedBest, out int[] sharedDice, out int sharedKept))
-            {
-                ctx.EnemyClashBest = sharedBest;
-                ctx.EnemyClashDice = sharedDice;
-                ctx.EnemyClashKeptIndex = sharedKept;
-                enemyDiceCount = sharedDice.Length;
-            }
-            else
-            {
-                ctx.EnemyClashBest = DiceService.RollHighestDice(
-                    enemyDiceCount,
-                    out ctx.EnemyClashDice,
-                    out ctx.EnemyClashKeptIndex
-                );
-
-                RoundEnemyRoll.Set(ctx, ctx.EnemyClashBest, ctx.EnemyClashDice, ctx.EnemyClashKeptIndex);
-            }
+            // Roll a fresh enemy attack for this active hero.
+            // This is deliberately per-clash rather than a shared round roll.
+            ctx.EnemyClashBest = DiceService.RollHighestDice(
+                enemyDiceCount,
+                out ctx.EnemyClashDice,
+                out ctx.EnemyClashKeptIndex
+            );
 
             ctx.EnemyClashRollPrepared = true;
 
@@ -388,7 +380,7 @@ public class HeroAttackResolver
             ctx.Log(
                 roll.Fumble
                     ? $"FUMBLE! ({comparison})"
-                    : (hasEnemyAttack && !heroIsTarget ? $"Miss. ({comparison})" : $"Clash Lost. ({comparison})")
+                    : $"Clash Lost. ({comparison})"
             );
 
             var taunts = ctx.Game.Config.taunts;
@@ -411,7 +403,7 @@ public class HeroAttackResolver
             !tiedClash;
 
         // In Visual mode, a missed hero attack still lets the enemy land.
-        if (enemyDiceMode == EnemyDiceMode.Visual && hasEnemyAttack && heroIsTarget)
+        if (enemyDiceMode == EnemyDiceMode.Visual && hasEnemyAttack)
             enemyWinsClash = !wonClash;
 
         yield return ctx.View.ClashOutcome(

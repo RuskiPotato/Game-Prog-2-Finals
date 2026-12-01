@@ -11,8 +11,9 @@ public class BattleContext : IBattleCheatHost
     HeroUnit activeHero;
     // The hero whose turn it is (and, during the enemy's phase, the hero being attacked). Everything that used to read the lone hero reads this.
     public HeroUnit Hero => activeHero;
-    // The hero the enemy has picked for this round. Null means "whoever is active" (solo play).
-    public HeroUnit Target { get; private set; }
+    // The current hero is also the enemy's target for this action.
+    // Party combat resolves the enemy attack immediately after the active hero's turn, so there is no separate round-level target.
+    public HeroUnit Target => activeHero;
     public EnemyUnit Enemy { get; private set; }
 
     public BattleState State;
@@ -51,6 +52,7 @@ public class BattleContext : IBattleCheatHost
 
     // Opposed clash state.
     public bool HeroLanded;
+    public bool HeroClashed;
     public bool ClashTie;
     public int HeroClashTotal;
     public int EnemyClashTotal;
@@ -82,9 +84,45 @@ public class BattleContext : IBattleCheatHost
     public int CurrentDice =>
         Math.Max(1, Fate.TotalDice - RemovedMaliceDice);
 
-    // Fortune is a free counter-roll while Destiny has at least one Malice die.
-    // It is disabled during the deliberately scripted first encounter.
-    public bool HasFortuneDie => Fate.MaliceDice > 0 && !Scripted;
+    // The Fortune Die is an extra d20 the player ARMS (button) and pays Audacity for when the roll happens.
+    // It needs at least one Malice die and is never available in the deliberately scripted first encounter.
+    public FortuneState Fortune { get; } = new FortuneState();
+    public int FortuneCost => Fate.FortuneAudacityCost;
+    public bool FortuneArmed => Fortune.Armed;
+    public bool FortuneAvailable => CanAct && FortuneState.CanUse(Fate.MaliceDice, Scripted);
+    public bool CanAffordFortune => Fate.Audacity >= FortuneCost;
+
+    // True only while it will really be rolled, so odds and dice counts show it the moment it is armed.
+    public bool HasFortuneDie => Fortune.IsActive(Fate.MaliceDice, Scripted, Fate.Audacity, FortuneCost);
+
+    public void ToggleFortune()
+    {
+        if (!FortuneAvailable) return;
+        Fortune.Toggle(Fate.MaliceDice, Scripted, Fate.Audacity, FortuneCost);
+        RaiseChanged();
+    }
+
+    // Called once at the start of the hero's roll. Takes the Audacity (or drops the die if it can no longer be afforded).
+    public FortuneState.Settlement SettleFortune()
+    {
+        var result = Fortune.Settle(Fate.MaliceDice, Scripted, Fate.Audacity, FortuneCost);
+
+        if (result == FortuneState.Settlement.PaidNow)
+        {
+            if (FortuneCost > 0)
+            {
+                Fate.TrySpendAudacity(FortuneCost);
+                Log($"Fortune Die: -{FortuneCost} Audacity.");
+            }
+        }
+        else if (result == FortuneState.Settlement.Dropped)
+        {
+            Log("Fortune Die dropped: not enough Audacity.");
+            RaiseChanged();
+        }
+
+        return result;
+    }
     // Separate fair d20s rolled beside the Malice pool: the Fortune Die plus Focused Roll dice.
     public int BonusDiceCount => (HasFortuneDie ? 1 : 0) + (Scripted ? 0 : CardBonusDice);
 
@@ -115,8 +153,7 @@ public class BattleContext : IBattleCheatHost
         Party.SetActive(hero);
     }
 
-    public void SetTarget(HeroUnit hero) => Target = hero;
-    public bool IsTarget(HeroUnit hero) => Target == null || hero == Target;
+    public bool IsTarget(HeroUnit hero) => hero != null && hero == activeHero;
 
     // Support skills that name an ally: the player's pick, else the living ally with the lowest HP share, else the caster.
     public HeroUnit AllyTargetOrDefault() {
@@ -130,40 +167,7 @@ public class BattleContext : IBattleCheatHost
         return best ?? Hero;
     }
 
-    // Each hero acts before the enemy does, and the enemy resolves its attack on the target afterwards.
-    // So what the target did in its own turn is saved here and put back when the enemy's turn starts.
-    sealed class HeroTurnRecord {
-        public bool Landed, Tie, Defending, EnemyRollPrepared, NeedsEnemyRollForDefense;
-        public PlayerAction Action;
-        public int HeroTotal, EnemyTotal, EnemyBest, EnemyKeptIndex, DefendReduction;
-        public int[] EnemyDice;
-    }
-    readonly Dictionary<HeroUnit, HeroTurnRecord> records = new Dictionary<HeroUnit, HeroTurnRecord>();
-
-    public void ClearRecords() => records.Clear();
-
-    public void CommitHeroTurn(HeroUnit hero) {
-        if (hero == null) return;
-        records[hero] = new HeroTurnRecord {
-            Landed = HeroLanded, Tie = ClashTie, Defending = Defending, Action = ChosenAction,
-            EnemyRollPrepared = EnemyClashRollPrepared, NeedsEnemyRollForDefense = useEnemyAttackRollForDefense,
-            HeroTotal = HeroClashTotal, EnemyTotal = EnemyClashTotal, EnemyBest = EnemyClashBest,
-            EnemyKeptIndex = EnemyClashKeptIndex, DefendReduction = CardDefendReduction, EnemyDice = EnemyClashDice,
-        };
-    }
-
-    // Start of the enemy's phase: make the target the active hero and restore what it did this round.
-    public void BeginEnemyResolution(HeroUnit target) {
-        if (target == null) target = Hero;
-        SetActiveHero(target);
-        HeroTurnRecord r;
-        if (!records.TryGetValue(target, out r)) r = new HeroTurnRecord { Action = PlayerAction.None };
-        HeroLanded = r.Landed; ClashTie = r.Tie; Defending = r.Defending; ChosenAction = r.Action;
-        EnemyClashRollPrepared = r.EnemyRollPrepared; useEnemyAttackRollForDefense = r.NeedsEnemyRollForDefense;
-        HeroClashTotal = r.HeroTotal; EnemyClashTotal = r.EnemyTotal; EnemyClashBest = r.EnemyBest;
-        EnemyClashKeptIndex = r.EnemyKeptIndex; CardDefendReduction = r.DefendReduction; EnemyClashDice = r.EnemyDice;
-    }
-
+    // Enemy attacks are resolved immediately after the active hero's action.
     public void ResetTurnModifiers()
     {
         RemovedMaliceDice = 0;
@@ -183,8 +187,10 @@ public class BattleContext : IBattleCheatHost
         useEnemyAttackRollForDefense = false;
 
         SleightArmed = false;
+        Fortune.Reset();
 
         HeroLanded = false;
+        HeroClashed = false;
         ClashTie = false;
         HeroClashTotal = 0;
         EnemyClashTotal = 0;

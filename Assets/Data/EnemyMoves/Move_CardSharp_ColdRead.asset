@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_CardSharp_ColdRead
   m_EditorClassIdentifier: 
-  moveName: 'Cold Read'
-  art: {fileID: 0}
-  description: 'Sizes you up.'
+  moveName: Cold Read
+  art: {fileID: 3563303151359295757, guid: 0b7c97e71fe16174a8134f78a853fc71, type: 3}
+  description: Sizes you up.
   moveType: 2
   selectionWeight: 1
   damageDie: 4
@@ -28,11 +28,13 @@ MonoBehaviour:
     target: 0
     statusEffect: 4
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100
   - effectType: 1
     target: 1
     statusEffect: 11
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100

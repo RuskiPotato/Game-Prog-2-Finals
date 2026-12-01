@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: AimedStrike
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -6583620118773582858, guid: 5e7eb43e4f3e2c143984ff6194be5101, type: 3}
   id: aimed_strike
   displayName: Aimed Strike
-  description: 'Attack with +2 to the d20 check.'
+  description: Attack with +2 to the d20 check.
   action: 0
   effect: 1
   effectValue: 2

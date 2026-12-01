@@ -8,16 +8,14 @@ using UnityEngine.UI;
 using UnityEngine.InputSystem;
 #endif
 
-// Pause menu for any scene (built for Battle). Esc or the Pause button opens it; the game freezes (Time.timeScale = 0)
-// while every menu tween keeps running on unscaled time. Contains Resume, volume sliders (Master / Music / SFX) and Leave to Main Menu.
 public class PauseMenu : MonoBehaviour
 {
-    [Header("Panel (start INACTIVE)")]
+    [Header("Panel)")]
     public GameObject panel;
-    public CanvasGroup group;                  // optional fade
-    public RectTransform window;               // optional: pops in with a scale tween
+    public CanvasGroup group;                 
+    public RectTransform window;              
 
-    [Header("Masked transition (optional: iris reveal, see README)")]
+    [Header("Masked transitio")]
     public RectTransform maskRect;             // has Mask + a circle Image; its size is animated
     public RectTransform maskContent;          // full-screen child of maskRect holding the dim + window
     public RectTransform irisOrigin;           // where the circle grows from (e.g. the Pause button). Empty = screen centre
@@ -25,12 +23,12 @@ public class PauseMenu : MonoBehaviour
     public Ease irisEase = Ease.InOutCubic;
 
     [Header("Buttons")]
-    public Button openButton;                  // always-visible Pause button in the corner (optional)
+    public Button openButton; 
     public Button resumeButton;
     public Button mainMenuButton;
-    public Button quitButton;                  // optional; hidden in the editor and WebGL builds
-
-    [Header("Options (optional sub-panel; leave empty to keep the sliders on the main panel)")]
+    public Button quitButton;                
+    
+    [Header("Option")]
     public Button optionsButton;
     public GameObject optionsPanel;
     public Button optionsBackButton;

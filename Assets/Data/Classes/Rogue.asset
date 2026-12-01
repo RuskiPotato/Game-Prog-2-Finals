@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: Rogue
   displayName: Rogue
-  description: 'Backstabber
+  description: 'Backstabber (offensive)
 
 '
   portrait: {fileID: 563793659871899668, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
@@ -30,7 +30,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 4971b5e6358621f41a1f2d21b179d1d8, type: 2}
   - {fileID: 0}
   passives:
-  - 'Sleight of Hand: Palm the Die costs 1 less Gall.'
+  - 'Sleight of Hand: Palm the Die costs 1 less Audacity.'
   startingAudacity: 3
   cheatCostMods:
   - cheatId: sleight_of_hand

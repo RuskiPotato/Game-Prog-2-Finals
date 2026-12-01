@@ -13,6 +13,9 @@ public class RunConfig : ScriptableObject {
     [Header("Resources")]
     public int startingFate = 45;            // Fate when the prologue is skipped (placeholder)
     public int savestatesPerRun = 2;         // Flashback tokens, fixed for the whole run
+    [Header("Fortune Die")]
+    [Tooltip("Audacity paid when the hero rolls with the Fortune Die armed. 0 = free (but still opt-in).")]
+    [Min(0)] public int fortuneAudacityCost = 1;
     [Header("Party")]
     [Range(0.05f, 1f)] public float partyFateRamp = 0.35f;   // Fate ramps at this share of the solo speed per round, however many heroes are rolling
     public float enemyHpPerExtraHero = 0.8f;                 // enemy max HP grows by this fraction of base per extra hero (placeholder, tune with a sim)

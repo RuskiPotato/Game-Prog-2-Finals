@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: SecondWind
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -7365086305989522201, guid: 1cc0ef721fe9f784baf4e6247cdf0395, type: 3}
   id: second_wind
   displayName: Second Wind
-  description: 'Defend and reduce the halved incoming damage by 3 more.'
+  description: Defend and reduce the halved incoming damage by 3 more.
   action: 1
   effect: 4
   effectValue: 3

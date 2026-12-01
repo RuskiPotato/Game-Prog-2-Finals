@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: GuardBreaker
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -100610057136504731, guid: 67f398116b523e9469cb02bbb65576ef, type: 3}
   id: guard_breaker
   displayName: Guard Breaker
-  description: 'Attack. Deal +8 damage on a hit.'
+  description: Attack. Deal +8 damage on a hit.
   action: 0
   effect: 3
   effectValue: 8

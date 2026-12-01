@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_CardSharp_MarkedDeal
   m_EditorClassIdentifier: 
-  moveName: 'Marked Deal'
-  art: {fileID: 0}
-  description: 'Slings a razor-edged card.'
+  moveName: Marked Deal
+  art: {fileID: -3969528307265011814, guid: b0c03ab7cabd7fd4389398e2bc0fc8b5, type: 3}
+  description: Slings a razor-edged card.
   moveType: 0
   selectionWeight: 3
   damageDie: 6

@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ec9d2825f0d89342b6eaaad9152182a, type: 3}
   m_Name: ReadYourFate
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: read_your_fate
   displayName: Read Your Fate
-  description: 'Peek at Destiny''s mood and the enemy''s next move.'
+  description: Peek at Destiny's mood and the enemy's next move.
   audacityCost: 1
   needsSuspicionCheck: 1
   unlockAtAct: 2

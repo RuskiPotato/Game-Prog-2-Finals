@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 024b542724c0af1478cb0a6c1c3245eb, type: 3}
   m_Name: Gaslight
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: gaslight
   displayName: Gaslight
-  description: 'Play a decoy action. Destiny falls for it: remove 2 Malice dice from this roll (stacks with Loaded Dice).'
+  description: Play a decoy action, Destiny falls for it (remove 2 malice dice)
   audacityCost: 2
   needsSuspicionCheck: 1
   unlockAtAct: 2

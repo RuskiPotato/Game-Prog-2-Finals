@@ -17,13 +17,14 @@ MonoBehaviour:
   displayName: Divine Appeal
   description: 'Heal 6 and gain 4 Guard.
 
-(Design: also removes one Malice die this round, then Fate +15. Needs code.)'
+'
   cooldown: 4
   kind: 1
   hits: 1
   damageMultiplier: 1
   flatDamage: 0
   attackRollModifier: 0
+  spendsAllAudacity: 0
   effects:
   - effectType: 0
     target: 2

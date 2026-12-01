@@ -50,6 +50,7 @@ public class GameManager : Singleton<GameManager> {
         Party = new PartyState(partyClasses);
         if (Party.IsParty) { SoloMode = false; Fate.SoloMode = false; }       // Morale only matters with a party
         Fate.ConfigureRollRamp(Config.run.partyFateRamp, Party.Count);
+        Fate.FortuneAudacityCost = Mathf.Max(0, Config.run.fortuneAudacityCost);
         Fate.Audacity = Hero.Class.startingAudacity;
         Run = new RunState(seed, MapGenerator.Generate(Config.run), Config.run.savestatesPerRun);
         Run.Deck.AddRange(Config.combatDeck);
