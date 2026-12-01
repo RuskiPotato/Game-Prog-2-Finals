@@ -1,5 +1,4 @@
-// Every sound the game can ask for. Game code only ever says Sfx.Play(SoundCue.X); the SoundBank asset decides which clips that means.
-// To add a sound: add a name here, run Paperboard God > Audio > Create / Update Sound Bank, then drop clips on its entry.
+
 public enum SoundCue
 {
     // UI
@@ -19,4 +18,4 @@ public enum SoundCue
     Victory, Defeat
 }
 
-public enum MusicCue { None, Menu, Map, Battle, Boss, Victory, Defeat }
+public enum MusicCue { None, Menu, Map, Battle, Boss, Victory, Defeat, SpecialTheme }   

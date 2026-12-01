@@ -584,4 +584,4 @@ public class BattleStatusView : MonoBehaviour
         if (heroHpBar != null) heroHpBar.DOKill();
         if (enemyHpBar != null) enemyHpBar.DOKill();
     }
-}
+}

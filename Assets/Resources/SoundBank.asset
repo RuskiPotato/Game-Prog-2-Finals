@@ -72,6 +72,26 @@ MonoBehaviour:
     volume: 0.2
     loop: 1
   - cue: 1
-    clip: {fileID: 8300000, guid: 83e7038c7a0884449b408cae7d04e546, type: 3}
+    clip: {fileID: 8300000, guid: 287a2f1afc2ee9b4484879463263b3d5, type: 3}
     volume: 0.2
+    loop: 1
+  - cue: 4
+    clip: {fileID: 8300000, guid: a5efde9e721e7724995b1c5be772dd84, type: 3}
+    volume: 0.2
+    loop: 1
+  - cue: 4
+    clip: {fileID: 8300000, guid: f17765b23600a0246883916c14464ab0, type: 3}
+    volume: 0.325
+    loop: 1
+  - cue: 2
+    clip: {fileID: 8300000, guid: f04b6985474d146498e9cecf5ef67c6f, type: 3}
+    volume: 0.325
+    loop: 1
+  - cue: 3
+    clip: {fileID: 8300000, guid: 9081142f75d69a940811f4b3d1bd6f65, type: 3}
+    volume: 0.325
+    loop: 1
+  - cue: 3
+    clip: {fileID: 8300000, guid: a20e1b95c545d5a4d84dba33587550bd, type: 3}
+    volume: 0.325
     loop: 1

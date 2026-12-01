@@ -51,6 +51,7 @@ public class BattleController : MonoBehaviour
         }
 
         var data = EncounterSelector.Pick(gm);
+        EnemyMusic.Override = data != null ? data.musicCue : MusicCue.None;
 
         if (data == null)
         {
@@ -120,6 +121,7 @@ public class BattleController : MonoBehaviour
         hud.AcceptClicked += input.PressAccept;
         hud.RerollClicked += input.PressReroll;
         hud.ContinueClicked += input.PressContinue;
+        hud.FortuneClicked += ctx.ToggleFortune;
 
         input.CheatRequested += cheat => ctx.PlayCheat(cheat);
         input.ActionChosen += ctx.RaiseChanged;
@@ -129,15 +131,16 @@ public class BattleController : MonoBehaviour
     {
         ICheat reroll = registry != null ? registry.Get("loaded_dice") : null;
 
+        var enemyTurn = new EnemyTurnHandler(enemyDice);
+
         foreach (var hero in ctx.Heroes)
             handlers[hero] = new PlayerTurnHandler(
                 input,
                 new HeroAttackResolver(input, reroll, enemyDice),
                 DeckFor(hero),
-                hero
+                hero,
+                enemyTurn
             );
-
-        handlers[ctx.Enemy] = new EnemyTurnHandler(enemyDice);
     }
 
     CardDeck DeckFor(HeroUnit hero)
@@ -233,8 +236,7 @@ public class BattleController : MonoBehaviour
                 }
             }
 
-            yield return handlers[ctx.Enemy].Run(ctx);
-
+            // Enemy attacks are resolved immediately after each active hero's action.
             ScriptedLoss.ForceWipeIfDue(ctx);
 
             if (ctx.Party.AllDown)

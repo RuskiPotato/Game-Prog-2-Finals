@@ -9,14 +9,24 @@ public class SceneMusic : MonoBehaviour
     public MusicCue bossCue = MusicCue.Boss;
     public float fade = 0.8f;
 
-    void Start()
+    // Waits one frame so the Battle scene has chosen its enemy (see EnemyMusic).
+    System.Collections.IEnumerator Start()
     {
-        if (AudioManager.Instance == null) return;
+        if (AudioManager.Instance == null)
+        {
+            Debug.LogWarning("SceneMusic: no AudioManager yet, so no music.", this);
+            yield break;
+        }
+
+        yield return null;
 
         var chosen = cue;
         var gm = GameManager.Instance;
         if (useBossCue && gm != null && gm.Run != null && gm.Run.Current != null && gm.Run.Current.type == NodeType.Boss)
             chosen = bossCue;
+
+        if (useBossCue && EnemyMusic.Override != MusicCue.None)          // Battle scene only (Use Boss Cue ticked): an enemy's own theme wins
+            chosen = EnemyMusic.Override;
 
         AudioManager.Instance.PlayMusic(chosen, fade);
     }

@@ -4,8 +4,7 @@ using System.IO;
 using UnityEditor;
 using UnityEngine;
 
-// Paperboard God > Audio > Create / Update Sound Bank
-// Creates Assets/Resources/SoundBank.asset with an empty entry for every SoundCue and MusicCue. Safe to run again after adding new cues.
+
 public static class CreateSoundBank
 {
     const string Path_ = "Assets/Resources/SoundBank.asset";

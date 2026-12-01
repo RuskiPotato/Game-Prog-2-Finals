@@ -17,6 +17,10 @@ public class EnemyData : ScriptableObject {
     public string attackName = "Attack";   // fallback when no move assets are assigned
     public Sprite portrait;
 
+    [Header("Music")]
+    [Tooltip("Plays instead of the normal Battle/Boss music when this enemy appears. None = use the scene default.")]
+    public MusicCue musicCue = MusicCue.None;
+
     [Header("Weighted AI") ]
     public List<EnemyMoveData> moves = new List<EnemyMoveData>();
 

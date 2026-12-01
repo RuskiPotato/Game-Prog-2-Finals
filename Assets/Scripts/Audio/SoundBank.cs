@@ -6,7 +6,7 @@ using UnityEngine;
 public class SoundEntry
 {
     public SoundCue cue;
-    public AudioClip[] clips;                              // one is picked at random each time
+    public AudioClip[] clips;                              
     [Range(0f, 1f)] public float volume = 1f;
     public Vector2 pitch = new Vector2(0.95f, 1.05f);      // random pitch between x and y (1,1 = none)
     [Min(0f)] public float cooldown = 0.05f;               // seconds before this cue may play again (stops rapid repeats stacking)
@@ -21,7 +21,6 @@ public class MusicEntry
     public bool loop = true;
 }
 
-// The single asset that maps cues to clips. Put it at Assets/Resources/SoundBank.asset (the editor menu does this).
 [CreateAssetMenu(menuName = "Paperboard God/Sound Bank", fileName = "SoundBank")]
 public class SoundBank : ScriptableObject
 {
