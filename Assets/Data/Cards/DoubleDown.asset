@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: DoubleDown
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 1433494091381107420, guid: a8671138bea1cc04b8a4aeac4b651cbd, type: 3}
   id: double_down
   displayName: Double Down
-  description: 'Attack and roll two additional d20s. Exhausts.'
+  description: Attack and roll two additional d20s. Exhausts.
   action: 0
   effect: 2
   effectValue: 2

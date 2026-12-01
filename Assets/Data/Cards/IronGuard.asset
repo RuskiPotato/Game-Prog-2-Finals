@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: IronGuard
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -2049505018918146517, guid: e00ba63525bed6049a0e10c940ed647b, type: 3}
   id: iron_guard
   displayName: Iron Guard
-  description: 'Defend and reduce the halved incoming damage by 5 more.'
+  description: Defend and reduce the halved incoming damage by 5 more.
   action: 1
   effect: 4
   effectValue: 5

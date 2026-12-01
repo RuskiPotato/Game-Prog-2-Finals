@@ -227,9 +227,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   background: {fileID: 7941650288361410608}
   label: {fileID: 4432105726271308305}
-  normal: {r: 0.9056604, g: 0.004271993, b: 0.004271993, a: 1}
+  normal: {r: 0.90588236, g: 0.67732704, b: 0.003921588, a: 1}
   lowest: {r: 0.7, g: 0.3, b: 1, a: 1}
   normalSprite: {fileID: 1262762262053361451, guid: 1856e86431177bd4b89abcff9b1e7f9f, type: 3}
   maliceSprite: {fileID: 2511180589419855428, guid: fea0c648011cddb4ca3924721b0a9385, type: 3}
   maliceNormal: {r: 1, g: 1, b: 1, a: 1}
   maliceLowest: {r: 0.7, g: 0.3, b: 1, a: 1}
+  fortuneSprite: {fileID: 0}
+  fortuneNormal: {r: 0.35, g: 0.85, b: 0.55, a: 1}
+  fortuneKept: {r: 0.15, g: 1, b: 0.4, a: 1}
+  modLabel: {fileID: 0}
+  powerGlow: {fileID: 0}
+  positiveModColor: {r: 0.45, g: 1, b: 0.55, a: 1}
+  negativeModColor: {r: 1, g: 0.45, b: 0.4, a: 1}
+  powerCountDuration: 0.35

@@ -15,7 +15,7 @@ C:/Users/jason/test/paperboard_project
 -logFile
 Logs/AssetImportWorker8.log
 -srvPort
-51964
+53579
 -job-worker-count
 5
 -background-job-worker-count
@@ -59,14 +59,14 @@ C:/Users/jason/test/paperboard_project
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [44548]  Target information:
+Player connection [36000]  Target information:
 
-Player connection [44548]  * "[IP] 192.168.180.103 [Port] 0 [Flags] 2 [Guid] 2217806455 [EditorId] 2217806455 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CJ2RG5V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [36000]  * "[IP] 192.168.180.103 [Port] 0 [Flags] 2 [Guid] 2674906897 [EditorId] 2674906897 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CJ2RG5V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [44548]  * "[IP] 10.77.142.109 [Port] 0 [Flags] 2 [Guid] 2217806455 [EditorId] 2217806455 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CJ2RG5V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [36000]  * "[IP] 10.77.142.109 [Port] 0 [Flags] 2 [Guid] 2674906897 [EditorId] 2674906897 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CJ2RG5V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [44548] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [44548] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [36000] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [36000] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -77,7 +77,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 4.53 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 5.63 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.33f1 (433b0a79340b)
 [Subsystems] Discovering subsystems at path C:/Users/jason/Editor/Data/Resources/UnitySubsystems
@@ -93,43 +93,43 @@ Initialize mono
 Mono path[0] = 'C:/Users/jason/Editor/Data/Managed'
 Mono path[1] = 'C:/Users/jason/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Users/jason/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56588
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56700
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Users/jason/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004252 seconds.
-- Loaded All Assemblies, in  0.376 seconds
+Registered in 0.004031 seconds.
+- Loaded All Assemblies, in  0.395 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.306 seconds
-Domain Reload Profiling: 677ms
-	BeginReloadAssembly (131ms)
+- Finished resetting the current domain, in  0.417 seconds
+Domain Reload Profiling: 808ms
+	BeginReloadAssembly (154ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (39ms)
+	RebuildCommonClasses (37ms)
 	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (51ms)
-	LoadAllAssembliesAndSetupDomain (140ms)
-		LoadAssemblies (126ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (139ms)
+		LoadAssemblies (148ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (137ms)
+		AnalyzeDomain (136ms)
 			TypeCache.Refresh (135ms)
 				TypeCache.ScanAssembly (124ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (306ms)
+	FinalizeReload (418ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (262ms)
+		SetupLoadedEditorAssemblies (361ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (25ms)
+			InitializePlatformSupportModulesInManaged (22ms)
 			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (49ms)
-			ProcessInitializeOnLoadAttributes (136ms)
-			ProcessInitializeOnLoadMethodAttributes (48ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (146ms)
+			ProcessInitializeOnLoadMethodAttributes (141ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -138,277 +138,97 @@ Domain Reload Profiling: 677ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.879 seconds
-Refreshing native plugins compatible for Editor in 2.82 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.861 seconds
+Refreshing native plugins compatible for Editor in 2.91 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 3.73 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.48 ms, found 5 plugins.
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.761 seconds
-Domain Reload Profiling: 1631ms
-	BeginReloadAssembly (168ms)
+- Finished resetting the current domain, in  0.772 seconds
+Domain Reload Profiling: 1625ms
+	BeginReloadAssembly (167ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (6ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (28ms)
-	RebuildCommonClasses (41ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (33ms)
 	RebuildNativeTypeToScriptingClass (11ms)
 	initialDomainReloadingComplete (42ms)
-	LoadAllAssembliesAndSetupDomain (607ms)
-		LoadAssemblies (433ms)
+	LoadAllAssembliesAndSetupDomain (599ms)
+		LoadAssemblies (420ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (278ms)
-			TypeCache.Refresh (194ms)
+		AnalyzeDomain (281ms)
+			TypeCache.Refresh (193ms)
 				TypeCache.ScanAssembly (177ms)
-			BuildScriptInfoCaches (70ms)
+			BuildScriptInfoCaches (72ms)
 			ResolveRequiredComponents (11ms)
-	FinalizeReload (761ms)
+	FinalizeReload (773ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (632ms)
+		SetupLoadedEditorAssemblies (637ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (129ms)
-			ProcessInitializeOnLoadAttributes (388ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (391ms)
 			ProcessInitializeOnLoadMethodAttributes (100ms)
-			AfterProcessingInitializeOnLoad (9ms)
+			AfterProcessingInitializeOnLoad (8ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (6ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 5.03 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.88 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 220 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7271 unused Assets / (4.7 MB). Loaded Objects now: 7980.
-Memory consumption went from 181.2 MB to 176.6 MB.
-Total: 16.314600 ms (FindLiveObjects: 2.180000 ms CreateObjectMapping: 1.706000 ms MarkObjects: 8.006700 ms  DeleteObjects: 4.420400 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 56433.825164 seconds.
-  path: Assets/Data/EnemyMoves/Move_FoldedCrane_Peck.asset
-  artifactKey: Guid(6274b6d864ff2eb3004b0ba1a5368f63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_FoldedCrane_Peck.asset using Guid(6274b6d864ff2eb3004b0ba1a5368f63) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4f35752f9436b53da5ad9dbd3e789115') in 0.018921 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 89.388019 seconds.
-  path: Assets/Data/EnemyMoves/Move_FoldedCrane_Unfold.asset
-  artifactKey: Guid(660f3a60f2e69895051b4301a9d8692a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_FoldedCrane_Unfold.asset using Guid(660f3a60f2e69895051b4301a9d8692a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a530e93fa4f4cfd280b047f5bd3c3035') in 0.0015506 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 26.380097 seconds.
-  path: Assets/Data/EnemyMoves/Move_Goblin_Dirty_Trick.asset
-  artifactKey: Guid(b9e9637766b81684f89f8e24f9fe0eee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_Goblin_Dirty_Trick.asset using Guid(b9e9637766b81684f89f8e24f9fe0eee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'feec75f57875e3249f8f1e05832c434f') in 0.001293 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 49.433577 seconds.
-  path: Assets/Data/EnemyMoves/Move_Goblin_SkitteringSlash.asset
-  artifactKey: Guid(ceba3f09f4bc45747b034de908ee6b37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_Goblin_SkitteringSlash.asset using Guid(ceba3f09f4bc45747b034de908ee6b37) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4f51c5e7751ebe764b09418a4941a7dc') in 0.0015394 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 127.414339 seconds.
-  path: Assets/Data/EnemyMoves/Move_InkBlot_Splatter.asset
-  artifactKey: Guid(61cd8ccc48db798701acb4ae7d9a262e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_InkBlot_Splatter.asset using Guid(61cd8ccc48db798701acb4ae7d9a262e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9aa20bce7381bec95ef6aa738c78fcd') in 0.0021509 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 45.249039 seconds.
-  path: Assets/Data/EnemyMoves/Move_LoadedDieGoblin_SnakeEyes.asset
-  artifactKey: Guid(6ac081804fa11b9326a9ab5858fd5f11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_LoadedDieGoblin_SnakeEyes.asset using Guid(6ac081804fa11b9326a9ab5858fd5f11) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3c0d321651b173447259f0bca243a889') in 0.0017238 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 92.945488 seconds.
-  path: Assets/Data/EnemyMoves/Move_Orc_Grab.asset
-  artifactKey: Guid(d523f0a59dd365c4eb8046598b205ff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_Orc_Grab.asset using Guid(d523f0a59dd365c4eb8046598b205ff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '426a537b9e24ba47b5ac89ae0fc94cde') in 0.0014568 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 17.211574 seconds.
-  path: Assets/Data/EnemyMoves/Move_Orc_Line_Breaker.asset
-  artifactKey: Guid(e75a55245348d79499aa1ec3442e4788) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_Orc_Line_Breaker.asset using Guid(e75a55245348d79499aa1ec3442e4788) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '05eff55889145730cdf87b4142d7b5f8') in 0.0015941 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 41.398823 seconds.
-  path: Assets/Data/EnemyMoves/Move_Orc_SkullClubbing.asset
-  artifactKey: Guid(2102388bcc05259438f21ba5de6a5cab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_Orc_SkullClubbing.asset using Guid(2102388bcc05259438f21ba5de6a5cab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '69bf7e5d8feed6fba305643e4fb84151') in 0.0013 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 16.355570 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperboardGod_DivineDecree.asset
-  artifactKey: Guid(0151ef7e42a55d2bf621b032d2144e4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperboardGod_DivineDecree.asset using Guid(0151ef7e42a55d2bf621b032d2144e4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8eb03f0c23f9c952a1014af4a1e753b6') in 0.0013504 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 269.038435 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperboardGod_FoldReality.asset
-  artifactKey: Guid(f46b3a7f524f5b253ff9fd84969cc037) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperboardGod_FoldReality.asset using Guid(f46b3a7f524f5b253ff9fd84969cc037) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ca3089cfa97894ff3abdbb0419da653a') in 0.0020125 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperboardGod_Smite.asset
-  artifactKey: Guid(05b5a25a77505ac72f26e26aa2c5334e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperboardGod_Smite.asset using Guid(05b5a25a77505ac72f26e26aa2c5334e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f25bc31653e16d33a0f4baae7b5c938a') in 0.0019198 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperDragon_ScorchingRoar.asset
-  artifactKey: Guid(dc4ab05232baa6ae71e20877a2b2d6fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperDragon_ScorchingRoar.asset using Guid(dc4ab05232baa6ae71e20877a2b2d6fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1a15396cac254ca4cd7ab370a1d1b84') in 0.0017295 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.897456 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperDragon_Tear.asset
-  artifactKey: Guid(4a5547de8071da006c5b71b6a1163296) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperDragon_Tear.asset using Guid(4a5547de8071da006c5b71b6a1163296) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e5f8ac4f769307ee57b87cee917707a') in 0.0013397 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 47.800813 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperRat_Gnaw.asset
-  artifactKey: Guid(22a61912b9ddc643f5f0e65608bf7d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperRat_Gnaw.asset using Guid(22a61912b9ddc643f5f0e65608bf7d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db16cb1c7259263fe3f5d89ffd86d33f') in 0.0018367 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 200.349701 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperRat_Gnaw.asset
-  artifactKey: Guid(22a61912b9ddc643f5f0e65608bf7d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperRat_Gnaw.asset using Guid(22a61912b9ddc643f5f0e65608bf7d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f85283f6b2e304735e02abe68cb94b3') in 0.0015538 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 89.718369 seconds.
-  path: Assets/Data/EnemyMoves/Move_PaperRat_Nibble.asset
-  artifactKey: Guid(d184f85a4818746d4f0c8059cee957ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_PaperRat_Nibble.asset using Guid(d184f85a4818746d4f0c8059cee957ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2dff4d7a954757b69a8a1acd78572d78') in 0.0022138 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/EnemyMoves/Move_ScissorSprite_DoubleSnip.asset
-  artifactKey: Guid(6740365484bfcb563bbccbac370a8ff1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_ScissorSprite_DoubleSnip.asset using Guid(6740365484bfcb563bbccbac370a8ff1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1e14e3ee8927d362a52389ba398b5c7d') in 0.0017027 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Data/EnemyMoves/Move_ScissorSprite_Snip.asset
-  artifactKey: Guid(3193f5cdb0c6dc4e84aae2d41b486486) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_ScissorSprite_Snip.asset using Guid(3193f5cdb0c6dc4e84aae2d41b486486) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '40a3d79783d4ff9ce7c54c6b1cf5b215') in 0.0014359 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 54.295617 seconds.
-  path: Assets/Data/EnemyMoves/Move_TableKeeper_GavelStrike.asset
-  artifactKey: Guid(3d203dde652e83adc6e465c25ebeeb42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_TableKeeper_GavelStrike.asset using Guid(3d203dde652e83adc6e465c25ebeeb42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0223f6b80ac8417788c571f8fa1728e3') in 0.0031616 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/EnemyMoves/Move_TableKeeper_StonewallStance.asset
-  artifactKey: Guid(22eead6bd2fa09f6922f270a5d94fd2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_TableKeeper_StonewallStance.asset using Guid(22eead6bd2fa09f6922f270a5d94fd2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ffe7827406cf7891c97853126484118f') in 0.001309 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Data/EnemyMoves/Move_WaxSealWarden_WaxDrip.asset
-  artifactKey: Guid(11e367c048c143b616c423cdf1e518d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/EnemyMoves/Move_WaxSealWarden_WaxDrip.asset using Guid(11e367c048c143b616c423cdf1e518d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bad80d3058cf7fdc5934cfb775d188a1') in 0.0018087 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+Unloading 7271 unused Assets / (4.3 MB). Loaded Objects now: 7980.
+Memory consumption went from 183.2 MB to 178.9 MB.
+Total: 8.497400 ms (FindLiveObjects: 0.865200 ms CreateObjectMapping: 0.712600 ms MarkObjects: 4.627500 ms  DeleteObjects: 2.291100 ms)
 
 ========================================================================
 Received Prepare
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.031 seconds
-Refreshing native plugins compatible for Editor in 3.97 ms, found 5 plugins.
+- Loaded All Assemblies, in  1.089 seconds
+Refreshing native plugins compatible for Editor in 4.60 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.040 seconds
-Domain Reload Profiling: 2066ms
+- Finished resetting the current domain, in  1.004 seconds
+Domain Reload Profiling: 2075ms
 	BeginReloadAssembly (257ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (15ms)
+		DisableScriptedObjects (16ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (64ms)
-	RebuildCommonClasses (41ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (42ms)
-	LoadAllAssembliesAndSetupDomain (667ms)
-		LoadAssemblies (521ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (673ms)
+		LoadAssemblies (520ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (269ms)
-			TypeCache.Refresh (7ms)
+		AnalyzeDomain (274ms)
+			TypeCache.Refresh (9ms)
 				TypeCache.ScanAssembly (0ms)
 			BuildScriptInfoCaches (246ms)
-			ResolveRequiredComponents (11ms)
-	FinalizeReload (1040ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (1005ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (765ms)
+		SetupLoadedEditorAssemblies (762ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
 			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (190ms)
-			ProcessInitializeOnLoadAttributes (468ms)
-			ProcessInitializeOnLoadMethodAttributes (84ms)
+			BeforeProcessingInitializeOnLoad (182ms)
+			ProcessInitializeOnLoadAttributes (475ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
 			AfterProcessingInitializeOnLoad (13ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (17ms)
-Refreshing native plugins compatible for Editor in 3.95 ms, found 5 plugins.
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 5.32 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7269 unused Assets / (3.8 MB). Loaded Objects now: 7986.
-Memory consumption went from 148.3 MB to 144.5 MB.
-Total: 8.264400 ms (FindLiveObjects: 0.727500 ms CreateObjectMapping: 0.734400 ms MarkObjects: 4.615000 ms  DeleteObjects: 2.186700 ms)
+Unloading 7269 unused Assets / (4.6 MB). Loaded Objects now: 7983.
+Memory consumption went from 149.8 MB to 145.1 MB.
+Total: 13.635300 ms (FindLiveObjects: 1.247200 ms CreateObjectMapping: 1.141400 ms MarkObjects: 7.366500 ms  DeleteObjects: 3.879000 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0

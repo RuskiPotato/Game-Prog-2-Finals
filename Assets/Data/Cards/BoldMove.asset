@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: BoldMove
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 8921396702746924068, guid: 78799ffb7d710d7458cd5fb6800ef44a, type: 3}
   id: bold_move
   displayName: Bold Move
-  description: 'Attack, then gain 2 Audacity.'
+  description: Attack, then gain 2 Audacity.
   action: 0
   effect: 5
   effectValue: 2

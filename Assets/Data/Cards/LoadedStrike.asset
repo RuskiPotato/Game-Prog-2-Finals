@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de8811b62d3b4b07bd5fbe3ed52cad69, type: 3}
   m_Name: LoadedStrike
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 6929086045955987906, guid: 62ef6c5c5b648d74494422f96b667e3a, type: 3}
   id: loaded_strike
   displayName: Loaded Strike
-  description: 'Attack and roll one additional d20.'
+  description: Attack and roll one additional d20.
   action: 0
   effect: 2
   effectValue: 1
