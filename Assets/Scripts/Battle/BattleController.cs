@@ -120,6 +120,7 @@ public class BattleController : MonoBehaviour
         hud.AcceptClicked += input.PressAccept;
         hud.RerollClicked += input.PressReroll;
         hud.ContinueClicked += input.PressContinue;
+        hud.FortuneClicked += ctx.ToggleFortune;
 
         input.CheatRequested += cheat => ctx.PlayCheat(cheat);
         input.ActionChosen += ctx.RaiseChanged;

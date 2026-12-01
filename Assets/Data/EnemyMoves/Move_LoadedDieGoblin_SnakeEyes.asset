@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_LoadedDieGoblin_SnakeEyes
   m_EditorClassIdentifier: 
-  moveName: 'Snake Eyes'
-  art: {fileID: 0}
-  description: 'Unsettling. You lose your nerve.'
+  moveName: Snake Eyes
+  art: {fileID: 2151139419735467404, guid: bf14d97fa4449bc4592a1bc574959805, type: 3}
+  description: Unsettling. You lose your nerve.
   moveType: 0
   selectionWeight: 2
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 0
     amount: -1
+    healPercentMaxHp: 0
     durationTurns: 1
     chancePercent: 100

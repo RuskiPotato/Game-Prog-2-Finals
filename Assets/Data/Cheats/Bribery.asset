@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5262921123a860745b80b69d0fd68072, type: 3}
   m_Name: Bribery
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
   id: bribery
   displayName: Bribery
-  description: 'Slip the GM some gold: -20 Suspicion. Once per fight. A payment, so no Suspicion check.'
+  description: Bribe the DM with some gold -20 Suspicion. Works once though.
   audacityCost: 0
   needsSuspicionCheck: 0
   unlockAtAct: 2

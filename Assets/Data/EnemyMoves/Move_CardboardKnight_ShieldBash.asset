@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_CardboardKnight_ShieldBash
   m_EditorClassIdentifier: 
-  moveName: 'Shield Bash'
-  art: {fileID: 0}
-  description: 'Rattles your balance.'
+  moveName: Shield Bash
+  art: {fileID: -657930701974705122, guid: c5f0ef2a0f95e454f9cf4c79531a1fc9, type: 3}
+  description: Rattles your balance.
   moveType: 0
   selectionWeight: 2
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 2
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100

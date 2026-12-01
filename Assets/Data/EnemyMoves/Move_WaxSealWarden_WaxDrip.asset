@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_WaxSealWarden_WaxDrip
   m_EditorClassIdentifier: 
-  moveName: 'Wax Drip'
-  art: {fileID: 0}
-  description: 'Molten wax pins your feet.'
+  moveName: Wax Drip
+  art: {fileID: 6098421490454346921, guid: 43eceb48cdf1e8d42a76ecace80cc3be, type: 3}
+  description: Molten wax pins your feet.
   moveType: 0
   selectionWeight: 3
   damageDie: 6
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 2
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100

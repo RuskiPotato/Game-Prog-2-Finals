@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_ScissorSprite_DoubleSnip
   m_EditorClassIdentifier: 
-  moveName: 'Double Snip'
-  art: {fileID: 0}
-  description: 'Two cuts, hard to dodge both.'
+  moveName: Double Snip
+  art: {fileID: 8784835191402790122, guid: 6a1c108de2291f641bb07b74d5995ab5, type: 3}
+  description: Two cuts, hard to dodge both.
   moveType: 0
   selectionWeight: 3
   damageDie: 4

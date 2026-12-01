@@ -52,7 +52,7 @@ public class AttackCardData : CardData
 
         return
             $"Opposed: d20 {ctx.RollMod:+0;-0} vs Enemy d20 {ctx.Enemy.AttackModifier:+0;-0}\n" +
-            $"{ctx.CurrentDice} hero dice + {(ctx.HasFortuneDie ? "Fortune Die" : "no Fortune Die")}\n" +
+            $"{ctx.CurrentDice} hero dice + {(ctx.HasFortuneDie ? "Fortune Die" : ctx.FortuneAvailable ? "Fortune Die (off)" : "no Fortune Die")}\n" +
             $"Tier DC {ctx.Enemy.DefenseDc} (<DC: ½ dmg, +10: Crushing)";
     }
 

@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_CardboardKnight_CardboardSlash
   m_EditorClassIdentifier: 
-  moveName: 'Cardboard Slash'
-  art: {fileID: 0}
-  description: 'A wobbly but heavy swing.'
+  moveName: Cardboard Slash
+  art: {fileID: -6427142888984808941, guid: a9c7c3ec19f21d1418c23d9aaddd7b00, type: 3}
+  description: A wobbly but heavy swing.
   moveType: 0
   selectionWeight: 4
   damageDie: 6

@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_ScissorSprite_Snip
   m_EditorClassIdentifier: 
-  moveName: 'Snip'
-  art: {fileID: 0}
-  description: 'A neat little cut.'
+  moveName: Snip
+  art: {fileID: -5568785558051650236, guid: fa55c515fbf4ad6468a49c3d80fa599c, type: 3}
+  description: A neat little cut.
   moveType: 0
   selectionWeight: 3
   damageDie: 6

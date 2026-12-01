@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_LoadedDieGoblin_RiggedThrow
   m_EditorClassIdentifier: 
-  moveName: 'Rigged Throw'
-  art: {fileID: 0}
-  description: 'A suspiciously heavy die to the face.'
+  moveName: Rigged Throw
+  art: {fileID: 3965445394959900380, guid: 3b8e4f8d6787d7242b97403e06753ca8, type: 3}
+  description: A suspiciously heavy die to the face.
   moveType: 0
   selectionWeight: 3
   damageDie: 6

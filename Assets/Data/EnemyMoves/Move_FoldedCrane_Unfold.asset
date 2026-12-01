@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_FoldedCrane_Unfold
   m_EditorClassIdentifier: 
-  moveName: 'Unfold'
-  art: {fileID: 0}
-  description: 'Smooths out its creases.'
+  moveName: Unfold
+  art: {fileID: 3176911243827800170, guid: 89ff7c82d83e0cc4891446137638d6d9, type: 3}
+  description: Smooths out its creases.
   moveType: 2
   selectionWeight: 1
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 1
     statusEffect: 14
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 3
     chancePercent: 100

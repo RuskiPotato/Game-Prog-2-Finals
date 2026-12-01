@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Move_PaperboardGod_MendThePage
   m_EditorClassIdentifier: 
   moveName: Mend the Page
-  art: {fileID: 0}
+  art: {fileID: -8822072885365968841, guid: fbb5874a95571664f90362b062afc027, type: 3}
   description: Erases the damage.
   moveType: 2
   selectionWeight: 0.5

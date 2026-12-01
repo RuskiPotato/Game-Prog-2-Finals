@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Move_Orc_Line_Breaker
   m_EditorClassIdentifier: 
   moveName: Line Breaker
-  art: {fileID: 0}
+  art: {fileID: 480972982758727694, guid: 595699ffef02fda4fa62d2f24f83a29f, type: 3}
   description: Stun Player
   moveType: 0
   selectionWeight: 1
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 5
     amount: 2
+    healPercentMaxHp: 0
     durationTurns: 1
     chancePercent: 100

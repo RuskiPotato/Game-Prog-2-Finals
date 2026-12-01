@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperRat_Nibble
   m_EditorClassIdentifier: 
-  moveName: 'Nibble'
-  art: {fileID: 0}
-  description: 'A quick, unremarkable bite.'
+  moveName: Nibble
+  art: {fileID: -7219905836447253398, guid: 5655724a296080f489b40accf9b67467, type: 3}
+  description: A quick, unremarkable bite.
   moveType: 0
   selectionWeight: 4
   damageDie: 4

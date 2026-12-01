@@ -93,6 +93,7 @@
     <Compile Include="Assets\Scripts\Data\SleightOfHandCheat.cs" />
     <Compile Include="Assets\Scripts\Data\AttackCardData.cs" />
     <Compile Include="Assets\Scripts\Core\Unit.cs" />
+    <Compile Include="Assets\Scripts\Core\FortuneState.cs" />
     <Compile Include="Assets\Scripts\Data\BargainCheat.cs" />
     <Compile Include="Assets\Scripts\Core\CheatRunner.cs" />
     <Compile Include="Assets\Scripts\UI\TurnOrderIcon.cs" />
@@ -103,6 +104,7 @@
     <Compile Include="Assets\Scripts\MouseFollowCamera.cs" />
     <Compile Include="Assets\Scripts\Core\MapGenerator.cs" />
     <Compile Include="Assets\Scripts\Audio\SoundBank.cs" />
+    <Compile Include="Assets\Scripts\Battle\BattleHud.Fortune.cs" />
     <Compile Include="Assets\Scripts\UI\ChoicePanel.cs" />
     <Compile Include="Assets\Scripts\UI\ChoiceButton.cs" />
     <Compile Include="Assets\Scripts\Data\GameConfig.cs" />

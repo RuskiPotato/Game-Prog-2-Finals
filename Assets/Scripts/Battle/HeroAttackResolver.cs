@@ -43,6 +43,10 @@ public class HeroAttackResolver
     {
         ctx.State = BattleState.Roll;
 
+        // Pay for the Fortune Die now, at the moment of the roll. Defend and support skills never reach this point.
+        if (ctx.SettleFortune() == FortuneState.Settlement.PaidNow && ctx.FortuneCost > 0)
+            Sfx.Play(SoundCue.AudacitySpend);
+
         var fate = ctx.Fate;
         var enemy = ctx.Enemy;
 

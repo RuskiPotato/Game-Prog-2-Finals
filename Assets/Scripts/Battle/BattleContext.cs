@@ -84,9 +84,45 @@ public class BattleContext : IBattleCheatHost
     public int CurrentDice =>
         Math.Max(1, Fate.TotalDice - RemovedMaliceDice);
 
-    // Fortune is a free counter-roll while Destiny has at least one Malice die.
-    // It is disabled during the deliberately scripted first encounter.
-    public bool HasFortuneDie => Fate.MaliceDice > 0 && !Scripted;
+    // The Fortune Die is an extra d20 the player ARMS (button) and pays Audacity for when the roll happens.
+    // It needs at least one Malice die and is never available in the deliberately scripted first encounter.
+    public FortuneState Fortune { get; } = new FortuneState();
+    public int FortuneCost => Fate.FortuneAudacityCost;
+    public bool FortuneArmed => Fortune.Armed;
+    public bool FortuneAvailable => CanAct && FortuneState.CanUse(Fate.MaliceDice, Scripted);
+    public bool CanAffordFortune => Fate.Audacity >= FortuneCost;
+
+    // True only while it will really be rolled, so odds and dice counts show it the moment it is armed.
+    public bool HasFortuneDie => Fortune.IsActive(Fate.MaliceDice, Scripted, Fate.Audacity, FortuneCost);
+
+    public void ToggleFortune()
+    {
+        if (!FortuneAvailable) return;
+        Fortune.Toggle(Fate.MaliceDice, Scripted, Fate.Audacity, FortuneCost);
+        RaiseChanged();
+    }
+
+    // Called once at the start of the hero's roll. Takes the Audacity (or drops the die if it can no longer be afforded).
+    public FortuneState.Settlement SettleFortune()
+    {
+        var result = Fortune.Settle(Fate.MaliceDice, Scripted, Fate.Audacity, FortuneCost);
+
+        if (result == FortuneState.Settlement.PaidNow)
+        {
+            if (FortuneCost > 0)
+            {
+                Fate.TrySpendAudacity(FortuneCost);
+                Log($"Fortune Die: -{FortuneCost} Audacity.");
+            }
+        }
+        else if (result == FortuneState.Settlement.Dropped)
+        {
+            Log("Fortune Die dropped: not enough Audacity.");
+            RaiseChanged();
+        }
+
+        return result;
+    }
     // Separate fair d20s rolled beside the Malice pool: the Fortune Die plus Focused Roll dice.
     public int BonusDiceCount => (HasFortuneDie ? 1 : 0) + (Scripted ? 0 : CardBonusDice);
 
@@ -151,6 +187,7 @@ public class BattleContext : IBattleCheatHost
         useEnemyAttackRollForDefense = false;
 
         SleightArmed = false;
+        Fortune.Reset();
 
         HeroLanded = false;
         HeroClashed = false;

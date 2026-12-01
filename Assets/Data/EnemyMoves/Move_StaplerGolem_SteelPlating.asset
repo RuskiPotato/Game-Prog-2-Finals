@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_StaplerGolem_SteelPlating
   m_EditorClassIdentifier: 
-  moveName: 'Steel Plating'
-  art: {fileID: 0}
-  description: 'Locks down behind riveted plates.'
+  moveName: Steel Plating
+  art: {fileID: 2594471333139205215, guid: b537fbf2ae7f6ce4482ff2eb11f88a2e, type: 3}
+  description: Locks down behind riveted plates.
   moveType: 1
   selectionWeight: 1
   damageDie: 4

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Move_PaperboardGod_FoldReality
   m_EditorClassIdentifier: 
   moveName: Fold Space
-  art: {fileID: 0}
+  art: {fileID: -2077245737222625928, guid: 6512c44bae11e7f408a33cbd2ad31f54, type: 3}
   description: Folds the space between you in half.
   moveType: 1
   selectionWeight: 1

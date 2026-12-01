@@ -42,6 +42,7 @@ public partial class BattleHud : MonoBehaviour, IBattleView
     public event Action AcceptClicked;
     public event Action RerollClicked;
     public event Action ContinueClicked;
+    public event Action FortuneClicked;               // the Fortune Die button (see BattleHud.Fortune.cs)
     public event Action<ICard> CardClicked;
     public event Action<HeroUnit> HeroClicked;      // a party portrait was clicked
 
@@ -117,6 +118,8 @@ public partial class BattleHud : MonoBehaviour, IBattleView
             continueBtn.gameObject.SetActive(false);
 
         SetActive(gmPanel, false);
+
+        SetupFortuneButton();
     }
 
     // Works with whichever input system the project uses.
@@ -233,6 +236,8 @@ public partial class BattleHud : MonoBehaviour, IBattleView
 
         if (hand != null)
             hand.Refresh(ctx);
+
+        RefreshFortuneButton(ctx);
 
         if (cheatPanel != null)
             cheatPanel.Refresh(ctx);

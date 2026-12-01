@@ -14,6 +14,9 @@ public enum FateTier
 public class FateState
 {
     public int Fate, Suspicion, Morale = 100, Audacity = 3, Gold = 200;
+
+    // Audacity paid to roll the Fortune Die (set from RunConfig.fortuneAudacityCost).
+    public int FortuneAudacityCost = 1;
     public bool FateLocked;
     public bool SoloMode = true;
 
@@ -89,6 +92,17 @@ public class FateState
     {
         Suspicion = Mathf.Clamp(Suspicion + d, 0, 100);
         Changed?.Invoke();
+    }
+
+    // Pays Audacity if there is enough. Returns false (and takes nothing) if there is not.
+    public bool TrySpendAudacity(int amount)
+    {
+        if (amount <= 0) return true;
+        if (Audacity < amount) return false;
+
+        Audacity -= amount;
+        Changed?.Invoke();
+        return true;
     }
 
     // Skills that "spend it all" (All In). Returns how much Audacity was spent.

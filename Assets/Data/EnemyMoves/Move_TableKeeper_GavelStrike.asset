@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Move_TableKeeper_GavelStrike
   m_EditorClassIdentifier: 
   moveName: Gavel Strike
-  art: {fileID: 0}
+  art: {fileID: 3563303151359295757, guid: 0b7c97e71fe16174a8134f78a853fc71, type: 3}
   description: Brings the gavel down on your head.
   moveType: 0
   selectionWeight: 10

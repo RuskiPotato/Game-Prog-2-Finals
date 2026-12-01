@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_LoadedDieGoblin_PocketThePot
   m_EditorClassIdentifier: 
-  moveName: 'Pocket the Pot'
-  art: {fileID: 0}
-  description: 'Stashes a few chips as armor.'
+  moveName: Pocket the Pot
+  art: {fileID: -3332544005547351070, guid: d0ad158b325ba6240908f9a193e49677, type: 3}
+  description: Stashes a few chips as armor.
   moveType: 2
   selectionWeight: 1
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 1
     statusEffect: 0
     amount: 6
+    healPercentMaxHp: 0
     durationTurns: 1
     chancePercent: 100

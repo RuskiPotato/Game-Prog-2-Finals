@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_WaxSealWarden_Harden
   m_EditorClassIdentifier: 
-  moveName: 'Harden'
-  art: {fileID: 0}
-  description: 'Cools into a hard shell.'
+  moveName: Harden
+  art: {fileID: 6098421490454346921, guid: 43eceb48cdf1e8d42a76ecace80cc3be, type: 3}
+  description: Cools into a hard shell.
   moveType: 1
   selectionWeight: 1
   damageDie: 4

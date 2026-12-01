@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperRat_Gnaw
   m_EditorClassIdentifier: 
-  moveName: 'Gnaw'
-  art: {fileID: 0}
-  description: 'Chews through your footing.'
+  moveName: Gnaw
+  art: {fileID: -7219905836447253398, guid: 5655724a296080f489b40accf9b67467, type: 3}
+  description: Chews through your footing.
   moveType: 0
   selectionWeight: 2
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 2
     amount: 1
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 70

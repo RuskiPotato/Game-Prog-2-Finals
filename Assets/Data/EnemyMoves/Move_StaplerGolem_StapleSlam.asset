@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_StaplerGolem_StapleSlam
   m_EditorClassIdentifier: 
-  moveName: 'Staple Slam'
-  art: {fileID: 0}
-  description: 'A hammering, metallic blow.'
+  moveName: Staple Slam
+  art: {fileID: -867633485007817981, guid: 7b5f243c543794a4ab2181684836f0d4, type: 3}
+  description: A hammering, metallic blow.
   moveType: 0
   selectionWeight: 3
   damageDie: 6

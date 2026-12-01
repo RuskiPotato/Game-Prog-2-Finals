@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_PaperDragon_PapercutFlurry
   m_EditorClassIdentifier: 
-  moveName: 'Papercut Flurry'
-  art: {fileID: 0}
-  description: 'Dozens of tiny cuts. Everything hurts more after.'
+  moveName: Papercut Flurry
+  art: {fileID: 547179217152017213, guid: a41d5833aa82198449e08195747c2dba, type: 3}
+  description: Dozens of tiny cuts. Everything hurts more after.
   moveType: 0
   selectionWeight: 2
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 7
     amount: 1
+    healPercentMaxHp: 0
     durationTurns: 2
     chancePercent: 100

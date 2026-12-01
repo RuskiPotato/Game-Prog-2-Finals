@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_CardboardKnight_Brace
   m_EditorClassIdentifier: 
-  moveName: 'Brace'
-  art: {fileID: 0}
-  description: 'Hunkers behind a folded shield.'
+  moveName: Brace
+  art: {fileID: -657930701974705122, guid: c5f0ef2a0f95e454f9cf4c79531a1fc9, type: 3}
+  description: Hunkers behind a folded shield.
   moveType: 1
   selectionWeight: 1
   damageDie: 4

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Move_Goblin_Dirty_Trick
   m_EditorClassIdentifier: 
   moveName: Dirty Trick
+  art: {fileID: -7307860967396999550, guid: daba2b3051bd47c41b131faf29fc32b7, type: 3}
   description: 
   moveType: 0
   selectionWeight: 1
@@ -27,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 4
     amount: 1
+    healPercentMaxHp: 0
     durationTurns: 1
     chancePercent: 0

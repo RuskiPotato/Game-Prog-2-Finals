@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
   m_Name: Move_CardSharp_PalmTrick
   m_EditorClassIdentifier: 
-  moveName: 'Palm Trick'
-  art: {fileID: 0}
-  description: 'Something up the sleeve. And one less nerve in yours.'
+  moveName: Palm Trick
+  art: {fileID: -1409438646976202638, guid: de421e5071676d8499fe5cb7acfeb999, type: 3}
+  description: Something up the sleeve. And one less nerve in yours.
   moveType: 0
   selectionWeight: 2
   damageDie: 4
@@ -28,5 +28,6 @@ MonoBehaviour:
     target: 0
     statusEffect: 0
     amount: -1
+    healPercentMaxHp: 0
     durationTurns: 1
     chancePercent: 100
