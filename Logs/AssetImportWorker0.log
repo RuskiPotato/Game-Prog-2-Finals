@@ -1,29 +1,29 @@
 Using pre-set license
 Built from '6000.0/staging' branch; Version is '6000.0.33f1 (433b0a79340b) revision 4406026'; Using compiler version '193933523'; Build Type 'Release'
-OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 32689 MB
+OS: 'Windows 11  (10.0.26300) 64bit Professional' Language: 'en' Physical Memory: 32361 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
 
 COMMAND LINE ARGUMENTS:
-C:\Users\jason\Editor\Unity.exe
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/jason/test/paperboard_project
+C:/Users/evanl/Documents/GitHub/Game-Prog-2-Finals
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-53579
+62518
 -job-worker-count
 5
 -background-job-worker-count
 8
 -gc-helper-count
 1
-Successfully changed project path to: C:/Users/jason/test/paperboard_project
-C:/Users/jason/test/paperboard_project
+Successfully changed project path to: C:/Users/evanl/Documents/GitHub/Game-Prog-2-Finals
+C:/Users/evanl/Documents/GitHub/Game-Prog-2-Finals
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -59,14 +59,12 @@ C:/Users/jason/test/paperboard_project
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [52228]  Target information:
+Player connection [20472]  Target information:
 
-Player connection [52228]  * "[IP] 192.168.180.103 [Port] 0 [Flags] 2 [Guid] 565140765 [EditorId] 565140765 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CJ2RG5V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [20472]  * "[IP] 192.168.68.117 [Port] 0 [Flags] 2 [Guid] 3727873715 [EditorId] 3727873715 [Version] 1048832 [Id] WindowsEditor(7,Evan) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [52228]  * "[IP] 10.77.142.109 [Port] 0 [Flags] 2 [Guid] 565140765 [EditorId] 565140765 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CJ2RG5V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [52228] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [52228] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [20472] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20472] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -77,59 +75,59 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 6.23 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.19 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.33f1 (433b0a79340b)
-[Subsystems] Discovering subsystems at path C:/Users/jason/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/jason/test/paperboard_project/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/evanl/Documents/GitHub/Game-Prog-2-Finals/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: NVIDIA GeForce RTX 2060 (ID=0x1f08)
+    Renderer: NVIDIA GeForce RTX 4060 (ID=0x2808)
     Vendor:   NVIDIA
-    VRAM:     5954 MB
-    Driver:   32.0.16.1714
+    VRAM:     7956 MB
+    Driver:   32.0.16.1742
 Initialize mono
-Mono path[0] = 'C:/Users/jason/Editor/Data/Managed'
-Mono path[1] = 'C:/Users/jason/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
-Mono config path = 'C:/Users/jason/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56864
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56016
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-Register platform support module: C:/Users/jason/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.005661 seconds.
-- Loaded All Assemblies, in  0.546 seconds
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002784 seconds.
+- Loaded All Assemblies, in  0.403 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.476 seconds
-Domain Reload Profiling: 1015ms
-	BeginReloadAssembly (182ms)
+- Finished resetting the current domain, in  0.334 seconds
+Domain Reload Profiling: 734ms
+	BeginReloadAssembly (116ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (48ms)
-	RebuildNativeTypeToScriptingClass (21ms)
-	initialDomainReloadingComplete (90ms)
-	LoadAllAssembliesAndSetupDomain (198ms)
-		LoadAssemblies (174ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (193ms)
+		LoadAssemblies (113ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (195ms)
-			TypeCache.Refresh (193ms)
-				TypeCache.ScanAssembly (175ms)
+		AnalyzeDomain (190ms)
+			TypeCache.Refresh (184ms)
+				TypeCache.ScanAssembly (142ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (0ms)
-	FinalizeReload (476ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (334ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (409ms)
+		SetupLoadedEditorAssemblies (267ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (31ms)
+			InitializePlatformSupportModulesInManaged (29ms)
 			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (67ms)
-			ProcessInitializeOnLoadAttributes (224ms)
-			ProcessInitializeOnLoadMethodAttributes (81ms)
+			BeforeProcessingInitializeOnLoad (48ms)
+			ProcessInitializeOnLoadAttributes (138ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -138,501 +136,81 @@ Domain Reload Profiling: 1015ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.290 seconds
-Refreshing native plugins compatible for Editor in 4.08 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.802 seconds
+Refreshing native plugins compatible for Editor in 2.63 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 6.30 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.75 ms, found 5 plugins.
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.248 seconds
-Domain Reload Profiling: 2526ms
-	BeginReloadAssembly (227ms)
+- Finished resetting the current domain, in  0.637 seconds
+Domain Reload Profiling: 1433ms
+	BeginReloadAssembly (158ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (40ms)
-	RebuildCommonClasses (52ms)
-	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (62ms)
-	LoadAllAssembliesAndSetupDomain (922ms)
-		LoadAssemblies (663ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (559ms)
+		LoadAssemblies (381ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (400ms)
-			TypeCache.Refresh (287ms)
-				TypeCache.ScanAssembly (261ms)
-			BuildScriptInfoCaches (93ms)
-			ResolveRequiredComponents (15ms)
-	FinalizeReload (1249ms)
+		AnalyzeDomain (267ms)
+			TypeCache.Refresh (183ms)
+				TypeCache.ScanAssembly (169ms)
+			BuildScriptInfoCaches (71ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (637ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1059ms)
+		SetupLoadedEditorAssemblies (521ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (8ms)
-			BeforeProcessingInitializeOnLoad (279ms)
-			ProcessInitializeOnLoadAttributes (610ms)
-			ProcessInitializeOnLoadMethodAttributes (148ms)
-			AfterProcessingInitializeOnLoad (11ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (324ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (6ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 4.72 ms, found 5 plugins.
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 3.07 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 220 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7271 unused Assets / (4.1 MB). Loaded Objects now: 7980.
-Memory consumption went from 181.1 MB to 177.0 MB.
-Total: 11.782200 ms (FindLiveObjects: 1.564700 ms CreateObjectMapping: 1.094500 ms MarkObjects: 5.802800 ms  DeleteObjects: 3.318900 ms)
+Unloading 7274 unused Assets / (4.4 MB). Loaded Objects now: 7982.
+Memory consumption went from 181.0 MB to 176.6 MB.
+Total: 7.763700 ms (FindLiveObjects: 0.776900 ms CreateObjectMapping: 0.774300 ms MarkObjects: 4.222400 ms  DeleteObjects: 1.989600 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 63510.877327 seconds.
-  path: Assets/Data/Cards/GuardBreaker.asset
-  artifactKey: Guid(6a15a06583d46eff1a81450a195d53bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/GuardBreaker.asset using Guid(6a15a06583d46eff1a81450a195d53bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '517a04fe2bfbcec515b648d5fd9cdb0b') in 0.0253111 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Data/Cards/PerfectParry.asset
-  artifactKey: Guid(8fbe1225b156b6a109764c3d7b0cfe92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/PerfectParry.asset using Guid(8fbe1225b156b6a109764c3d7b0cfe92) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9cf934fcd96d1a3d31ac06cbdcf4740') in 0.0014712 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Data/Cards/HeavyBlow.asset
-  artifactKey: Guid(8683553e274a47c5938e3ebc8fdf7b96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/HeavyBlow.asset using Guid(8683553e274a47c5938e3ebc8fdf7b96) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd28e7d135cda949c07f0d2109824c412') in 0.0015616 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Data/Cards/Adrenaline.asset
-  artifactKey: Guid(da4a02466e5e0a8c3258bbedbd0af565) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/Adrenaline.asset using Guid(da4a02466e5e0a8c3258bbedbd0af565) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b34d23a117a5cbbf9c92ca6fbd9ddde4') in 0.0011009 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 114.749190 seconds.
-  path: Assets/Data/Cards/Adrenaline.asset
-  artifactKey: Guid(da4a02466e5e0a8c3258bbedbd0af565) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/Adrenaline.asset using Guid(da4a02466e5e0a8c3258bbedbd0af565) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'da1b1a997e709c8de1a04d7f5bf16f92') in 0.0019167 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Data/Cards/GuardBreaker.asset
-  artifactKey: Guid(6a15a06583d46eff1a81450a195d53bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/GuardBreaker.asset using Guid(6a15a06583d46eff1a81450a195d53bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4bfaa0d6f29030afe5b62b52a39beeb6') in 0.001333 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Data/Cards/BoldMove.asset
-  artifactKey: Guid(9acf3531ccbf7a75383050115f775a44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/BoldMove.asset using Guid(9acf3531ccbf7a75383050115f775a44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '78bc3065d529bb35fb8681e34b8eaf7e') in 0.0014651 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 96.727863 seconds.
-  path: Assets/Data/Cards/LoadedStrike.asset
-  artifactKey: Guid(49d5f4788150e2c053237fb55386c9d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Cards/LoadedStrike.asset using Guid(49d5f4788150e2c053237fb55386c9d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '29389daa1032a82bd9e9013c2a491f0b') in 0.0017466 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 87.753196 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-Abnopage_Apostles.png
-  artifactKey: Guid(5662a505798529b4f83dc672ac80e6a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-Abnopage_Apostles.png using Guid(5662a505798529b4f83dc672ac80e6a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a3b4766b72f9f7040c7abd0214296149') in 0.1045029 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardBackAttackArt.png
-  artifactKey: Guid(3448a3db7ea0b3d4392dbe246f3e26e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardBackAttackArt.png using Guid(3448a3db7ea0b3d4392dbe246f3e26e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b567afaa11b4453038cb332d4e9458dd') in 0.0172893 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardDeflectArt.png
-  artifactKey: Guid(1cc0ef721fe9f784baf4e6247cdf0395) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardDeflectArt.png using Guid(1cc0ef721fe9f784baf4e6247cdf0395) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0be77531446cc76a4fbe5af89872aff7') in 0.0144777 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardFleetFootstepsArt.png
-  artifactKey: Guid(8f508fd48866013409ede7fe9d567059) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardFleetFootstepsArt.png using Guid(8f508fd48866013409ede7fe9d567059) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17dd211db581cc3382135e25c760a410') in 0.0164362 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardDistortedBladeArt.png
-  artifactKey: Guid(67920259428dba14d9567e10a096623c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardDistortedBladeArt.png using Guid(67920259428dba14d9567e10a096623c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c9d7cf8faec613d36a1e4d32fa2c3472') in 0.010152 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 42730.156841 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(2bcd2660ca9b64942af0de543d8d7100) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(2bcd2660ca9b64942af0de543d8d7100) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a8b42df04919a643bb40ab76155204f0') in 0.0205168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardEnergyConversionArt.png
-  artifactKey: Guid(62ef6c5c5b648d74494422f96b667e3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardEnergyConversionArt.png using Guid(62ef6c5c5b648d74494422f96b667e3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '91579ad212ac352871bc13319a9c43d9') in 0.0105826 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  path: Assets/DefaultVolumeProfile.asset
+  artifactKey: Guid(3f9215ea0144899419cfbc0957140d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DefaultVolumeProfile.asset using Guid(3f9215ea0144899419cfbc0957140d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f3e3fcb1e96b1dd501d51ff03fa190c6') in 0.000932 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardFerrousGuardArt.png
-  artifactKey: Guid(e00ba63525bed6049a0e10c940ed647b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardFerrousGuardArt.png using Guid(e00ba63525bed6049a0e10c940ed647b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44c3fe6f2c8587bd84eb8e0a1a0cc375') in 0.011879 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 11.022520 seconds.
+  path: Assets/Scripts
+  artifactKey: Guid(372e52a49020da6459a9f12dfbbbea3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts using Guid(372e52a49020da6459a9f12dfbbbea3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c52ade2bae528f3c6bf6faa4ed2a150f') in 0.0004569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardParadiseLostArt.png
-  artifactKey: Guid(fbb5874a95571664f90362b062afc027) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardParadiseLostArt.png using Guid(fbb5874a95571664f90362b062afc027) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '06ed63e5df4155ebd97896c133903e23') in 0.0156812 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 1.703667 seconds.
+  path: Assets/Scripts/MainMenuController.cs
+  artifactKey: Guid(0a83271f4f5694047adee34047981ea1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/MainMenuController.cs using Guid(0a83271f4f5694047adee34047981ea1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35179d129bb612666aa6852c62f4491d') in 0.0004592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardDelugeofBrachialQuietusesArt.png
-  artifactKey: Guid(3f211d533547b244183560a48874534f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardDelugeofBrachialQuietusesArt.png using Guid(3f211d533547b244183560a48874534f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c8bfa14597d7a83305f4c970021316c3') in 0.0140066 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardDestructiveImpactArt.png
-  artifactKey: Guid(224ee101ba8f36145a8a3f7b7dd80c83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardDestructiveImpactArt.png using Guid(224ee101ba8f36145a8a3f7b7dd80c83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '893cec275979f7d7a79f8c9f47973eb9') in 0.0115067 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-Abnopage_TornOffWisdom.png
-  artifactKey: Guid(3b8e4f8d6787d7242b97403e06753ca8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-Abnopage_TornOffWisdom.png using Guid(3b8e4f8d6787d7242b97403e06753ca8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1fe16b0861b9bf6772f6fd6df6175c3d') in 0.0104327 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardFeatherShieldArt.png
-  artifactKey: Guid(c5f0ef2a0f95e454f9cf4c79531a1fc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardFeatherShieldArt.png using Guid(c5f0ef2a0f95e454f9cf4c79531a1fc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b9e28b7f063bd4f971ee1b98e32d2e1a') in 0.0110242 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardBindingArmsArt.png
-  artifactKey: Guid(1fa470565f9508d4db7d68443dcd1ba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardBindingArmsArt.png using Guid(1fa470565f9508d4db7d68443dcd1ba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0f369172f62cecb233d81fcdfeed47e0') in 0.0101594 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardBindingChainsArt.png
-  artifactKey: Guid(8baa0c9ea1f5bf54a91d729d1c343a83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardBindingChainsArt.png using Guid(8baa0c9ea1f5bf54a91d729d1c343a83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b22332a0e1884193a01622ecba635c73') in 0.0092516 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardOutburstArt.png
-  artifactKey: Guid(78799ffb7d710d7458cd5fb6800ef44a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardOutburstArt.png using Guid(78799ffb7d710d7458cd5fb6800ef44a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'da52cdb04b3d55b26f27f47915118e5e') in 0.0106821 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardDevastatingThrashArt.png
-  artifactKey: Guid(8cafa4ff47b723e4da2f41be41d0113c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardDevastatingThrashArt.png using Guid(8cafa4ff47b723e4da2f41be41d0113c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '66b064dcd454b21e3d1ab55190e5a145') in 0.0109551 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardEradicationArt.png
-  artifactKey: Guid(a41d5833aa82198449e08195747c2dba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardEradicationArt.png using Guid(a41d5833aa82198449e08195747c2dba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5d81c11ca12cb5a9bd6853e7ee1869bd') in 0.0106708 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.063469 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardSuspiciousContractArt.png
-  artifactKey: Guid(0b7c97e71fe16174a8134f78a853fc71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardSuspiciousContractArt.png using Guid(0b7c97e71fe16174a8134f78a853fc71) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5cff2f3f01991130cdd6c1df62499dce') in 0.0108112 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardSwitcherooArt.png
-  artifactKey: Guid(de421e5071676d8499fe5cb7acfeb999) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardSwitcherooArt.png using Guid(de421e5071676d8499fe5cb7acfeb999) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5456f6be48c2bc8c65c727d35e519b5c') in 0.0106347 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Sprites/CombatPages/1280px-MD_Handshake_of_Handshakes.png
-  artifactKey: Guid(5655724a296080f489b40accf9b67467) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/1280px-MD_Handshake_of_Handshakes.png using Guid(5655724a296080f489b40accf9b67467) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c14703a9efd6b849fcae3e064f5d6fc1') in 0.0316245 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 5.474737 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardEradicationArt.png
-  artifactKey: Guid(a41d5833aa82198449e08195747c2dba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardEradicationArt.png using Guid(a41d5833aa82198449e08195747c2dba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '03b4c5fe13c15fb5625fb0749bbb1405') in 0.0230465 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardFocusedStrikesArt.png
-  artifactKey: Guid(6a3019ac393b8db40af7061498b05765) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardFocusedStrikesArt.png using Guid(6a3019ac393b8db40af7061498b05765) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'da3e2d87d8e91b8af970a063a2b698ad') in 0.0139661 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardFleetFootstepsArt.png
-  artifactKey: Guid(8f508fd48866013409ede7fe9d567059) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardFleetFootstepsArt.png using Guid(8f508fd48866013409ede7fe9d567059) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3f1b97cad8b39945c412c041903bf195') in 0.0153227 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardMulti-blockArt.png
-  artifactKey: Guid(457b481d746f5a548bcf64658e475b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardMulti-blockArt.png using Guid(457b481d746f5a548bcf64658e475b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e196ce1a12e6a5831d06a290450f669d') in 0.0164076 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardSuspiciousContractArt.png
-  artifactKey: Guid(0b7c97e71fe16174a8134f78a853fc71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardSuspiciousContractArt.png using Guid(0b7c97e71fe16174a8134f78a853fc71) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '842a34a31fc0e7806192f493a53c5b3f') in 0.0212201 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardSearingSwordArt.png
-  artifactKey: Guid(a9c7c3ec19f21d1418c23d9aaddd7b00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardSearingSwordArt.png using Guid(a9c7c3ec19f21d1418c23d9aaddd7b00) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1bf127a780bce284b1a8846f68554df3') in 0.0096344 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardUnlock-ⅠArt.png
-  artifactKey: Guid(42df573576442044e880c3f578715184) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardUnlock-ⅠArt.png using Guid(42df573576442044e880c3f578715184) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31574b33700a98bb0e45461c1ea143c5') in 0.0115497 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardLowatNightHighatDayArt.png
-  artifactKey: Guid(f17a15de9f9cb1b42a21ca75e2ca1696) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardLowatNightHighatDayArt.png using Guid(f17a15de9f9cb1b42a21ca75e2ca1696) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cc403b97228b696aeb31cf87d224d0ce') in 0.0122659 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardShockingBlowArt.png
-  artifactKey: Guid(82d4cd679a007c844b6348ac62384592) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardShockingBlowArt.png using Guid(82d4cd679a007c844b6348ac62384592) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '518aee5fe57853e6e824f0c6f7a62e41') in 0.0111369 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardSmackArt.png
-  artifactKey: Guid(7b5f243c543794a4ab2181684836f0d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardSmackArt.png using Guid(7b5f243c543794a4ab2181684836f0d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '854a501082a88e7137055737907e54b8') in 0.0127898 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.361893 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardDeflectArt.png
-  artifactKey: Guid(1cc0ef721fe9f784baf4e6247cdf0395) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardDeflectArt.png using Guid(1cc0ef721fe9f784baf4e6247cdf0395) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae429165d7891a2b371539b7deb557d4') in 0.0118365 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardEnergyConversionArt.png
-  artifactKey: Guid(62ef6c5c5b648d74494422f96b667e3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardEnergyConversionArt.png using Guid(62ef6c5c5b648d74494422f96b667e3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9b2a26952345ac88b7e6a36a32b5966') in 0.0113979 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardBackstreetsDashArt.png
-  artifactKey: Guid(6e3300822d4591642835d513318024b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardBackstreetsDashArt.png using Guid(6e3300822d4591642835d513318024b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b47be5ff5e470eafe8d22d89a4950250') in 0.0105661 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardBlindFaithArt.png
-  artifactKey: Guid(bd6bd13c06b2ad04d8ec79365051e5ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardBlindFaithArt.png using Guid(bd6bd13c06b2ad04d8ec79365051e5ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ca6eaa7d22cf2fb4a2f50e2c4ec602f9') in 0.011363 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardBindingChainsArt.png
-  artifactKey: Guid(8baa0c9ea1f5bf54a91d729d1c343a83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardBindingChainsArt.png using Guid(8baa0c9ea1f5bf54a91d729d1c343a83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7cbeaffe9fc4f58d90b57b8d02e66310') in 0.0117074 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-Abnopage_Advent.png
-  artifactKey: Guid(0ee3039151d89b54cbcdb27c273d3b80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-Abnopage_Advent.png using Guid(0ee3039151d89b54cbcdb27c273d3b80) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1d796d034f899d1fe57807f5845b2270') in 0.0131041 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 85.676839 seconds.
-  path: Assets/Data/Prefab/Card.prefab
-  artifactKey: Guid(f9d64bf945dc55b4da638422faa713ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Prefab/Card.prefab using Guid(f9d64bf945dc55b4da638422faa713ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b257593ff72f19f77a72f101851ace94') in 0.040928 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Data/Prefab/DiceBattle.prefab
-  artifactKey: Guid(7ad19eb16e87b7846a15c904c4cb324e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Prefab/DiceBattle.prefab using Guid(7ad19eb16e87b7846a15c904c4cb324e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b0cff9cad5483bec4f533575a24bd3f') in 0.0174165 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
-
-========================================================================
-Received Import Request.
-  Time since last request: 21.566841 seconds.
-  path: Assets/Original Assets/enemies_sheet1.png
-  artifactKey: Guid(c87fe470e9da5d74e8fecee4b897826e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Original Assets/enemies_sheet1.png using Guid(c87fe470e9da5d74e8fecee4b897826e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a6b2363be2c8fbd6761e95f363fdef4') in 0.0639638 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Original Assets/normaldie 1.png
-  artifactKey: Guid(621e6f1f5c8225e4caf97bce703294c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Original Assets/normaldie 1.png using Guid(621e6f1f5c8225e4caf97bce703294c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e5d88e773ebde0f55d3fcd3d8ac60bc5') in 0.0105817 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Original Assets/token-assets_sheet.png
-  artifactKey: Guid(71e5eee15d1bc1b4ba0737a369977735) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Original Assets/token-assets_sheet.png using Guid(71e5eee15d1bc1b4ba0737a369977735) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '714f17af098926c61f2b463137cb4c71') in 0.0375721 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Original Assets/paper-dragon.png
-  artifactKey: Guid(d95025e7010cd4442a50eff9a731c7a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Original Assets/paper-dragon.png using Guid(d95025e7010cd4442a50eff9a731c7a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eef339a87217a5b5f602860d5cd524e2') in 0.0197185 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.055 seconds
-Refreshing native plugins compatible for Editor in 4.15 ms, found 5 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.991 seconds
-Domain Reload Profiling: 2037ms
-	BeginReloadAssembly (249ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (14ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (63ms)
-	RebuildCommonClasses (48ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (92ms)
-	LoadAllAssembliesAndSetupDomain (646ms)
-		LoadAssemblies (512ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (252ms)
-			TypeCache.Refresh (9ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (226ms)
-			ResolveRequiredComponents (12ms)
-	FinalizeReload (991ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (756ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (168ms)
-			ProcessInitializeOnLoadAttributes (479ms)
-			ProcessInitializeOnLoadMethodAttributes (87ms)
-			AfterProcessingInitializeOnLoad (12ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (16ms)
-Refreshing native plugins compatible for Editor in 4.56 ms, found 5 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7269 unused Assets / (4.1 MB). Loaded Objects now: 8025.
-Memory consumption went from 152.9 MB to 148.7 MB.
-Total: 12.858400 ms (FindLiveObjects: 1.239700 ms CreateObjectMapping: 0.949400 ms MarkObjects: 7.118800 ms  DeleteObjects: 3.549200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
