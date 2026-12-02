@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f1282b81ae8dc145891150608aa5470, type: 3}
+  m_Name: Fool
+  m_EditorClassIdentifier: 
+  id: Fool
+  displayName: Fool
+  description: Wild card. (Unlockable)
+  portrait: {fileID: -911253960056275915, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
+  baseStats:
+    hp: 28
+    str: 3
+    mag: 3
+    agi: 4
+    cunning: 2
+  attackStat: 0
+  weaponDie: 6
+  skills:
+  - {fileID: 11400000, guid: 3ad0ca47be65fec2ac6d33de59b47407, type: 2}
+  passives:
+  - 'Destiny''s Pity: Malice dice are capped at 2.'
+  - Cannot use cheats at all.
+  startingAudacity: 0
+  cheatCostMods: []

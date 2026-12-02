@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 62315ceadbc9b7840bfd2763d7443771
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1241167677368558933
+    second: Groom_0
+  - first:
+      213: 3238225864320972555
+    second: Groom_1
+  - first:
+      213: -7713190600928158506
+    second: Groom_2
+  - first:
+      213: -5912098128687053847
+    second: Groom_3
+  - first:
+      213: 8661785755510404189
+    second: Groom_4
+  - first:
+      213: -1458263600465771517
+    second: Groom_5
+  - first:
+      213: 1902787185874843620
+    second: Groom_6
+  - first:
+      213: -5200120131038069160
+    second: Groom_7
+  - first:
+      213: -8878213913804821124
+    second: Groom_8
+  - first:
+      213: 4370594197784606123
+    second: Groom_9
+  - first:
+      213: -7240248427990017612
+    second: Groom_10
+  - first:
+      213: -1862686087460613034
+    second: Groom_11
+  - first:
+      213: -1154766084076497539
+    second: Groom_12
+  - first:
+      213: 8531905468501922323
+    second: Groom_13
+  - first:
+      213: 2342212901778535543
+    second: Groom_14
+  - first:
+      213: -5631567935499666161
+    second: Groom_15
+  - first:
+      213: -8548010062877238109
+    second: Groom_16
+  - first:
+      213: 3428813528441188883
+    second: Groom_17
+  - first:
+      213: 4534332889123185827
+    second: Groom_18
+  - first:
+      213: -5920381319904408421
+    second: Groom_19
+  - first:
+      213: 3765827925354182670
+    second: Groom_20
+  - first:
+      213: 7032327050813744955
+    second: Groom_21
+  - first:
+      213: 4011662851390609819
+    second: Groom_22
+  - first:
+      213: 1098144015352438685
+    second: Groom_23
+  - first:
+      213: 4384784861490800183
+    second: Groom_24
+  - first:
+      213: -9044796536135425353
+    second: Groom_25
+  - first:
+      213: 681676697976705929
+    second: Groom_26
+  - first:
+      213: -818520239477078204
+    second: Groom_27
+  - first:
+      213: -3151522711474783945
+    second: Groom_28
+  - first:
+      213: 4224140342616726085
+    second: Groom_29
+  - first:
+      213: -2402170435310444537
+    second: Groom_30
+  - first:
+      213: -4188610116097964440
+    second: Groom_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Groom_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 232
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555ef343d63893110800000000000000
+      internalID: 1241167677368558933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 231
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b077559444d70fc20800000000000000
+      internalID: 3238225864320972555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_2
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 231
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc9bc2c30e35f490800000000000000
+      internalID: -7713190600928158506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_3
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 231
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e34b5a531204fda0800000000000000
+      internalID: -5912098128687053847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_4
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 232
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d547cb5a048d43870800000000000000
+      internalID: 8661785755510404189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_5
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 231
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3040b594bf433cbe0800000000000000
+      internalID: -1458263600465771517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 231
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e73c393dde086a10800000000000000
+      internalID: 1902787185874843620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_7
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 231
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e3e10da4675d7b0800000000000000
+      internalID: -5200120131038069160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 155
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dabb3fb7f3ac480800000000000000
+      internalID: -8878213913804821124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 156
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5b558344877ac30800000000000000
+      internalID: 4370594197784606123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_10
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 156
+        width: 31
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9131c4a68758b90800000000000000
+      internalID: -7240248427990017612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 155
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65419d45fd86626e0800000000000000
+      internalID: -1862686087460613034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_12
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 155
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7593ff5d5279ffe0800000000000000
+      internalID: -1154766084076497539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_13
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 155
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3121543d1da676670800000000000000
+      internalID: 8531905468501922323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_14
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 155
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774b8de7936318020800000000000000
+      internalID: 2342212901778535543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_15
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 155
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0dff0cccc6a8d1b0800000000000000
+      internalID: -5631567935499666161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_16
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 78
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acdcb9132e5f5980800000000000000
+      internalID: -8548010062877238109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 79
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3127acbccb7959f20800000000000000
+      internalID: 3428813528441188883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_18
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 79
+        width: 31
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4ee8d1dbf2dee30800000000000000
+      internalID: 4534332889123185827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_19
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 78
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c4d3c9e8496dda0800000000000000
+      internalID: -5920381319904408421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_20
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 78
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e087bffbb88e24430800000000000000
+      internalID: 3765827925354182670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_21
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 78
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37af10a138d79160800000000000000
+      internalID: 7032327050813744955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_22
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 78
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9994cfcb1a4ca730800000000000000
+      internalID: 4011662851390609819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_23
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 78
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f9d4be9246d3f00800000000000000
+      internalID: 1098144015352438685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_24
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7366ba59992e9dc30800000000000000
+      internalID: 4384784861490800183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2e6f5c87d6a7280800000000000000
+      internalID: -9044796536135425353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983109a585dc57900800000000000000
+      internalID: 681676697976705929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_27
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447408ccd2804a4f0800000000000000
+      internalID: -818520239477078204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_28
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73938f89aca8344d0800000000000000
+      internalID: -3151522711474783945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_29
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a111bd2492f9a30800000000000000
+      internalID: 4224140342616726085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_30
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 0
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700206167b6c9aed0800000000000000
+      internalID: -2402170435310444537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Groom_31
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8668f57aa411fd5c0800000000000000
+      internalID: -4188610116097964440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Groom_0: 1241167677368558933
+      Groom_1: 3238225864320972555
+      Groom_10: -7240248427990017612
+      Groom_11: -1862686087460613034
+      Groom_12: -1154766084076497539
+      Groom_13: 8531905468501922323
+      Groom_14: 2342212901778535543
+      Groom_15: -5631567935499666161
+      Groom_16: -8548010062877238109
+      Groom_17: 3428813528441188883
+      Groom_18: 4534332889123185827
+      Groom_19: -5920381319904408421
+      Groom_2: -7713190600928158506
+      Groom_20: 3765827925354182670
+      Groom_21: 7032327050813744955
+      Groom_22: 4011662851390609819
+      Groom_23: 1098144015352438685
+      Groom_24: 4384784861490800183
+      Groom_25: -9044796536135425353
+      Groom_26: 681676697976705929
+      Groom_27: -818520239477078204
+      Groom_28: -3151522711474783945
+      Groom_29: 4224140342616726085
+      Groom_3: -5912098128687053847
+      Groom_30: -2402170435310444537
+      Groom_31: -4188610116097964440
+      Groom_4: 8661785755510404189
+      Groom_5: -1458263600465771517
+      Groom_6: 1902787185874843620
+      Groom_7: -5200120131038069160
+      Groom_8: -8878213913804821124
+      Groom_9: 4370594197784606123
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

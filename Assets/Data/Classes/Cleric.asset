@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f1282b81ae8dc145891150608aa5470, type: 3}
+  m_Name: Cleric
+  m_EditorClassIdentifier: 
+  id: Cleric
+  displayName: Cleric
+  description: Healer and Buffs
+  portrait: {fileID: 7109449565318258993, guid: 1a5f1573730465c47a42354ce320e96e, type: 3}
+  baseStats:
+    hp: 34
+    str: 3
+    mag: 4
+    agi: 2
+    cunning: 5
+  attackStat: 0
+  weaponDie: 6
+  skills:
+  - {fileID: 11400000, guid: e82475db626b5acd522b6b5f64487a92, type: 2}
+  passives:
+  - 'Hopeful: heals 1 extra HP per fail on the party''s rolls.'
+  - Bribe the Snacks gives -30 Suspicion.
+  startingAudacity: 3
+  cheatCostMods: []

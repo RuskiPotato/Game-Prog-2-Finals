@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f7e1a0c6b934d8dbb3a8c7f4a1d9e21, type: 3}
+  m_Name: Move_PaperDragon_PapercutFlurry
+  m_EditorClassIdentifier: 
+  moveName: Papercut Flurry
+  art: {fileID: 547179217152017213, guid: a41d5833aa82198449e08195747c2dba, type: 3}
+  description: Dozens of tiny cuts. Everything hurts more after.
+  moveType: 0
+  selectionWeight: 2
+  damageDie: 4
+  damageBonus: 1
+  attackModifier: 1
+  guardAmount: 0
+  damageReductionPercent: 0
+  defenseDurationTurns: 0
+  effects:
+  - effectType: 1
+    target: 0
+    statusEffect: 7
+    amount: 1
+    healPercentMaxHp: 0
+    durationTurns: 2
+    chancePercent: 100
