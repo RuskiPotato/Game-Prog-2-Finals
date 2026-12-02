@@ -31,6 +31,7 @@ public class CampaignConfig : ScriptableObject {
     public int layLowPrice = 20, layLowSuspicion = 15;   // pay gold to cut Suspicion
 
     [Header("Snack Break (pick one)")]
+    public int snackMorale = 8;                   // "Eat": Morale restored (party only) on top of the heal
     public int snackSuspicion = 10;               // "Lay low": Suspicion removed. "Eat" heals GameConfig.snackHeal
 
     [Header("Rules Dispute (pick one)")]

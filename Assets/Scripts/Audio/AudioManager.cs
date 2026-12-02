@@ -15,6 +15,8 @@ public class AudioManager : Singleton<AudioManager>
     int nextVoice;
     AudioSource musicA, musicB, musicLive;
     MusicCue currentMusic = MusicCue.None;
+    MusicEntry currentEntry;                                  // the track of the cue that is playing (one pick from the pool)
+    readonly System.Collections.Generic.Dictionary<MusicCue, AudioClip> lastClip = new System.Collections.Generic.Dictionary<MusicCue, AudioClip>();
     float duck = 1f;
     readonly Dictionary<SoundCue, float> lastPlayed = new Dictionary<SoundCue, float>();
     bool warnedNoBank;
@@ -141,6 +143,7 @@ public class AudioManager : Singleton<AudioManager>
     {
         if (cue == currentMusic && (cue == MusicCue.None || musicLive.isPlaying)) return;
         currentMusic = cue;
+        currentEntry = null;
 
         var outgoing = musicLive;
         musicLive = musicLive == musicA ? musicB : musicA;
@@ -152,7 +155,8 @@ public class AudioManager : Singleton<AudioManager>
         if (!HasBank()) return;
 
         MusicEntry e;
-        if (!Bank.TryGet(cue, out e) || e.clip == null)
+        AudioClip last; lastClip.TryGetValue(cue, out last);
+        if (!Bank.TryGetRandom(cue, last, out e))
         {
             Debug.LogWarning($"AudioManager: music cue {cue} has no clip in the SoundBank (Music list), so nothing plays.");
             return;
@@ -160,6 +164,8 @@ public class AudioManager : Singleton<AudioManager>
         if (e.volume * musicVol * master <= 0.001f)
             Debug.LogWarning($"AudioManager: music {cue} is inaudible: track Volume {e.volume:0.00} x Music {musicVol:0.00} x Master {master:0.00}.");
 
+        currentEntry = e;
+        lastClip[cue] = e.clip;
         Debug.Log($"AudioManager: playing music {cue} ({e.clip.name}).");
         musicLive.DOKill();
         musicLive.clip = e.clip;
@@ -183,7 +189,8 @@ public class AudioManager : Singleton<AudioManager>
     void ApplyMusicVolume(float duration)
     {
         MusicEntry e;
-        if (currentMusic == MusicCue.None || Bank == null || !Bank.TryGet(currentMusic, out e) || musicLive == null) return;
+        e = currentEntry;
+        if (currentMusic == MusicCue.None || e == null || musicLive == null) return;
         musicLive.DOKill();
         if (duration <= 0f) musicLive.volume = TargetMusicVolume(e);
         else musicLive.DOFade(TargetMusicVolume(e), duration).SetUpdate(true);

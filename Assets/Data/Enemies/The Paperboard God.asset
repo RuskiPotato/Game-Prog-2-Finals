@@ -24,6 +24,7 @@ MonoBehaviour:
   attacks: 1
   attackName: Divine Decree
   portrait: {fileID: -3124075476508171385, guid: b8de028679746154c9e250404cd794fd, type: 3}
+  musicCue: 7
   moves:
   - {fileID: 11400000, guid: 0151ef7e42a55d2bf621b032d2144e4c, type: 2}
   - {fileID: 11400000, guid: 05b5a25a77505ac72f26e26aa2c5334e, type: 2}

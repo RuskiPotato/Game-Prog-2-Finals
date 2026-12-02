@@ -16,6 +16,11 @@ public class RunConfig : ScriptableObject {
     [Header("Fortune Die")]
     [Tooltip("Audacity paid when the hero rolls with the Fortune Die armed. 0 = free (but still opt-in).")]
     [Min(0)] public int fortuneAudacityCost = 1;
+    [Header("Morale")]
+    [Tooltip("Morale gained for winning a battle (party only, no effect in solo).")]
+    [Min(0)] public int victoryMorale = 5;
+    [Tooltip("Extra Morale for beating an Elite or Boss.")]
+    [Min(0)] public int eliteBossMoraleBonus = 5;
     [Header("Party")]
     [Range(0.05f, 1f)] public float partyFateRamp = 0.35f;   // Fate ramps at this share of the solo speed per round, however many heroes are rolling
     public float enemyHpPerExtraHero = 0.8f;                 // enemy max HP grows by this fraction of base per extra hero (placeholder, tune with a sim)

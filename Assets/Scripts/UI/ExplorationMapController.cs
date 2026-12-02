@@ -375,8 +375,8 @@ public class ExplorationMapController : MonoBehaviour
     // ---- Snack Break ----
     void ShowSnack() {
         choicePanel.Show("Snack Break", "The table takes a break. Choose one.", new List<ChoiceOption> {
-            new ChoiceOption($"Eat (+{gm.Config.snackHeal} HP)", "",
-                () => { NodeEventLogic.SnackEat(gm.Config.snackHeal, gm.Hero); FinishNode("Snack Break", "You feel better."); }),
+            new ChoiceOption($"Eat (+{gm.Config.snackHeal} HP{(gm.SoloMode ? "" : $", +{cfg.snackMorale} Morale")})", "",
+                () => { NodeEventLogic.SnackEat(cfg, gm.Config.snackHeal, gm.Party, gm.Fate); FinishNode("Snack Break", gm.SoloMode ? "You feel better." : "You feel better, and the table is in higher spirits."); }),
             new ChoiceOption($"Lay low (-{cfg.snackSuspicion} Suspicion)", "",
                 () => { NodeEventLogic.SnackLayLow(cfg, gm.Fate); FinishNode("Snack Break", "Nobody is watching you now."); })
         });

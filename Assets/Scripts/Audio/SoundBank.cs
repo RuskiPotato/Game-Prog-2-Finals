@@ -44,6 +44,30 @@ public class SoundBank : ScriptableObject
         return soundLookup.TryGetValue(cue, out entry);
     }
 
+    // Several entries tagged with the same cue are a pool: each call picks one at random, avoiding an immediate repeat
+    // of `avoid` (the clip that played last) when there is another choice. Entries without a clip are ignored.
+    public bool TryGetRandom(MusicCue cue, AudioClip avoid, out MusicEntry entry)
+    {
+        entry = null;
+        int count = 0;
+        foreach (var m in music) if (m != null && m.cue == cue && m.clip != null && m.clip != avoid) count++;
+        if (count == 0)
+            foreach (var m in music) if (m != null && m.cue == cue && m.clip != null) count++;      // only the one we just played
+        if (count == 0) return false;
+
+        int pick = UnityEngine.Random.Range(0, count);
+        bool skipAvoid = false;
+        foreach (var m in music) if (m != null && m.cue == cue && m.clip != null && m.clip != avoid) { skipAvoid = true; break; }
+
+        foreach (var m in music)
+        {
+            if (m == null || m.cue != cue || m.clip == null) continue;
+            if (skipAvoid && m.clip == avoid) continue;
+            if (pick-- == 0) { entry = m; return true; }
+        }
+        return false;
+    }
+
     public bool TryGet(MusicCue cue, out MusicEntry entry)
     {
         if (musicLookup == null || musicCount != music.Count)

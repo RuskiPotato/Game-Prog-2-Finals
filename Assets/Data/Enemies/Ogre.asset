@@ -24,6 +24,7 @@ MonoBehaviour:
   attacks: 1
   attackName: Club Crush
   portrait: {fileID: -8263163825340657688, guid: ba180685e20d37d4fbf06f8153bf18eb, type: 3}
+  musicCue: 0
   moves:
   - {fileID: 11400000, guid: 2102388bcc05259438f21ba5de6a5cab, type: 2}
   - {fileID: 11400000, guid: d523f0a59dd365c4eb8046598b205ff5, type: 2}

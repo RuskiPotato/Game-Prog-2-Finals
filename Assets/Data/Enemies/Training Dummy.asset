@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: trainingdummy
   displayName: TrainingDummy
-  hp: 15
+  hp: 100
   defenseDc: 6
   agi: 0
   attackMod: 0
@@ -24,6 +24,7 @@ MonoBehaviour:
   attacks: 0
   attackName: Attack
   portrait: {fileID: -2691131875049683513, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
+  musicCue: 0
   moves: []
   passives:
   - Does Nothing, Stands there

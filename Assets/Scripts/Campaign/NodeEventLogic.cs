@@ -1,6 +1,13 @@
 // Snack Break and Rules Dispute. Both are "pick one" events.
 public static class NodeEventLogic {
     public static void SnackEat(int snackHeal, HeroUnit hero) => hero.Heal(snackHeal);
+
+    // Resting heals the whole party and restores Morale (Morale is a no-op in solo play).
+    public static void SnackEat(CampaignConfig cfg, int snackHeal, PartyState party, FateState fate) {
+        foreach (var h in party.Heroes) if (!h.IsDead) h.Heal(snackHeal);
+        fate.AddMorale(cfg.snackMorale);
+        fate.Notify();
+    }
     public static void SnackLayLow(CampaignConfig cfg, FateState fate) => fate.AddSuspicion(-cfg.snackSuspicion);
 
     // Bluff the referee: a Suspicion check (fair d20 + Cunning/divisor vs 8 + Suspicion/10).

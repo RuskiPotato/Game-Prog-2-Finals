@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Knight
   m_EditorClassIdentifier: 
   id: cardboard_knight
-  displayName: 'Cardboard Knight'
+  displayName: Cardboard Knight
   hp: 44
   defenseDc: 12
   agi: 2
@@ -22,8 +22,9 @@ MonoBehaviour:
   damageBonus: 1
   goldReward: 15
   attacks: 1
-  attackName: 'Cardboard Slash'
-  portrait: {fileID: 0}
+  attackName: Cardboard Slash
+  portrait: {fileID: 7366379002384445315, guid: c87fe470e9da5d74e8fecee4b897826e, type: 3}
+  musicCue: 0
   moves:
   - {fileID: 11400000, guid: dc03f58ef5f8297c55dd0b67e8712f6b, type: 2}
   - {fileID: 11400000, guid: d91f75048d40376e70d951dc38315771, type: 2}

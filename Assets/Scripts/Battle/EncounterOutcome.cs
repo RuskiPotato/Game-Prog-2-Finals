@@ -23,6 +23,8 @@ public class EncounterOutcome {
         fate.Gold += reward;
         var run = gm.Run; int oldAct = run.Current.act; bool wasBoss = run.Current.type == NodeType.Boss;
         bool bonusLoot = run.Current.type == NodeType.Elite || wasBoss;
+        int moraleGain = gm.Config.run.victoryMorale + (bonusLoot ? gm.Config.run.eliteBossMoraleBonus : 0);
+        if (moraleGain > 0 && !gm.SoloMode) fate.AddMorale(moraleGain);
         run.CompleteCurrent();
         string extra = "";
         if (wasBoss && !run.Finished) {
@@ -33,7 +35,7 @@ public class EncounterOutcome {
         if (!run.Finished)                                      // loot waits for you on the map
             run.PendingReward = RewardLogic.Roll(gm.Campaign, Rng.Get(RngStream.Loot), bonusLoot);
         Sfx.Play(SoundCue.Victory);
-        yield return WaitContinue(ctx, $"{ctx.Enemy.DisplayName} defeated. +{reward} Gold.{extra}");
+        yield return WaitContinue(ctx, $"{ctx.Enemy.DisplayName} defeated. +{reward} Gold.{(!gm.SoloMode && moraleGain > 0 ? $" +{moraleGain} Morale." : "")}{extra}");
         if (run.Finished) {
             yield return WaitContinue(ctx, "Campaign complete! You have reached the end of Destiny's table.");
             gm.LoadScene("MainMenu");
