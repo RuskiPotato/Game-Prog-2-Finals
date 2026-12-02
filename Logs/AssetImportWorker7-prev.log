@@ -15,7 +15,7 @@ C:/Users/jason/Documents/GitHub/UIFinals
 -logFile
 Logs/AssetImportWorker7.log
 -srvPort
-53389
+63556
 -job-worker-count
 7
 -background-job-worker-count
@@ -59,12 +59,12 @@ C:/Users/jason/Documents/GitHub/UIFinals
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [35888]  Target information:
+Player connection [15748]  Target information:
 
-Player connection [35888]  * "[IP] 192.168.180.115 [Port] 0 [Flags] 2 [Guid] 3869388071 [EditorId] 3869388071 [Version] 1048832 [Id] WindowsEditor(7,RuskiPotato) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [15748]  * "[IP] 192.168.180.115 [Port] 0 [Flags] 2 [Guid] 3604349986 [EditorId] 3604349986 [Version] 1048832 [Id] WindowsEditor(7,RuskiPotato) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [35888] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [35888] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [15748] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15748] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -75,7 +75,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2.84 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 1.99 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.33f1 (433b0a79340b)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Resources/UnitySubsystems
@@ -91,16 +91,16 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56324
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56036
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002268 seconds.
-- Loaded All Assemblies, in  0.309 seconds
+Registered in 0.001753 seconds.
+- Loaded All Assemblies, in  0.308 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.250 seconds
-Domain Reload Profiling: 557ms
+- Finished resetting the current domain, in  0.280 seconds
+Domain Reload Profiling: 587ms
 	BeginReloadAssembly (110ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
@@ -108,26 +108,26 @@ Domain Reload Profiling: 557ms
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
 	RebuildCommonClasses (29ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (40ms)
-	LoadAllAssembliesAndSetupDomain (120ms)
-		LoadAssemblies (108ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (119ms)
+		LoadAssemblies (109ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (118ms)
-			TypeCache.Refresh (116ms)
-				TypeCache.ScanAssembly (106ms)
+		AnalyzeDomain (117ms)
+			TypeCache.Refresh (115ms)
+				TypeCache.ScanAssembly (105ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (250ms)
+	FinalizeReload (281ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (215ms)
+		SetupLoadedEditorAssemblies (243ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (20ms)
 			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (40ms)
-			ProcessInitializeOnLoadAttributes (113ms)
-			ProcessInitializeOnLoadMethodAttributes (39ms)
+			BeforeProcessingInitializeOnLoad (44ms)
+			ProcessInitializeOnLoadAttributes (128ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -136,97 +136,461 @@ Domain Reload Profiling: 557ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.751 seconds
-Refreshing native plugins compatible for Editor in 4.36 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.919 seconds
+Refreshing native plugins compatible for Editor in 1.62 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 1.75 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 1.51 ms, found 5 plugins.
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.736 seconds
-Domain Reload Profiling: 1483ms
-	BeginReloadAssembly (140ms)
+- Finished resetting the current domain, in  0.791 seconds
+Domain Reload Profiling: 1707ms
+	BeginReloadAssembly (153ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (4ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (21ms)
-	RebuildCommonClasses (27ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (34ms)
-	LoadAllAssembliesAndSetupDomain (539ms)
-		LoadAssemblies (382ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (687ms)
+		LoadAssemblies (521ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (245ms)
-			TypeCache.Refresh (174ms)
-				TypeCache.ScanAssembly (159ms)
-			BuildScriptInfoCaches (59ms)
+		AnalyzeDomain (255ms)
+			TypeCache.Refresh (175ms)
+				TypeCache.ScanAssembly (160ms)
+			BuildScriptInfoCaches (66ms)
 			ResolveRequiredComponents (9ms)
-	FinalizeReload (736ms)
+	FinalizeReload (791ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (586ms)
+		SetupLoadedEditorAssemblies (638ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (94ms)
-			ProcessInitializeOnLoadAttributes (331ms)
-			ProcessInitializeOnLoadMethodAttributes (149ms)
-			AfterProcessingInitializeOnLoad (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (121ms)
+			AfterProcessingInitializeOnLoad (3ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (4ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 2.10 ms, found 5 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 1.73 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 220 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7324 unused Assets / (11.7 MB). Loaded Objects now: 7933.
-Memory consumption went from 184.9 MB to 173.2 MB.
-Total: 11.883800 ms (FindLiveObjects: 1.311500 ms CreateObjectMapping: 0.511700 ms MarkObjects: 5.314900 ms  DeleteObjects: 4.744000 ms)
+Unloading 7329 unused Assets / (10.9 MB). Loaded Objects now: 7938.
+Memory consumption went from 184.8 MB to 173.9 MB.
+Total: 9.284000 ms (FindLiveObjects: 0.480500 ms CreateObjectMapping: 0.327800 ms MarkObjects: 4.020000 ms  DeleteObjects: 4.454600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 351707.959009 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/3.png
+  artifactKey: Guid(f9a0174ff8e225648a6aab9ada14c91c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/3.png using Guid(f9a0174ff8e225648a6aab9ada14c91c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44e6eb78abc14d829b8e1e5b477f434e') in 0.1223689 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/1 Dawn/3.png
+  artifactKey: Guid(5722c5b1bcd102a4f81d12ee377476d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/1 Dawn/3.png using Guid(5722c5b1bcd102a4f81d12ee377476d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '029bd3b9034ef4cea92adf23176dd236') in 0.0220569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/2 Headers/3.png
+  artifactKey: Guid(0cc20258d43212948a574be908935725) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/2 Headers/3.png using Guid(0cc20258d43212948a574be908935725) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '745d95904dd2cdd3cd0050e0d9fa022c') in 0.0212612 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/5 Mini Map/4.png
+  artifactKey: Guid(7ebae9026ebce404da613755a47b64b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/5 Mini Map/4.png using Guid(7ebae9026ebce404da613755a47b64b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ee03c2aba6687fa8becdf0805826c66f') in 0.0177734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/7 Raining/4.png
+  artifactKey: Guid(933d0ac60f308f14d989c31c5313d015) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/7 Raining/4.png using Guid(933d0ac60f308f14d989c31c5313d015) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b0a15e804b5790e55bfaf0a5623767e5') in 0.0190349 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/4 Buttons/4.png
+  artifactKey: Guid(29da539f0ac44574387238780c42ee72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/4 Buttons/4.png using Guid(29da539f0ac44574387238780c42ee72) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '579e5181f8fc4abcddb801b02e5ba621') in 0.020964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/1 Paper/4.png
+  artifactKey: Guid(67d0a11f5a8e5614fa22355eb544d50b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/1 Paper/4.png using Guid(67d0a11f5a8e5614fa22355eb544d50b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6f50b6a0add2b06e51efde969ef869f7') in 0.0195657 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/2 Icons/4.png
+  artifactKey: Guid(85ad957d73278ce41992e479546bb134) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/2 Icons/4.png using Guid(85ad957d73278ce41992e479546bb134) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4384a67c3d11e3a0d8af5e56dca330be') in 0.0187721 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/2 Headers/4.png
+  artifactKey: Guid(2bfef9c07ccf2224f870b3121078d65d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/2 Headers/4.png using Guid(2bfef9c07ccf2224f870b3121078d65d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fd4c0d2de3dbc8492c5405a2082c9216') in 0.0212227 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/9 Stamp/Stamp/Stamped/4.png
+  artifactKey: Guid(b3785ecf4d87dfc4b88914406231bb08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/9 Stamp/Stamp/Stamped/4.png using Guid(b3785ecf4d87dfc4b88914406231bb08) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '53c4c662b6af01cec839bce93f1f9964') in 0.025593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/2 item Holder/4.png
+  artifactKey: Guid(054ce41970f09ea47b1faf56697c1bf9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/2 item Holder/4.png using Guid(054ce41970f09ea47b1faf56697c1bf9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e35c01afe6f3797a50918bc3a8c42020') in 0.0269066 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/8 Shop/4.png
+  artifactKey: Guid(a00b62b2a28a0f0489ba04b5ec122d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/8 Shop/4.png using Guid(a00b62b2a28a0f0489ba04b5ec122d21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '203116a930b2574885d3522c117975f2') in 0.0215862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/4 Notification/1/4.png
+  artifactKey: Guid(1fa8683a1a3c4a64cb08a33399ae8685) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/4 Notification/1/4.png using Guid(1fa8683a1a3c4a64cb08a33399ae8685) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7eb83974e60fae7741b7daa001c609a2') in 0.0193025 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/3/4.png
+  artifactKey: Guid(06396ccc7ab40a64ebdf89657319c16e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/3/4.png using Guid(06396ccc7ab40a64ebdf89657319c16e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'acdc0f1400276f68974a55bb5b3b1eef') in 0.0196124 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/2/5.png
+  artifactKey: Guid(b630de6691d691640991d78c367c6cb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/2/5.png using Guid(b630de6691d691640991d78c367c6cb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc6f0bf8edf774c3905708655d0fcc72') in 0.0189085 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/10 Banners & Headers/Plain/5.png
+  artifactKey: Guid(bee7c53a0c66e9148863bedf944d08a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/10 Banners & Headers/Plain/5.png using Guid(bee7c53a0c66e9148863bedf944d08a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '374e278a82c7b1409129cd7323ec9a8d') in 0.0241586 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/3 Rewards/1/5.png
+  artifactKey: Guid(ad9a40936bb309f4bb165f9a4891df1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/3 Rewards/1/5.png using Guid(ad9a40936bb309f4bb165f9a4891df1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9e62b7b6222b9253b983a218b300ea4') in 0.0178462 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/3 Noon/5.png
+  artifactKey: Guid(614919aabda43de4c995e85f54a0f9ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/3 Noon/5.png using Guid(614919aabda43de4c995e85f54a0f9ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a71c3ba32c8ad2307def593a1d96f44e') in 0.0191145 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/1 Paper/5.png
+  artifactKey: Guid(60f1b739e922418449d731a65dd52669) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/1 Paper/5.png using Guid(60f1b739e922418449d731a65dd52669) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87fa182367b7c75fab14f9c5adea7428') in 0.0213148 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/9 Calender/5.png
+  artifactKey: Guid(a78e164ceecfb584ca9eef49c5ea812a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/9 Calender/5.png using Guid(a78e164ceecfb584ca9eef49c5ea812a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cc4465f6d3dd7a4561d745f06d52a977') in 0.0295178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/9 Stamp/Stamp/Stamped/5.png
+  artifactKey: Guid(3e7b045c19b369444bd0833fdbd147cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/9 Stamp/Stamp/Stamped/5.png using Guid(3e7b045c19b369444bd0833fdbd147cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c03d1d7c089f41805ed1de142cba664c') in 0.0196158 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/1 Dawn/4.png
+  artifactKey: Guid(1a58fed8ce4d2bb4e8a08c9eb635c9b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/1 Dawn/4.png using Guid(1a58fed8ce4d2bb4e8a08c9eb635c9b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9b3018962eb43f4cb90e5dc9d171dd15') in 0.0208226 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/5 Lightning 1/4.png
+  artifactKey: Guid(81707e5a4a8783e4f8508daf60d376f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/5 Lightning 1/4.png using Guid(81707e5a4a8783e4f8508daf60d376f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '586f7913dcdee4575e8eca8c7590e372') in 0.0104903 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/4.png
+  artifactKey: Guid(4d9fa9bc84175d44fa9567c600046cda) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/4.png using Guid(4d9fa9bc84175d44fa9567c600046cda) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6c729b0306af1a626ff7695802858a67') in 0.0256344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Book Desk/4.png
+  artifactKey: Guid(e553c55fd67a5fc4486cdb5315fd0092) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Book Desk/4.png using Guid(e553c55fd67a5fc4486cdb5315fd0092) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '521f2fb1247f0e0f05310ad5ce21f81d') in 0.0208092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/10 Banners & Headers/Plain/4.png
+  artifactKey: Guid(c4f32727f07348a48b40f9255397a866) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/10 Banners & Headers/Plain/4.png using Guid(c4f32727f07348a48b40f9255397a866) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe2f83769a8ba9e40cdc05cea32bb0f1') in 0.0161655 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/2 item Holder/5.png
+  artifactKey: Guid(ebfb8d26576fce444bfd2c2a1db656ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/2 item Holder/5.png using Guid(ebfb8d26576fce444bfd2c2a1db656ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3990c0b6020498334d71f52ea23302c7') in 0.0180184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/2/4.png
+  artifactKey: Guid(031c660c88d41014594ff16fc15b37a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/2/4.png using Guid(031c660c88d41014594ff16fc15b37a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8ea2fda33c601c3e06a9d19a3d8f0ddb') in 0.01764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/3 Progress Bars/4.png
+  artifactKey: Guid(c7e0b7fe8fbb4ca48be90fdf0117802b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/3 Progress Bars/4.png using Guid(c7e0b7fe8fbb4ca48be90fdf0117802b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '16369fc2db6c76a8aa150077b31834b0') in 0.0202265 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.040670 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/6 Highlighter/5.png
+  artifactKey: Guid(21624e3fff43a9745922607b9d4eea70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/6 Highlighter/5.png using Guid(21624e3fff43a9745922607b9d4eea70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '789a1ee2a81a5aeceb4c4828c7e8046e') in 0.0287502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/6 Player HUD/5.png
+  artifactKey: Guid(2fb9d0d284b1cfc46854f9f7734bb060) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/6 Player HUD/5.png using Guid(2fb9d0d284b1cfc46854f9f7734bb060) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eb83dbcb5645c2d04d78531e800f4ad1') in 0.0321285 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/5 Lightning 1/5.png
+  artifactKey: Guid(31ea43baa212ed549b97d8ec7731c8bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/5 Lightning 1/5.png using Guid(31ea43baa212ed549b97d8ec7731c8bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '924205096e170956a8723d99079f6655') in 0.0105645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/2 Day/5.png
+  artifactKey: Guid(6ce8329b8c8c89f4b84f6a5c9ddebaa9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/2 Day/5.png using Guid(6ce8329b8c8c89f4b84f6a5c9ddebaa9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '346d0cb70ef478e4ebb3558c70ea8651') in 0.0234622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/1 Dawn/5.png
+  artifactKey: Guid(e455da42be29e0a4884e2b5489823aed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/1 Dawn/5.png using Guid(e455da42be29e0a4884e2b5489823aed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9393a6654dfd7bba94b039e19649e34e') in 0.0195281 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/3/5.png
+  artifactKey: Guid(ebe25618be8d0c642b6bf5be1225d144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/3/5.png using Guid(ebe25618be8d0c642b6bf5be1225d144) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '66d240e67aead99210ecb2c010423d28') in 0.0230296 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.360673 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/1/6.png
+  artifactKey: Guid(e66f0048b787c63469914b998fd14b57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/1/6.png using Guid(e66f0048b787c63469914b998fd14b57) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '580ec388b7baaf62b64507ba2392cedd') in 0.0344649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/3 Rewards/1/6.png
+  artifactKey: Guid(93a9a62ebbf30b549a319073a5218e2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/3 Rewards/1/6.png using Guid(93a9a62ebbf30b549a319073a5218e2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '073f50a6c5e44e454192e05030924317') in 0.029118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/4 Night/6.png
+  artifactKey: Guid(2d567a454e807954fa26a9536eb37ee0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/4 Night/6.png using Guid(2d567a454e807954fa26a9536eb37ee0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '06207575e8a1d73919c902d72b95b1d8') in 0.0396928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/4/6.png
+  artifactKey: Guid(1b985cfca843bab49b513ef9f53b605a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/4/6.png using Guid(1b985cfca843bab49b513ef9f53b605a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1cb285407d8caa30192355e6be631a02') in 0.0190703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/6 Lightning 2/6.png
+  artifactKey: Guid(7744f9a18bebc8344ad5a08528207e02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/6 Lightning 2/6.png using Guid(7744f9a18bebc8344ad5a08528207e02) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1207dc039c0f3302a0c33b8eb3cb6ea2') in 0.0214419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/6 Highlighter/6.png
+  artifactKey: Guid(9bd1f84f2f5c80e4aaee408bf4cd6c6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/6 Highlighter/6.png using Guid(9bd1f84f2f5c80e4aaee408bf4cd6c6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0156d775497e2bd50a41457938733061') in 0.0190905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/3 Noon/6.png
+  artifactKey: Guid(1ea7b3f70e312544e88800a29fd86f8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Half/3 Noon/6.png using Guid(1ea7b3f70e312544e88800a29fd86f8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '340358fd8a636fc41967bcb454e359ab') in 0.0164728 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/3 Rewards/2/6.png
+  artifactKey: Guid(a304006bcee2ca743bce17095b8ebc6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/3 Rewards/2/6.png using Guid(a304006bcee2ca743bce17095b8ebc6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35d5996de228320c5b6f86671d9f2623') in 0.0175105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/1 Headers/3/6.png
+  artifactKey: Guid(5d1f7d7affc92d94292c51ab629f75ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/1 Headers/3/6.png using Guid(5d1f7d7affc92d94292c51ab629f75ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1862bb0030c1abab4cf77581a8d0b98') in 0.0200718 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/6.png
+  artifactKey: Guid(0b9a97833d9be6b4a85d993237694218) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/6.png using Guid(0b9a97833d9be6b4a85d993237694218) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b6472c6eff162e1249849830e12da7c') in 0.0253307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Prepare
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  2.368 seconds
-Refreshing native plugins compatible for Editor in 5.31 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.679 seconds
+Refreshing native plugins compatible for Editor in 1.32 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.975 seconds
-Domain Reload Profiling: 4325ms
-	BeginReloadAssembly (579ms)
+- Finished resetting the current domain, in  0.616 seconds
+Domain Reload Profiling: 1296ms
+	BeginReloadAssembly (183ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (38ms)
+		DisableScriptedObjects (12ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (119ms)
-	RebuildCommonClasses (122ms)
-	RebuildNativeTypeToScriptingClass (48ms)
-	initialDomainReloadingComplete (96ms)
-	LoadAllAssembliesAndSetupDomain (1503ms)
-		LoadAssemblies (1359ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (440ms)
+		LoadAssemblies (311ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (471ms)
-			TypeCache.Refresh (22ms)
+		AnalyzeDomain (205ms)
+			TypeCache.Refresh (6ms)
 				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (420ms)
-			ResolveRequiredComponents (21ms)
-	FinalizeReload (1976ms)
+			BuildScriptInfoCaches (186ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (617ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1575ms)
+		SetupLoadedEditorAssemblies (462ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (11ms)
-			BeforeProcessingInitializeOnLoad (464ms)
-			ProcessInitializeOnLoadAttributes (898ms)
-			ProcessInitializeOnLoadMethodAttributes (166ms)
-			AfterProcessingInitializeOnLoad (31ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (293ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (3ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (27ms)
-Refreshing native plugins compatible for Editor in 5.74 ms, found 5 plugins.
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 1.44 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7322 unused Assets / (7.1 MB). Loaded Objects now: 7936.
-Memory consumption went from 163.1 MB to 155.9 MB.
-Total: 19.338700 ms (FindLiveObjects: 1.147600 ms CreateObjectMapping: 0.657300 ms MarkObjects: 9.138600 ms  DeleteObjects: 8.393400 ms)
+Unloading 7327 unused Assets / (10.3 MB). Loaded Objects now: 8001.
+Memory consumption went from 168.2 MB to 157.9 MB.
+Total: 7.790200 ms (FindLiveObjects: 0.458500 ms CreateObjectMapping: 0.302700 ms MarkObjects: 3.439800 ms  DeleteObjects: 3.588100 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -69,9 +69,9 @@ public static class TutorialContent
 
     static List<TutorialPage> CorePages() => new List<TutorialPage>
     {
-        new TutorialPage("Destiny's table",
-            "Destiny runs a rigged tabletop game, and you are sitting at it. Win every encounter on the map, " +
-            "beat each act's boss and reach the end of the campaign. Destiny cheats, so you will have to cheat back."),
+        new TutorialPage("Welcome, how did you get here?",
+            "Well, while you're here, welcome I suppose! You might be wondering why you're here and i'm not even sure too." +
+            " But first, see that Dummy boy over there? I want you to teach it a lesson for staring."),
         new TutorialPage("Your turn",
             "On your turn, click one card in your hand to play it. Click a hero or an enemy to read their passives. " +
             "After a roll, press Accept or Continue to move on. Press Esc to pause.",
@@ -96,29 +96,31 @@ public static class TutorialContent
     {
         var pages = new List<TutorialPage>
         {
-            new TutorialPage("Destiny is rigging the dice",
-                "The Fate bar at the top is now live. The higher Fate climbs (Ire, Irritated, Furious, Wrathful), " +
-                "the more Malice dice Destiny adds. You roll them all and keep the LOWEST. Enemies keep the highest.",
+            new TutorialPage("That could have gone better",
+                "That was very unfair, but you've learned your lesson, but look whats at the top of your head there? " +
+                " That shows how much our God hates you right now, and the higher it is, the more unfair it is." +
+                "The higher FATE is, the more Malice dies that roll against you exist.",
                 "fate"),
             new TutorialPage("Clashing",
                 "When an enemy attacks, you clash. Your total (die + modifier) goes up against theirs. " +
-                "Higher wins. A tie does nothing. If you lose the clash, their attack lands."),
+                "Higher number wins. A tie does nothing. If you lose the clash, their attack lands." +
+                "Malice dice generally lower your rolls, and they scale with fate, so keep an eye on it."),
             new TutorialPage("Cheat back",
-                "The Cheats button lets you bend the rules by spending Audacity. Audacity grows each round. " +
+                "The Cheats button lets you bend the rules by spending Audacity. Audacity grows each round or when using defense. " +
                 "Cheating raises Suspicion, so don't overdo it.",
                 "cheats", "audacity")
         };
 
         int cost = gm != null && gm.Fate != null ? gm.Fate.FortuneAudacityCost : 1;
         pages.Add(new TutorialPage("The Fortune Die",
-            "Once Destiny adds Malice dice, you can arm the Fortune Die before acting. It adds one fair d20 and you keep the higher result. " +
+            "Once Destiny adds Malice dice, you can arm the Fortune Die before acting. It adds ONE Neutral D20 and you keep the higher result. " +
             (cost > 0 ? $"It costs {cost} Audacity when you roll." : "It is free, but you have to turn it on."),
             "fortune", "cheats"));
 
         if (gm == null || !gm.SoloMode)
             pages.Add(new TutorialPage("Morale",
                 "With a party, Morale changes every roll. Winning fights and resting raise it. " +
-                "Burning Savestates and some cheats lower it.",
+                "Spending Savestates and some cheats lower it.",
                 "morale"));
 
         return pages;

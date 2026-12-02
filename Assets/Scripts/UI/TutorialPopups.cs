@@ -7,21 +7,12 @@ using UnityEngine;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
-// Tutorial popups, built in code so the scene needs no setup.
-// A page with a target on screen dims everything else (spotlight), frames the target and draws an arrow to it.
-// Pages animate between each other: the card dips, the spotlight glides to the next target, the card moves.
-// A page with `Until` is a practice step: the hole is clickable and the page ends when the player does the thing.
+
 public static class TutorialPopups
 {
-    static readonly Color Dim = new Color(0f, 0f, 0f, 0.62f);
-    static readonly Color Card = new Color(0.16f, 0.12f, 0.22f, 0.98f);
-    static readonly Color Gold = new Color(1f, 0.82f, 0.25f, 1f);
-    static readonly Color ButtonColor = new Color(0.55f, 0.2f, 0.2f, 1f);
-
-    const float Pad = 14f;
-    const float FrameThickness = 5f;
-    const float MoveTime = 0.32f;
-    static readonly Vector2 CardSize = new Vector2(820, 420);
+    // Look comes from Resources/TutorialStyle (optional) and the card from Resources/TutorialPopup (optional prefab).
+    static TutorialStyle S;
+    static Vector2 cardSize = new Vector2(820, 420);
 
     // True while a tutorial is on screen (the pause menu ignores Esc then).
     public static bool IsOpen { get; private set; }
@@ -45,6 +36,7 @@ public static class TutorialPopups
         if (pages == null || pages.Count == 0 || IsOpen) yield break;
 
         IsOpen = true;
+        S = TutorialStyle.Load();
         var v = new View();
         v.Build();
 
@@ -55,7 +47,7 @@ public static class TutorialPopups
         void Advance() { if (index + 1 >= pages.Count) finished = true; else Go(index + 1, true); }
 
         v.Next.onClick.AddListener(() => { Sfx.Play(SoundCue.UiClick); Advance(); });
-        v.Skip.onClick.AddListener(() => { Sfx.Play(SoundCue.UiBack); finished = true; });
+        if (v.Skip != null) v.Skip.onClick.AddListener(() => { Sfx.Play(SoundCue.UiBack); finished = true; });
 
         try
         {
@@ -63,7 +55,7 @@ public static class TutorialPopups
             yield return null;
             Go(0, false);
             Sfx.Play(SoundCue.PanelOpen);
-            v.Group.DOFade(1f, 0.25f).SetUpdate(true);
+            v.Group.DOFade(1f, S.fadeTime).SetUpdate(true);
             v.StartPulse();
 
             while (!finished)
@@ -170,7 +162,8 @@ public static class TutorialPopups
         if (tmpRoot == null) return L;
 
         Rect r = ToCanvasRect(target, tmpRoot);
-        r = new Rect(r.x - Pad, r.y - Pad, r.width + Pad * 2f, r.height + Pad * 2f);
+        float pad = S.targetPadding;
+        r = new Rect(r.x - pad, r.y - pad, r.width + pad * 2f, r.height + pad * 2f);
         r = Rect.MinMaxRect(Mathf.Clamp(r.xMin, 0f, w), Mathf.Clamp(r.yMin, 0f, h), Mathf.Clamp(r.xMax, 0f, w), Mathf.Clamp(r.yMax, 0f, h));
         L.HasTarget = true;
         L.Hole = r;
@@ -190,7 +183,7 @@ public static class TutorialPopups
         Vector2 tip = to - n * (s + 24f);
         if (Vector2.Dot(tip - from, n) <= 30f) return L;
 
-        L.Arrow = true;
+        L.Arrow = S.showArrow;
         L.From = from;
         L.Tip = tip;
         L.Angle = Mathf.Atan2(n.y, n.x) * Mathf.Rad2Deg;
@@ -198,7 +191,7 @@ public static class TutorialPopups
     }
 
     static Rect CardRect(float w, float centerY) =>
-        new Rect(w * 0.5f - CardSize.x * 0.5f, centerY - CardSize.y * 0.5f, CardSize.x, CardSize.y);
+        new Rect(w * 0.5f - cardSize.x * 0.5f, centerY - cardSize.y * 0.5f, cardSize.x, cardSize.y);
 
     static Rect LerpRect(Rect a, Rect b, float t) => new Rect(
         Mathf.Lerp(a.x, b.x, t), Mathf.Lerp(a.y, b.y, t), Mathf.Lerp(a.width, b.width, t), Mathf.Lerp(a.height, b.height, t));
@@ -233,7 +226,7 @@ public static class TutorialPopups
             Root = new GameObject("TutorialOverlay", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster), typeof(CanvasGroup));
             var canvas = Root.GetComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-            canvas.sortingOrder = 1000;
+            canvas.sortingOrder = S.sortingOrder;
             var scaler = Root.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1920, 1080);
@@ -242,10 +235,10 @@ public static class TutorialPopups
             Group = Root.GetComponent<CanvasGroup>();
             Group.alpha = 0f;
 
-            dimBottom = MakeImage("DimBottom", Root.transform, Dim);
-            dimTop = MakeImage("DimTop", Root.transform, Dim);
-            dimLeft = MakeImage("DimLeft", Root.transform, Dim);
-            dimRight = MakeImage("DimRight", Root.transform, Dim);
+            dimBottom = MakeImage("DimBottom", Root.transform, S.dimColor);
+            dimTop = MakeImage("DimTop", Root.transform, S.dimColor);
+            dimLeft = MakeImage("DimLeft", Root.transform, S.dimColor);
+            dimRight = MakeImage("DimRight", Root.transform, S.dimColor);
             blocker = MakeImage("HoleBlocker", Root.transform, new Color(0f, 0f, 0f, 0f));
 
             var frame = new GameObject("Frame", typeof(RectTransform), typeof(CanvasGroup));
@@ -261,10 +254,24 @@ public static class TutorialPopups
             pulseRt.offsetMin = pulseRt.offsetMax = Vector2.zero;
             framePulse = pulse.GetComponent<CanvasGroup>();
             framePulse.blocksRaycasts = false;
-            MakeBar(pulseRt, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), new Vector2(0, FrameThickness));
-            MakeBar(pulseRt, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, FrameThickness));
-            MakeBar(pulseRt, new Vector2(0, 0), new Vector2(0, 1), new Vector2(0, 0.5f), new Vector2(FrameThickness, 0));
-            MakeBar(pulseRt, new Vector2(1, 0), new Vector2(1, 1), new Vector2(1, 0.5f), new Vector2(FrameThickness, 0));
+
+            if (S.frameSprite != null)
+            {
+                var fi = MakeImage("FrameSprite", pulseRt, S.accent);
+                fi.sprite = S.frameSprite;
+                fi.type = Image.Type.Sliced;
+                fi.raycastTarget = false;
+                fi.rectTransform.anchorMin = Vector2.zero; fi.rectTransform.anchorMax = Vector2.one;
+                fi.rectTransform.offsetMin = fi.rectTransform.offsetMax = Vector2.zero;
+            }
+            else
+            {
+                float f = S.frameThickness;
+                MakeBar(pulseRt, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), new Vector2(0, f));
+                MakeBar(pulseRt, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, f));
+                MakeBar(pulseRt, new Vector2(0, 0), new Vector2(0, 1), new Vector2(0, 0.5f), new Vector2(f, 0));
+                MakeBar(pulseRt, new Vector2(1, 0), new Vector2(1, 1), new Vector2(1, 0.5f), new Vector2(f, 0));
+            }
 
             var arrow = new GameObject("Arrow", typeof(RectTransform), typeof(CanvasGroup));
             arrow.transform.SetParent(Root.transform, false);
@@ -274,28 +281,82 @@ public static class TutorialPopups
             arrowGroup = arrow.GetComponent<CanvasGroup>();
             arrowGroup.blocksRaycasts = false;
             arrowGroup.alpha = 0f;
-            stem = MakeImage("Stem", arrowRt, Gold);
-            head = MakeImage("Head", arrowRt, Gold);
+            stem = MakeImage("Stem", arrowRt, S.accent);
+            head = MakeImage("Head", arrowRt, S.accent);
             stem.raycastTarget = head.raycastTarget = false;
+            if (S.arrowHeadSprite != null)
+            {
+                head.sprite = S.arrowHeadSprite;
+                head.preserveAspect = true;
+                head.color = S.accent;
+            }
 
-            var card = MakeImage("Card", Root.transform, Card);
+            if (!BuildFromPrefab()) BuildDefaultCard();
+
+            if (cardGroup == null) cardGroup = cardRt.gameObject.AddComponent<CanvasGroup>();
+            cardRt.SetAsLastSibling();
+        }
+
+        // Your own card: Resources/TutorialPopup.prefab with a TutorialPopupSkin on it.
+        bool BuildFromPrefab()
+        {
+            var prefab = Resources.Load<GameObject>("TutorialPopup");
+            if (prefab == null) return false;
+
+            var go = Object.Instantiate(prefab, Root.transform);
+            var skin = go.GetComponent<TutorialPopupSkin>();
+            if (skin == null || skin.title == null || skin.body == null || skin.next == null)
+            {
+                Debug.LogWarning("Tutorial: Resources/TutorialPopup needs a TutorialPopupSkin with Title, Body and Next assigned. Using the built-in card instead.");
+                Object.Destroy(go);
+                return false;
+            }
+
+            cardRt = skin.card != null ? skin.card : (RectTransform)go.transform;
+            Vector2 size = cardRt.rect.size;
+            cardRt.anchorMin = cardRt.anchorMax = new Vector2(0.5f, 0.5f);
+            cardRt.pivot = new Vector2(0.5f, 0.5f);
+            cardRt.sizeDelta = size;
+            cardRt.anchoredPosition = Vector2.zero;
+            cardSize = size;
+
+            cardGroup = cardRt.GetComponent<CanvasGroup>();
+            if (cardGroup == null) cardGroup = cardRt.gameObject.AddComponent<CanvasGroup>();
+
+            title = skin.title;
+            body = skin.body;
+            counter = skin.counter;
+            Next = skin.next;
+            Skip = skin.skip;
+            nextLabel = skin.nextLabel != null ? skin.nextLabel : Next.GetComponentInChildren<TMP_Text>(true);
+            return true;
+        }
+
+        void BuildDefaultCard()
+        {
+            cardSize = new Vector2(820, 420);
+            var card = MakeImage("Card", Root.transform, S.cardColor);
+            if (S.cardSprite != null) { card.sprite = S.cardSprite; card.type = Image.Type.Sliced; }
             cardRt = card.rectTransform;
             cardRt.anchorMin = cardRt.anchorMax = new Vector2(0.5f, 0.5f);
             cardRt.pivot = new Vector2(0.5f, 0.5f);
-            cardRt.sizeDelta = CardSize;
+            cardRt.sizeDelta = cardSize;
             cardGroup = card.gameObject.AddComponent<CanvasGroup>();
-            var outline = card.gameObject.AddComponent<Outline>();
-            outline.effectColor = Gold;
-            outline.effectDistance = new Vector2(3, -3);
+            if (S.cardSprite == null)
+            {
+                var outline = card.gameObject.AddComponent<Outline>();
+                outline.effectColor = S.accent;
+                outline.effectDistance = new Vector2(3, -3);
+            }
 
-            title = MakeText("Title", card.transform, 44, Gold, TextAlignmentOptions.Center);
+            title = MakeText("Title", card.transform, 44, S.accent, TextAlignmentOptions.Center);
             Anchor(title.rectTransform, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, -30), new Vector2(-60, 70));
             title.fontStyle = FontStyles.Bold;
 
-            body = MakeText("Body", card.transform, 30, Color.white, TextAlignmentOptions.TopLeft);
+            body = MakeText("Body", card.transform, 30, S.bodyColor, TextAlignmentOptions.TopLeft);
             Anchor(body.rectTransform, new Vector2(0, 0), new Vector2(1, 1), new Vector2(0, -110), new Vector2(-90, -220));
 
-            counter = MakeText("Counter", card.transform, 24, new Color(1f, 1f, 1f, 0.6f), TextAlignmentOptions.BottomLeft);
+            counter = MakeText("Counter", card.transform, 24, new Color(S.bodyColor.r, S.bodyColor.g, S.bodyColor.b, 0.6f), TextAlignmentOptions.BottomLeft);
             Anchor(counter.rectTransform, new Vector2(0, 0), new Vector2(0, 0), new Vector2(40, 30), new Vector2(160, 40));
             counter.rectTransform.pivot = new Vector2(0, 0);
 
@@ -307,7 +368,7 @@ public static class TutorialPopups
         }
 
         public void StartPulse() =>
-            framePulse.DOFade(0.45f, 0.55f).SetLoops(-1, LoopType.Yoyo).SetUpdate(true);
+            framePulse.DOFade(S.pulseMinAlpha, S.pulseTime).SetLoops(-1, LoopType.Yoyo).SetUpdate(true);
 
         public void KillTweens()
         {
@@ -321,12 +382,12 @@ public static class TutorialPopups
             var p = pages[i];
             title.text = p.Title;
             body.text = p.Body;
-            counter.text = $"{i + 1} / {pages.Count}";
+            if (counter != null) counter.text = $"{i + 1} / {pages.Count}";
             bool last = i == pages.Count - 1;
             bool practice = p.Until != null;
-            nextLabel.text = last ? "Got it" : "Next";
+            if (nextLabel != null) nextLabel.text = last ? "Got it" : "Next";
             Next.gameObject.SetActive(!practice);
-            Skip.gameObject.SetActive(practice || !last);
+            if (Skip != null) Skip.gameObject.SetActive(practice || !last);
         }
 
         void ApplyHole(Rect r)
@@ -348,15 +409,16 @@ public static class TutorialPopups
             sr.anchorMin = sr.anchorMax = Vector2.zero;
             sr.pivot = new Vector2(0f, 0.5f);
             sr.anchoredPosition = L.From;
-            sr.sizeDelta = new Vector2((L.Tip - L.From).magnitude, 6f);
+            sr.sizeDelta = new Vector2((L.Tip - L.From).magnitude, S.arrowThickness);
+            stem.gameObject.SetActive(S.arrowThickness > 0f);
             sr.localRotation = Quaternion.Euler(0f, 0f, L.Angle);
 
             var hr = head.rectTransform;
             hr.anchorMin = hr.anchorMax = Vector2.zero;
             hr.pivot = new Vector2(0.5f, 0.5f);
             hr.anchoredPosition = L.Tip;
-            hr.sizeDelta = new Vector2(30f, 30f);
-            hr.localRotation = Quaternion.Euler(0f, 0f, L.Angle + 45f);
+            hr.sizeDelta = new Vector2(S.arrowHeadSize, S.arrowHeadSize);
+            hr.localRotation = Quaternion.Euler(0f, 0f, S.arrowHeadSprite != null ? L.Angle : L.Angle + 45f);
         }
 
         public void Go(IList<TutorialPage> pages, int i, bool animate)
@@ -394,9 +456,9 @@ public static class TutorialPopups
                 SetText(pages, i);
                 blocker.gameObject.SetActive(L.HasTarget && !clickThrough);
             });
-            moveSeq.Append(DOTween.To(() => t, x => { t = x; ApplyHole(LerpRect(from, L.Hole, t)); }, 1f, MoveTime).SetEase(Ease.OutCubic));
-            moveSeq.Join(cardRt.DOAnchorPosY(cardLocalY, MoveTime).SetEase(Ease.OutCubic));
-            moveSeq.Join(frameShow.DOFade(L.HasTarget ? 1f : 0f, MoveTime));
+            moveSeq.Append(DOTween.To(() => t, x => { t = x; ApplyHole(LerpRect(from, L.Hole, t)); }, 1f, S.moveTime).SetEase(Ease.OutCubic));
+            moveSeq.Join(cardRt.DOAnchorPosY(cardLocalY, S.moveTime).SetEase(Ease.OutCubic));
+            moveSeq.Join(frameShow.DOFade(L.HasTarget ? 1f : 0f, S.moveTime));
             // 3) the card and arrow come back in
             moveSeq.AppendCallback(() => ApplyArrow(L));
             moveSeq.Append(cardGroup.DOFade(1f, 0.15f));
@@ -416,7 +478,7 @@ public static class TutorialPopups
 
     static void MakeBar(RectTransform parent, Vector2 aMin, Vector2 aMax, Vector2 pivot, Vector2 size)
     {
-        var img = MakeImage("Bar", parent, Gold);
+        var img = MakeImage("Bar", parent, S.accent);
         img.raycastTarget = false;
         var rt = img.rectTransform;
         rt.anchorMin = aMin; rt.anchorMax = aMax; rt.pivot = pivot;
@@ -438,7 +500,7 @@ public static class TutorialPopups
         var go = new GameObject(name, typeof(RectTransform), typeof(TextMeshProUGUI));
         go.transform.SetParent(parent, false);
         var t = go.GetComponent<TextMeshProUGUI>();
-        t.font = TMP_Settings.defaultFontAsset;
+        t.font = S.font != null ? S.font : TMP_Settings.defaultFontAsset;
         t.fontSize = size;
         t.color = color;
         t.alignment = align;
@@ -448,7 +510,8 @@ public static class TutorialPopups
 
     static Button MakeButton(string name, Transform parent, Vector2 anchor, Vector2 pos, Vector2 size, out TMP_Text label)
     {
-        var img = MakeImage(name, parent, ButtonColor);
+        var img = MakeImage(name, parent, S.buttonColor);
+        if (S.buttonSprite != null) { img.sprite = S.buttonSprite; img.type = Image.Type.Sliced; }
         var rt = img.rectTransform;
         rt.anchorMin = rt.anchorMax = anchor;
         rt.pivot = new Vector2(anchor.x, 0);

@@ -15,7 +15,7 @@ C:/Users/jason/Documents/GitHub/UIFinals
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-53389
+63556
 -job-worker-count
 7
 -background-job-worker-count
@@ -59,12 +59,12 @@ C:/Users/jason/Documents/GitHub/UIFinals
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [17628]  Target information:
+Player connection [27692]  Target information:
 
-Player connection [17628]  * "[IP] 192.168.180.115 [Port] 0 [Flags] 2 [Guid] 84175867 [EditorId] 84175867 [Version] 1048832 [Id] WindowsEditor(7,RuskiPotato) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [27692]  * "[IP] 192.168.180.115 [Port] 0 [Flags] 2 [Guid] 3128874180 [EditorId] 3128874180 [Version] 1048832 [Id] WindowsEditor(7,RuskiPotato) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17628] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17628] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [27692] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27692] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -75,7 +75,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 4.75 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 19.10 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.33f1 (433b0a79340b)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Resources/UnitySubsystems
@@ -91,43 +91,43 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56972
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56480
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002518 seconds.
-- Loaded All Assemblies, in  0.336 seconds
+Registered in 0.005252 seconds.
+- Loaded All Assemblies, in  0.584 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.265 seconds
-Domain Reload Profiling: 599ms
-	BeginReloadAssembly (139ms)
+- Finished resetting the current domain, in  0.319 seconds
+Domain Reload Profiling: 901ms
+	BeginReloadAssembly (375ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (28ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (38ms)
-	LoadAllAssembliesAndSetupDomain (121ms)
-		LoadAssemblies (136ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (122ms)
+		LoadAssemblies (319ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
 		AnalyzeDomain (119ms)
 			TypeCache.Refresh (118ms)
-				TypeCache.ScanAssembly (107ms)
+				TypeCache.ScanAssembly (106ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (265ms)
+	FinalizeReload (320ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (227ms)
+		SetupLoadedEditorAssemblies (296ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (19ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (41ms)
-			ProcessInitializeOnLoadAttributes (122ms)
-			ProcessInitializeOnLoadMethodAttributes (41ms)
+			InitializePlatformSupportModulesInManaged (23ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (59ms)
+			ProcessInitializeOnLoadAttributes (170ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -136,445 +136,380 @@ Domain Reload Profiling: 599ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.896 seconds
-Refreshing native plugins compatible for Editor in 1.77 ms, found 5 plugins.
+- Loaded All Assemblies, in  1.290 seconds
+Refreshing native plugins compatible for Editor in 4.71 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 1.78 ms, found 5 plugins.
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.690 seconds
-Domain Reload Profiling: 1583ms
-	BeginReloadAssembly (130ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (5ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (28ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (31ms)
-	LoadAllAssembliesAndSetupDomain (694ms)
-		LoadAssemblies (524ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (249ms)
-			TypeCache.Refresh (176ms)
-				TypeCache.ScanAssembly (161ms)
-			BuildScriptInfoCaches (61ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (691ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (542ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (89ms)
-			ProcessInitializeOnLoadAttributes (323ms)
-			ProcessInitializeOnLoadMethodAttributes (118ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (5ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
-Refreshing native plugins compatible for Editor in 1.70 ms, found 5 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 220 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7324 unused Assets / (11.2 MB). Loaded Objects now: 7933.
-Memory consumption went from 183.1 MB to 171.9 MB.
-Total: 8.167200 ms (FindLiveObjects: 0.545400 ms CreateObjectMapping: 0.342200 ms MarkObjects: 3.445400 ms  DeleteObjects: 3.833500 ms)
 
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.688 seconds
-Refreshing native plugins compatible for Editor in 1.65 ms, found 5 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.670 seconds
-Domain Reload Profiling: 1358ms
-	BeginReloadAssembly (173ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (12ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (44ms)
-	RebuildCommonClasses (26ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (23ms)
-	LoadAllAssembliesAndSetupDomain (454ms)
-		LoadAssemblies (322ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (210ms)
-			TypeCache.Refresh (7ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (188ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (670ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (509ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (118ms)
-			ProcessInitializeOnLoadAttributes (320ms)
-			ProcessInitializeOnLoadMethodAttributes (58ms)
-			AfterProcessingInitializeOnLoad (4ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (12ms)
-Refreshing native plugins compatible for Editor in 2.29 ms, found 5 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7322 unused Assets / (11.7 MB). Loaded Objects now: 7936.
-Memory consumption went from 161.2 MB to 149.5 MB.
-Total: 10.190400 ms (FindLiveObjects: 0.526200 ms CreateObjectMapping: 0.386700 ms MarkObjects: 4.104000 ms  DeleteObjects: 5.172400 ms)
+=================================================================
+	Native Crash Reporting
+=================================================================
+Got a UNKNOWN while executing native code. This usually indicates
+a fatal error in the mono runtime or one of the native libraries 
+used by your application.
+=================================================================
 
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.686 seconds
-Refreshing native plugins compatible for Editor in 3.78 ms, found 5 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.749 seconds
-Domain Reload Profiling: 1435ms
-	BeginReloadAssembly (180ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (11ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (48ms)
-	RebuildCommonClasses (32ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (22ms)
-	LoadAllAssembliesAndSetupDomain (441ms)
-		LoadAssemblies (337ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (186ms)
-			TypeCache.Refresh (7ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (166ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (750ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (573ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (109ms)
-			ProcessInitializeOnLoadAttributes (382ms)
-			ProcessInitializeOnLoadMethodAttributes (72ms)
-			AfterProcessingInitializeOnLoad (5ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (15ms)
-Refreshing native plugins compatible for Editor in 2.60 ms, found 5 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7322 unused Assets / (11.3 MB). Loaded Objects now: 7938.
-Memory consumption went from 161.2 MB to 149.9 MB.
-Total: 10.381200 ms (FindLiveObjects: 0.594900 ms CreateObjectMapping: 0.665000 ms MarkObjects: 4.019400 ms  DeleteObjects: 5.100500 ms)
+=================================================================
+	Managed Stacktrace:
+=================================================================
+	  at <unknown> <0xffffffff>
+	  at UnityEngine.ComputeBuffer:InitBuffer <0x0007c>
+	  at UnityEngine.ComputeBuffer:.ctor <0x000d2>
+	  at UnityEngine.ComputeBuffer:.ctor <0x0004a>
+	  at UnityEngine.U2D.Animation.GpuDeformationSystem:CreateFallbackBuffer <0x00062>
+	  at UnityEngine.U2D.Animation.GpuDeformationSystem:InitializeArrays <0x001d2>
+	  at UnityEngine.U2D.Animation.BaseDeformationSystem:Initialize <0x00102>
+	  at UnityEngine.U2D.Animation.DeformationManager:CreateBatchSystems <0x0018a>
+	  at UnityEngine.U2D.Animation.DeformationManager:Init <0x00022>
+	  at UnityEngine.U2D.Animation.DeformationManager:OnEnable <0x00082>
+	  at System.Object:runtime_invoke_void__this__ <0x00087>
+	  at <unknown> <0xffffffff>
+	  at UnityEngine.ScriptableObject:CreateScriptableObjectInstanceFromType_Injected <0x0006c>
+	  at UnityEngine.ScriptableObject:CreateScriptableObjectInstanceFromType <0x0002a>
+	  at UnityEngine.ScriptableObject:CreateInstance <0x00022>
+	  at UnityEngine.ScriptableObject:CreateInstance <0x00032>
+	  at UnityEngine.U2D.Animation.DeformationManager:get_instance <0x000b2>
+	  at UnityEngine.U2D.Animation.DeformationStartup:.cctor <0x00032>
+	  at System.Object:runtime_invoke_void <0x00084>
+	  at <unknown> <0xffffffff>
+	  at System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor <0x00069>
+	  at System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor <0x0003a>
+	  at UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes <0x0080a>
+	  at <Module>:runtime_invoke_void_object <0x00087>
+=================================================================
+Crash!!!
+SymInit: Symbol-SearchPath: 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Mono;.;C:\Users\jason\Documents\GitHub\UIFinals;C:\Users\jason\Documents\GitHub\UIFinals\Library\BurstCache\JIT;C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'jason'
+OS-Version: 10.0.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity.exe:Unity.exe (00007FF652CF0000), size: 299008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 6000.0.33.15114
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FF853DF0000), size: 2539520 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF8532A0000), size: 831488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF851440000), size: 4231168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FF851BD0000), size: 1957888 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FF851900000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FF853370000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8328
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FF851310000), size: 1216512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FF851850000), size: 667648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FF850F90000), size: 1359872 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\IMM32.DLL:IMM32.DLL (00007FF853500000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity.dll:Unity.dll (00007FFF0D2D0000), size: 87076864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 6000.0.33.15114
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FF8510F0000), size: 1564672 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\ADVAPI32.dll:ADVAPI32.dll (00007FF8533B0000), size: 770048 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FF851AB0000), size: 692224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.26100.9711
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\s3tcompress.dll:s3tcompress.dll (00007FF801690000), size: 180224 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\libfbxsdk.dll:libfbxsdk.dll (00007FFF64400000), size: 8019968 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2020.3.7.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\etccompress.dll:etccompress.dll (00007FFF9ED20000), size: 5070848 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FF851EA0000), size: 688128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FF853770000), size: 1146880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\ispc_texcomp.dll:ispc_texcomp.dll (00007FFFB4CE0000), size: 1826816 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\compress_bc7e.dll:compress_bc7e.dll (00007FFFA0960000), size: 1433600 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\WinPixEventRuntime.dll:WinPixEventRuntime.dll (00007FF838430000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.0.2201.24001
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FF8535D0000), size: 1675264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\umbraoptimizer64.dll:umbraoptimizer64.dll (00007FFFA0670000), size: 1187840 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\FreeImage.dll:FreeImage.dll (0000000180000000), size: 5783552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.18.0.0
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FF852EF0000), size: 3821568 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FF852050000), size: 524288 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FF853910000), size: 4747264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\MSVCP140.dll:MSVCP140.dll (00007FF83B260000), size: 643072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.51.36247.0
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FF8520E0000), size: 8060928 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll:VCRUNTIME140.dll (00007FF83AF90000), size: 180224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.51.36247.0
+C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll:VCRUNTIME140_1.dll (00007FF842D40000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.51.36247.0
+C:\WINDOWS\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FF850E70000), size: 172032 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FF851B60000), size: 425984 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FF84A100000), size: 2486272 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF851DC0000), size: 892928 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FF84B570000), size: 188416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\d3d12.dll:d3d12.dll (00007FFFF7AD0000), size: 143360 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FF84B420000), size: 1323008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\WINTRUST.dll:WINTRUST.dll (00007FF851280000), size: 536576 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FF84F0F0000), size: 61440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL:IPHLPAPI.DLL (00007FF84F5A0000), size: 208896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FFFB1C10000), size: 1097728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FF848AC0000), size: 1191936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FF845070000), size: 221184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FFFB6690000), size: 229376 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\SketchUpAPI.dll:SketchUpAPI.dll (00007FFF4BCD0000), size: 8990720 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 23.0.0.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\NativeProxyHelper.dll:NativeProxyHelper.dll (00007FFFA07A0000), size: 1789952 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FF846B10000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\WSOCK32.dll:WSOCK32.dll (00007FF838500000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FF850790000), size: 385024 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.3912
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FF84AF30000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\SketchUpCommonPreferences.dll:SketchUpCommonPreferences.dll (00007FFFDC3B0000), size: 499712 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 23.0.0.0
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FF84B6A0000), size: 303104 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FF84FEF0000), size: 303104 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\OpenRL.dll:OpenRL.dll (00000263789E0000), size: 12779520 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.5.0.2907
+C:\WINDOWS\SYSTEM32\MSVCR100.dll:MSVCR100.dll (0000000072020000), size: 860160 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.40219.325
+C:\WINDOWS\SYSTEM32\MSVCP100.dll:MSVCP100.dll (0000000072100000), size: 622592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.40219.325
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\embree.dll:embree.dll (00007FFF46A40000), size: 16711680 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2.14.0.0
+C:\WINDOWS\SYSTEM32\cfgmgr32.DLL:cfgmgr32.DLL (00007FF850C00000), size: 335872 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\MSWSOCK.DLL:MSWSOCK.DLL (00007FF8501F0000), size: 438272 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\tbb.dll:tbb.dll (00007FFFF6150000), size: 303104 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2020.3.2022.1111
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\OpenRL_pthread.dll:OpenRL_pthread.dll (00000263773B0000), size: 61440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2.9.0.0
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FF850720000), size: 86016 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\MSASN1.dll:MSASN1.dll (00007FF8505D0000), size: 77824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\bcryptprimitives.dll:bcryptprimitives.dll (00007FF851930000), size: 704512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FF84FC30000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FF84B370000), size: 696320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\AudioDevProps2.dll:AudioDevProps2.dll (00007FF821B20000), size: 1257472 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2.6.31.0
+C:\WINDOWS\SYSTEM32\apphelp.dll:apphelp.dll (00007FF84AF80000), size: 651264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\windows.storage.dll:windows.storage.dll (00007FF84E820000), size: 9175040 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\SHCORE.dll:SHCORE.dll (00007FF852A90000), size: 1015808 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (00007FF850EA0000), size: 167936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\IconCodecService.dll:IconCodecService.dll (00007FF803C60000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\WindowsCodecs.dll:WindowsCodecs.dll (00007FF849090000), size: 2347008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FF8529B0000), size: 716800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\System32\netprofm.dll:netprofm.dll (00007FF8484E0000), size: 450560 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\npmproxy.dll:npmproxy.dll (00007FF846AD0000), size: 102400 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FF852900000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FF848C20000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FF848BF0000), size: 151552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FF84F5E0000), size: 1359872 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\DSPARSE.dll:DSPARSE.dll (00007FF84FF80000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\system32\napinsp.dll:napinsp.dll (00007FF823470000), size: 98304 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\winrnr.dll:winrnr.dll (00007FF823350000), size: 77824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\wshbth.dll:wshbth.dll (00007FF823330000), size: 90112 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\nlansp_c.dll:nlansp_c.dll (00007FF823300000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FF84A070000), size: 548864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FF848110000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9711
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\AMDUnityPlugin.DLL:AMDUnityPlugin.DLL (00007FFF49420000), size: 8814592 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\NVUnityPlugin.DLL:NVUnityPlugin.DLL (00007FFFA0140000), size: 1609728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Data\Tools\astcenc-avx2.dll:astcenc-avx2.dll (00007FFFDC350000), size: 364544 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FF842CA0000), size: 630784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\DEVOBJ.dll:DEVOBJ.dll (00007FF850BC0000), size: 192512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\AudioSes.dll:AudioSes.dll (00007FF841F70000), size: 1785856 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\ProductInfo.dll:ProductInfo.dll (00007FFFD41E0000), size: 421888 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.10.15.0
+C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\ASM.Plugin.AudioDevProps2.dll:ASM.Plugin.AudioDevProps2.dll (00007FF847AC0000), size: 274432 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.0.2.0
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll:directxdatabasehelper.dll (00007FF848280000), size: 389120 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvldumdx.dll:nvldumdx.dll (00007FFFBF910000), size: 827392 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1078
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FF844F20000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FF850570000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9711
+C:\WINDOWS\SYSTEM32\wldp.dll:wldp.dll (00007FF850650000), size: 458752 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FF8448C0000), size: 1552384 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FF853480000), size: 131072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.4202
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF850550000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FF84FB90000), size: 233472 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvgpucomp64.dll:nvgpucomp64.dll (00007FFF6BC50000), size: 98623488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1078
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FF829070000), size: 3555328 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.22.3719.8856
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FFFBF550000), size: 1290240 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvwgf2umx.dll:nvwgf2umx.dll (00007FFF666A0000), size: 89808896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1078
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FFF66280000), size: 2953216 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.27.0.112
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FF84FD60000), size: 221184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvppex.dll:nvppex.dll (00007FFF65B50000), size: 7499776 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.16.1078
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FF830620000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FF83ACC0000), size: 548864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FF824970000), size: 86016 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9974
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FF824DE0000), size: 1003520 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FF8235D0000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FF850290000), size: 212992 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpOav.dll:MpOav.dll (00007FF8234B0000), size: 675840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 4.18.26100.4
+C:\WINDOWS\SYSTEM32\opencl.dll:opencl.dll (00007FFFD16B0000), size: 540672 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.0.6.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\radeonrays.dll:radeonrays.dll (00007FFFD7FD0000), size: 344064 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Data\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FFF36B50000), size: 10756096 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF84E440000), size: 2408448 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.9818
 
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 329494.632338 seconds.
-  path: Assets/Scenes/DiceMenu.unity
-  artifactKey: Guid(7a72bdfff35f4464ebc786e232d209c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/DiceMenu.unity using Guid(7a72bdfff35f4464ebc786e232d209c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2f781fe74b83b07f33faf189745c0bb') in 0.0111838 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+========== OUTPUTTING STACK TRACE ==================
 
-========================================================================
-Received Import Request.
-  Time since last request: 6.452444 seconds.
-  path: Assets/Data/Audacity.prefab
-  artifactKey: Guid(a0e61aad9d7dcfc48bb9e1c99e94c62d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Audacity.prefab using Guid(a0e61aad9d7dcfc48bb9e1c99e94c62d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '901c4444a16c43e60118687352ee172e') in 0.0395723 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+SymInit: Symbol-SearchPath: 'C:/Program Files/Unity/Hub/Editor/6000.0.33f1/Editor/Data/Mono;.;C:\Users\jason\Documents\GitHub\UIFinals;C:\Users\jason\Documents\GitHub\UIFinals\Library\BurstCache\JIT;C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: ''
+OS-Version: 10.0.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity.exe:Unity.exe (00007FF652CF0000), size: 299008 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity.exe', fileVersion: 6000.0.33.15114
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FF853DF0000), size: 2539520 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\SYSTEM32\ntdll.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FF8532A0000), size: 831488 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\KERNEL32.DLL', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FF851440000), size: 4231168 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\KERNELBASE.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FF851BD0000), size: 1957888 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\USER32.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FF851900000), size: 159744 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\win32u.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FF853370000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\GDI32.dll', fileVersion: 10.0.26100.8328
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FF851310000), size: 1216512 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\gdi32full.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FF851850000), size: 667648 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\msvcp_win.dll', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FF850F90000), size: 1359872 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\ucrtbase.dll', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\IMM32.DLL:IMM32.DLL (00007FF853500000), size: 200704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\IMM32.DLL', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity.dll:Unity.dll (00007FFF0D2D0000), size: 87076864 (result: 0), SymType: 'PDB', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Unity_x64.pdb', fileVersion: 6000.0.33.15114
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FF8510F0000), size: 1564672 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\CRYPT32.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\ADVAPI32.dll:ADVAPI32.dll (00007FF8533B0000), size: 770048 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\ADVAPI32.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FF851AB0000), size: 692224 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\msvcrt.dll', fileVersion: 7.0.26100.9711
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\s3tcompress.dll:s3tcompress.dll (00007FF801690000), size: 180224 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\s3tcompress.dll'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\libfbxsdk.dll:libfbxsdk.dll (00007FFF64400000), size: 8019968 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\libfbxsdk.dll', fileVersion: 2020.3.7.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\etccompress.dll:etccompress.dll (00007FFF9ED20000), size: 5070848 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\etccompress.dll'
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FF851EA0000), size: 688128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\sechost.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FF853770000), size: 1146880 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\RPCRT4.dll', fileVersion: 10.0.26100.9974
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\ispc_texcomp.dll:ispc_texcomp.dll (00007FFFB4CE0000), size: 1826816 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\ispc_texcomp.dll'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\compress_bc7e.dll:compress_bc7e.dll (00007FFFA0960000), size: 1433600 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\compress_bc7e.dll'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\WinPixEventRuntime.dll:WinPixEventRuntime.dll (00007FF838430000), size: 53248 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\WinPixEventRuntime.dll', fileVersion: 1.0.2201.24001
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FF8535D0000), size: 1675264 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\ole32.dll', fileVersion: 10.0.26100.9974
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\umbraoptimizer64.dll:umbraoptimizer64.dll (00007FFFA0670000), size: 1187840 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\umbraoptimizer64.dll'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\FreeImage.dll:FreeImage.dll (0000000180000000), size: 5783552 (result: 0), SymType: '-nosymbols-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\FreeImage.dll', fileVersion: 3.18.0.0
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FF852EF0000), size: 3821568 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\combase.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FF852050000), size: 524288 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\WS2_32.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FF853910000), size: 4747264 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SETUPAPI.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\MSVCP140.dll:MSVCP140.dll (00007FF83B260000), size: 643072 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSVCP140.dll', fileVersion: 14.51.36247.0
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FF8520E0000), size: 8060928 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\System32\SHELL32.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll:VCRUNTIME140.dll (00007FF83AF90000), size: 180224 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll', fileVersion: 14.51.36247.0
+C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll:VCRUNTIME140_1.dll (00007FF842D40000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll', fileVersion: 14.51.36247.0
+C:\WINDOWS\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FF850E70000), size: 172032 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\bcrypt.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FF851B60000), size: 425984 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SHLWAPI.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FF84A100000), size: 2486272 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\d3d11.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FF851DC0000), size: 892928 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\OLEAUT32.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FF84B570000), size: 188416 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dwmapi.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\d3d12.dll:d3d12.dll (00007FFFF7AD0000), size: 143360 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\d3d12.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FF84B420000), size: 1323008 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dxgi.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\WINTRUST.dll:WINTRUST.dll (00007FF851280000), size: 536576 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\WINTRUST.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FF84F0F0000), size: 61440 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\HID.DLL', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL:IPHLPAPI.DLL (00007FF84F5A0000), size: 208896 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FFFB1C10000), size: 1097728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\OPENGL32.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FF848AC0000), size: 1191936 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WINHTTP.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FF845070000), size: 221184 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WINMM.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FFFB6690000), size: 229376 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\GLU32.dll', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\SketchUpAPI.dll:SketchUpAPI.dll (00007FFF4BCD0000), size: 8990720 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\SketchUpAPI.dll', fileVersion: 23.0.0.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\NativeProxyHelper.dll:NativeProxyHelper.dll (00007FFFA07A0000), size: 1789952 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\NativeProxyHelper.dll'
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FF846B10000), size: 45056 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\VERSION.dll', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\WSOCK32.dll:WSOCK32.dll (00007FF838500000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WSOCK32.dll', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FF850790000), size: 385024 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\powrprof.dll', fileVersion: 10.0.26100.3912
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FF84AF30000), size: 53248 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Secur32.dll', fileVersion: 10.0.26100.7705
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\SketchUpCommonPreferences.dll:SketchUpCommonPreferences.dll (00007FFFDC3B0000), size: 499712 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\SketchUpCommonPreferences.dll', fileVersion: 23.0.0.0
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FF84B6A0000), size: 303104 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dxcore.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FF84FEF0000), size: 303104 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\SSPICLI.DLL', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\OpenRL.dll:OpenRL.dll (00000263789E0000), size: 12779520 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\OpenRL.dll', fileVersion: 1.5.0.2907
+C:\WINDOWS\SYSTEM32\MSVCR100.dll:MSVCR100.dll (0000000072020000), size: 860160 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSVCR100.dll', fileVersion: 10.0.40219.325
+C:\WINDOWS\SYSTEM32\MSVCP100.dll:MSVCP100.dll (0000000072100000), size: 622592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSVCP100.dll', fileVersion: 10.0.40219.325
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\embree.dll:embree.dll (00007FFF46A40000), size: 16711680 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\embree.dll', fileVersion: 2.14.0.0
+C:\WINDOWS\SYSTEM32\cfgmgr32.DLL:cfgmgr32.DLL (00007FF850C00000), size: 335872 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cfgmgr32.DLL', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\MSWSOCK.DLL:MSWSOCK.DLL (00007FF8501F0000), size: 438272 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSWSOCK.DLL', fileVersion: 10.0.26100.9818
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\tbb.dll:tbb.dll (00007FFFF6150000), size: 303104 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\tbb.dll', fileVersion: 2020.3.2022.1111
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\OpenRL_pthread.dll:OpenRL_pthread.dll (00000263773B0000), size: 61440 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\OpenRL_pthread.dll', fileVersion: 2.9.0.0
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FF850720000), size: 86016 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\UMPDC.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\MSASN1.dll:MSASN1.dll (00007FF8505D0000), size: 77824 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSASN1.dll', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\bcryptprimitives.dll:bcryptprimitives.dll (00007FF851930000), size: 704512 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\bcryptprimitives.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FF84FC30000), size: 110592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\kernel.appcore.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FF84B370000), size: 696320 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\uxtheme.dll', fileVersion: 10.0.26100.9818
+C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\AudioDevProps2.dll:AudioDevProps2.dll (00007FF821B20000), size: 1257472 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\AudioDevProps2.dll', fileVersion: 2.6.31.0
+C:\WINDOWS\SYSTEM32\apphelp.dll:apphelp.dll (00007FF84AF80000), size: 651264 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\apphelp.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\windows.storage.dll:windows.storage.dll (00007FF84E820000), size: 9175040 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\windows.storage.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\SHCORE.dll:SHCORE.dll (00007FF852A90000), size: 1015808 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SHCORE.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (00007FF850EA0000), size: 167936 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\SYSTEM32\profapi.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\IconCodecService.dll:IconCodecService.dll (00007FF803C60000), size: 45056 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\system32\IconCodecService.dll', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\WindowsCodecs.dll:WindowsCodecs.dll (00007FF849090000), size: 2347008 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WindowsCodecs.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FF8529B0000), size: 716800 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\clbcatq.dll', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\System32\netprofm.dll:netprofm.dll (00007FF8484E0000), size: 450560 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\netprofm.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\npmproxy.dll:npmproxy.dll (00007FF846AD0000), size: 102400 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\npmproxy.dll', fileVersion: 10.0.26100.9711
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FF852900000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\NSI.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FF848C20000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FF848BF0000), size: 151552 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FF84F5E0000), size: 1359872 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\DNSAPI.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\DSPARSE.dll:DSPARSE.dll (00007FF84FF80000), size: 53248 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\DSPARSE.dll', fileVersion: 10.0.26100.1
+C:\WINDOWS\system32\napinsp.dll:napinsp.dll (00007FF823470000), size: 98304 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\napinsp.dll', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\winrnr.dll:winrnr.dll (00007FF823350000), size: 77824 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\winrnr.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\wshbth.dll:wshbth.dll (00007FF823330000), size: 90112 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wshbth.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\nlansp_c.dll:nlansp_c.dll (00007FF823300000), size: 159744 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\nlansp_c.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FF84A070000), size: 548864 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\fwpuclnt.dll', fileVersion: 10.0.26100.9974
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FF848110000), size: 45056 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\rasadhlp.dll', fileVersion: 10.0.26100.9711
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\AMDUnityPlugin.DLL:AMDUnityPlugin.DLL (00007FFF49420000), size: 8814592 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\AMDUnityPlugin.DLL'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\NVUnityPlugin.DLL:NVUnityPlugin.DLL (00007FFFA0140000), size: 1609728 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\NVUnityPlugin.DLL'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Data\Tools\astcenc-avx2.dll:astcenc-avx2.dll (00007FFFDC350000), size: 364544 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Data\Tools\astcenc-avx2.dll'
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FF842CA0000), size: 630784 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\MMDevApi.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\System32\DEVOBJ.dll:DEVOBJ.dll (00007FF850BC0000), size: 192512 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DEVOBJ.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\AudioSes.dll:AudioSes.dll (00007FF841F70000), size: 1785856 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\AudioSes.dll', fileVersion: 10.0.26100.9818
+C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\ProductInfo.dll:ProductInfo.dll (00007FFFD41E0000), size: 421888 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\ProductInfo.dll', fileVersion: 1.10.15.0
+C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\ASM.Plugin.AudioDevProps2.dll:ASM.Plugin.AudioDevProps2.dll (00007FF847AC0000), size: 274432 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\A-Volute\A-Volute.Nahimic\Modules\Scheduled\x64\ASM.Plugin.AudioDevProps2.dll', fileVersion: 1.0.2.0
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll:directxdatabasehelper.dll (00007FF848280000), size: 389120 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvldumdx.dll:nvldumdx.dll (00007FFFBF910000), size: 827392 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvldumdx.dll', fileVersion: 32.0.16.1078
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FF844F20000), size: 241664 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cryptnet.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FF850570000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cryptbase.dll', fileVersion: 10.0.26100.9711
+C:\WINDOWS\SYSTEM32\wldp.dll:wldp.dll (00007FF850650000), size: 458752 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\wldp.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FF8448C0000), size: 1552384 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\drvstore.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FF853480000), size: 131072 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\imagehlp.dll', fileVersion: 10.0.26100.4202
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FF850550000), size: 110592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\CRYPTSP.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FF84FB90000), size: 233472 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\rsaenh.dll', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvgpucomp64.dll:nvgpucomp64.dll (00007FFF6BC50000), size: 98623488 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvgpucomp64.dll', fileVersion: 32.0.16.1078
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FF829070000), size: 3555328 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\Display.NvContainer\NvMessageBus.dll', fileVersion: 3.22.3719.8856
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FFFBF550000), size: 1290240 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\NvMemMapStoragex.dll'
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvwgf2umx.dll:nvwgf2umx.dll (00007FFF666A0000), size: 89808896 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvwgf2umx.dll', fileVersion: 32.0.16.1078
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FFF66280000), size: 2953216 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\nvspcap64.dll', fileVersion: 3.27.0.112
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FF84FD60000), size: 221184 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\ntmarta.dll', fileVersion: 10.0.26100.7019
+C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvppex.dll:nvppex.dll (00007FFF65B50000), size: 7499776 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nvmi.inf_amd64_04189c1b70b93467\nvppex.dll', fileVersion: 32.0.16.1078
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FF830620000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\wbemprox.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FF83ACC0000), size: 548864 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\wbemcomn.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FF824970000), size: 86016 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\wbemsvc.dll', fileVersion: 10.0.26100.9974
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FF824DE0000), size: 1003520 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\fastprox.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FF8235D0000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\amsi.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FF850290000), size: 212992 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\USERENV.dll', fileVersion: 10.0.26100.9818
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpOav.dll:MpOav.dll (00007FF8234B0000), size: 675840 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpOav.dll', fileVersion: 4.18.26100.4
+C:\WINDOWS\SYSTEM32\opencl.dll:opencl.dll (00007FFFD16B0000), size: 540672 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\opencl.dll', fileVersion: 3.0.6.0
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\radeonrays.dll:radeonrays.dll (00007FFFD7FD0000), size: 344064 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\radeonrays.dll'
+C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\Data\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FFF36B50000), size: 10756096 (result: 0), SymType: 'PDB', PDB: 'C:\Program Files\Unity\Hub\Editor\6000.0.33f1\Editor\mono-2.0-bdwgc.pdb'
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FF84E440000), size: 2408448 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dbghelp.dll', fileVersion: 10.0.26100.9818
+C:\WINDOWS\System32\psapi.dll:psapi.dll (00007FF8533A0000), size: 32768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+0x00007FFF0DA8572E (Unity) GetTlsfAllocationSize
+0x00007FFF0DA80F4B (Unity) Baselib_ReentrantLock_TrySpinAcquire
+0x00007FFF0DA7F8B3 (Unity) <lambda_eeb225b8d78c84a6f9539e381237cd6f>::operator()
+0x00007FFF0DA8000D (Unity) <lambda_eeb225b8d78c84a6f9539e381237cd6f>::operator()
+0x00007FFF0DA7F0AB (Unity) GetPointSegmentCapSize
+0x00007FFF0E451412 (Unity) WriteHitGroupRecordsJobKernel
+0x00007FFF0E1162E6 (Unity) CleanupTextureIDGenerator
+0x00007FFF0DF6B1AD (Unity) InitializeDefaultMaterial
+0x00007FFF0DF55941 (Unity) RemoveIntersection<ShaderLab::SerializedProgramParameters::TextureParameter>
+0x00007FFF0D3995AF (Unity) `dynamic atexit destructor for 'init_atexit''
+0x000002654F5B0F0D (Mono JIT Code) (wrapper managed-to-native) UnityEngine.ComputeBuffer:InitBuffer (int,int,UnityEngine.ComputeBufferType,UnityEngine.ComputeBufferMode)
+0x000002654F5B0B43 (Mono JIT Code) UnityEngine.ComputeBuffer:.ctor (int,int,UnityEngine.ComputeBufferType,UnityEngine.ComputeBufferMode,int)
+0x000002654F5B0A4B (Mono JIT Code) UnityEngine.ComputeBuffer:.ctor (int,int,UnityEngine.ComputeBufferType)
+0x000002654F5B0973 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\GpuDeformationSystem.cs:27] UnityEngine.U2D.Animation.GpuDeformationSystem:CreateFallbackBuffer () 
+0x000002654F5B08B3 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\GpuDeformationSystem.cs:71] UnityEngine.U2D.Animation.GpuDeformationSystem:InitializeArrays () 
+0x000002654F49D733 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\BaseDeformationSystem.cs:151] UnityEngine.U2D.Animation.BaseDeformationSystem:Initialize (int) 
+0x000002654F49D15B (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\DeformationManager.cs:83] UnityEngine.U2D.Animation.DeformationManager:CreateBatchSystems () 
+0x000002654F49CF83 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\DeformationManager.cs:68] UnityEngine.U2D.Animation.DeformationManager:Init () 
+0x000002654F49B433 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\DeformationManager.cs:63] UnityEngine.U2D.Animation.DeformationManager:OnEnable () 
+0x000002654F49B2F8 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this__ (object,intptr,intptr,intptr)
+0x00007FFF36DD69CE (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\mini\mini-runtime.c:3445] mono_jit_runtime_invoke 
+0x00007FFF36D18474 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\object.c:3068] do_runtime_invoke 
+0x00007FFF36D18560 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\object.c:3115] mono_runtime_invoke 
+0x00007FFF0E21CB24 (Unity) ClearRegisteredCallbacks
+0x00007FFF0E1F48B3 (Unity) Scripting::DisableBehaviours
+0x00007FFF0E1F499E (Unity) Scripting::DisableBehaviours
+0x00007FFF0E29ECD6 (Unity) <lambda_d851fd0f3bb7dc1f7a5aca6d787b11e9>::<lambda_invoker_cdecl>
+0x00007FFF0E1DEC94 (Unity) core::Finalizer<<lambda_6fa2c69d148ddc4f6a5c64e27af5c4fb> >::~Finalizer<<lambda_6fa2c69d148ddc4f6a5c64e27af5c4fb> >
+0x00007FFF0E1E9FC1 (Unity) ReleaseAllScriptCaches
+0x00007FFF0E1F2D61 (Unity) CallStaticMonoMethod
+0x00007FFF0D37D7AD (Unity) `dynamic atexit destructor for 'init_atexit''
+0x000002654E45E99D (Mono JIT Code) (wrapper managed-to-native) UnityEngine.ScriptableObject:CreateScriptableObjectInstanceFromType_Injected (System.Type,bool)
+0x000002654E45E77B (Mono JIT Code) UnityEngine.ScriptableObject:CreateScriptableObjectInstanceFromType (System.Type,bool)
+0x000002654E45E723 (Mono JIT Code) UnityEngine.ScriptableObject:CreateInstance (System.Type)
+0x000002654E45E6A3 (Mono JIT Code) UnityEngine.ScriptableObject:CreateInstance<T_REF> ()
+0x000002654F49B143 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\DeformationManager.cs:38] UnityEngine.U2D.Animation.DeformationManager:get_instance () 
+0x000002654F49AEA3 (Mono JIT Code) [.\Library\PackageCache\com.unity.2d.animation\Runtime\BatchedDeformation\DeformationManager.cs:237] UnityEngine.U2D.Animation.DeformationStartup:.cctor () 
+0x000002654F49AFE5 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void (object,intptr,intptr,intptr)
+0x00007FFF36DD69CE (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\mini\mini-runtime.c:3445] mono_jit_runtime_invoke 
+0x00007FFF36D18474 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\object.c:3068] do_runtime_invoke 
+0x00007FFF36D13355 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\object.c:563] mono_runtime_class_init_full 
+0x00007FFF36C49F47 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1292] ves_icall_System_Runtime_CompilerServices_RuntimeHelpers_RunClassConstructor 
+0x00007FFF36C7CADC (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\icall-def.h:756] ves_icall_System_Runtime_CompilerServices_RuntimeHelpers_RunClassConstructor_raw 
+0x000002654E3BA7EA (Mono JIT Code) (wrapper managed-to-native) System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (intptr)
+0x000002654E3BA6FB (Mono JIT Code) System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+0x000002654E3B333B (Mono JIT Code) UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+0x0000026550810B48 (Mono JIT Code) (wrapper runtime-invoke) <Module>:runtime_invoke_void_object (object,intptr,intptr,intptr)
+0x00007FFF36DD69CE (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\mini\mini-runtime.c:3445] mono_jit_runtime_invoke 
+0x00007FFF36D18474 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\object.c:3068] do_runtime_invoke 
+0x00007FFF36D18560 (mono-2.0-bdwgc) [C:\build\output\Unity-Technologies\mono\mono\metadata\object.c:3115] mono_runtime_invoke 
+0x00007FFF0E21CB24 (Unity) ClearRegisteredCallbacks
+0x00007FFF0E1F48B3 (Unity) Scripting::DisableBehaviours
+0x00007FFF0E1EFB75 (Unity) SortByExecutionOrder
+0x00007FFF0E36AB33 (Unity) InitializeVRScriptingClasses
+0x00007FFF0E1EB1FC (Unity) SetupArgumentsForMessageInvocation
+0x00007FFF0E1E287A (Unity) ExtractMonoStacktrace
+0x00007FFF0F718BE5 (Unity) ADBCommandLineArgs::EnsureInitialized
+0x00007FFF0F76859F (Unity) RegisterGraphicsPipelineDependencies
+0x00007FFF0F743237 (Unity) <lambda_f96845ab1106210ce31769f863340c0d>::operator()
+0x00007FFF0F825E5E (Unity) asio::detail::write_op<asio::ssl::stream<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor> >,asio::const_buffers_1,asio::const_buffer const *,asio::detail::transfer_all_t,<lambda_9fc54397445c36010eba9a5c55b870ac> >::operator()
+0x00007FFF0F8136EA (Unity) asio::detail::win_iocp_socket_accept_op<asio::basic_socket<asio::ip::tcp,asio::any_io_executor>,asio::ip::tcp,<lambda_582f9136137217d27db4d1001812aed3>,asio::any_io_executor>::do_complete
+0x00007FFF0F814A1E (Unity) asio::detail::win_iocp_socket_accept_op<asio::basic_socket<asio::ip::tcp,asio::any_io_executor>,asio::ip::tcp,<lambda_582f9136137217d27db4d1001812aed3>,asio::any_io_executor>::ptr::reset
+0x00007FFF0F82447C (Unity) asio::detail::write_op<asio::ssl::stream<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor> >,asio::const_buffers_1,asio::const_buffer const *,asio::detail::transfer_all_t,<lambda_9fc54397445c36010eba9a5c55b870ac> >::operator()
+0x00007FFF0F76C616 (Unity) RunAssetImportWorkerClientV2
+0x00007FFF0F76C6DB (Unity) RunAssetImportWorkerClientV2
+0x00007FFF0EF77D78 (Unity) InitializePerformanceTestingExtension
+0x00007FFF0F57DB45 (Unity) UpdateProgressDialogControlState
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Attempt to access invalid address.' (Address: 00007FF652CF2FBA)
+0x00007FF652CF2FBA (Unity) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Attempt to access invalid address.' (Address: 00007FF8532CDDA7)
+0x00007FF8532CDDA7 (KERNEL32) (function-name not available)
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Attempt to access invalid address.' (Address: 00007FF853EB9C5C)
+0x00007FF853EB9C5C (ntdll) (function-name not available)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Data/Choice A.prefab
-  artifactKey: Guid(b1633abe2c5ab6c41854d1a66368ac8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Choice A.prefab using Guid(b1633abe2c5ab6c41854d1a66368ac8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '179989914e5dfa18c31a181f390c9ee3') in 0.0313347 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+========== END OF STACKTRACE ===========
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/Dice.prefab
-  artifactKey: Guid(399c63bd1c53c714594b05ee6e736b85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Dice.prefab using Guid(399c63bd1c53c714594b05ee6e736b85) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e0770d24f4fc99b68a5d442e994bf0a8') in 0.0184655 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Data/Card.prefab
-  artifactKey: Guid(76140a3bd75217a44ad6e8bc2094af21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Card.prefab using Guid(76140a3bd75217a44ad6e8bc2094af21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '69f0c7fa81575a4e90252959f55dd2c4') in 0.0184608 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 30
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Data/NodeButton.prefab
-  artifactKey: Guid(b5023794e77338a4ab5865534288bea1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/NodeButton.prefab using Guid(b5023794e77338a4ab5865534288bea1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e58b83c0ac8be30efa281cebb99735a') in 0.0172797 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.810368 seconds.
-  path: Assets/Data/Enemies
-  artifactKey: Guid(9370070fe44a560429dc72d591756e5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies using Guid(9370070fe44a560429dc72d591756e5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5bf23fa2cb3c42e66ff92df86cfa0f09') in 0.0008374 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.027832 seconds.
-  path: Assets/Data/Enemies/Card Dealer.asset
-  artifactKey: Guid(3ceaf8c704917f94aa92f60d559516ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Card Dealer.asset using Guid(3ceaf8c704917f94aa92f60d559516ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eaf76f07f050ab76508e89ae1b73e83e') in 0.0157562 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/Enemies/Dummy Prime.asset
-  artifactKey: Guid(efd45b7bf9c16f34ca337c3127a3be9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Dummy Prime.asset using Guid(efd45b7bf9c16f34ca337c3127a3be9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ba1db0ee57387dc6387ecb832f49a63') in 0.0067472 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/Enemies/Knight.asset
-  artifactKey: Guid(afd1d237251c9bac38a21de421561428) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Knight.asset using Guid(afd1d237251c9bac38a21de421561428) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '227bc0268c2081e59e1ad8182761a2b4') in 0.0043899 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Data/Enemies/Forgotten Sheet.asset
-  artifactKey: Guid(fc8d5c1a2ee3b24d6ec8ce5c8ff1f42a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Forgotten Sheet.asset using Guid(fc8d5c1a2ee3b24d6ec8ce5c8ff1f42a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1ef4721ff941edafd48b82178ac937d') in 0.0065704 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/Enemies/Training Dummy.asset
-  artifactKey: Guid(65edf6642ad14a74a8e914781b793154) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Training Dummy.asset using Guid(65edf6642ad14a74a8e914781b793154) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2c95bfeb66758fad5d3eda7d14124671') in 0.0025517 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Data/Enemies/Paper Rat.asset
-  artifactKey: Guid(3edf08b47aa160ca10f4dc4b49280157) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Paper Rat.asset using Guid(3edf08b47aa160ca10f4dc4b49280157) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2e517c445460132ffac15b611dbfa862') in 0.0054731 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Data/Enemies/Slime.asset
-  artifactKey: Guid(3170b500668fcf0489d99ca4ac243555) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Slime.asset using Guid(3170b500668fcf0489d99ca4ac243555) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f312ea5e583918e74485b3447a51bb83') in 0.0018462 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Data/Enemies/TableKeeper.asset
-  artifactKey: Guid(7eb0833692dbe74c955050d28fb2f32c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/TableKeeper.asset using Guid(7eb0833692dbe74c955050d28fb2f32c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a27df5443ee4e74ded895e37757a5625') in 0.0045251 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Data/Enemies/Goblin.asset
-  artifactKey: Guid(0751932315cdce74784cbe87b22d23dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Goblin.asset using Guid(0751932315cdce74784cbe87b22d23dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '70d7e7120a4520a78300adb6da9d08d6') in 0.0033144 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Data/Enemies/Ogre.asset
-  artifactKey: Guid(14ed76594098e2f4a87bb45f8e80c919) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/Ogre.asset using Guid(14ed76594098e2f4a87bb45f8e80c919) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e817e3c45ae4bf1073ce64581c17c66') in 0.0049893 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 26.942902 seconds.
-  path: Assets/Data/Enemies/The Paperboard God.asset
-  artifactKey: Guid(3d15d05ccce412274485190ee5f93728) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Data/Enemies/The Paperboard God.asset using Guid(3d15d05ccce412274485190ee5f93728) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b8046a59f5888a67e5d3bce616363cfa') in 0.0045958 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 10.076683 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/6 Player HUD/1.png
-  artifactKey: Guid(a09ab298d8ad74c4c88b7de3f8165738) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/6 Player HUD/1.png using Guid(a09ab298d8ad74c4c88b7de3f8165738) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '42ec201bf575fcf3100a422235b552d6') in 0.0818569 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/6 Player HUD/1.png
-  artifactKey: Guid(122626a6d96d8be4d8889cfb9407aa09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/6 Player HUD/1.png using Guid(122626a6d96d8be4d8889cfb9407aa09) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '719bc50a2e39a63d48653a9a8b5998ca') in 0.0229122 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/5 Lightning 1/1.png
-  artifactKey: Guid(3fa35ef78855b14418fbb4ae3063e51f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/5 Lightning 1/1.png using Guid(3fa35ef78855b14418fbb4ae3063e51f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6032ffb1848912e07192b2fc019d78d0') in 0.0299436 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/9 Calender/1.png
-  artifactKey: Guid(27d86d838ee8e7b4099ff15f5378b7ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Folding & Cutout/9 Calender/1.png using Guid(27d86d838ee8e7b4099ff15f5378b7ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fb293d7f584ef15b3b6bf1d047329006') in 0.0188342 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/3 Rewards/1/1.png
-  artifactKey: Guid(a7831ca97aa40844aaa46aad2205efa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/3 Rewards/1/1.png using Guid(a7831ca97aa40844aaa46aad2205efa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '48aa48b0a3df332203c727068ad5c5a6') in 0.0205526 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/2 Headers/1.png
-  artifactKey: Guid(9f48b85d57aa9524a92db8ede554c724) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Folding & Cutout/2 Headers/1.png using Guid(9f48b85d57aa9524a92db8ede554c724) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '711c53d01a0075ad92f56f377f5220d2') in 0.0182827 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/1/1.png
-  artifactKey: Guid(b77f06782af240443b9a2896a696ef4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/1/1.png using Guid(b77f06782af240443b9a2896a696ef4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3bcafccfa12866c3b31cc7b452faaced') in 0.0258891 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/7 Raining/1.png
-  artifactKey: Guid(ed0ae7e00e6ee5b4bb0cd832d511e870) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/7 Raining/1.png using Guid(ed0ae7e00e6ee5b4bb0cd832d511e870) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9ff9013e30bfbafebdc5b0616fe2534c') in 0.0165765 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/4 Night/1.png
-  artifactKey: Guid(3d5ec0f41cd51ff4aaf638501ee03286) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/4 Night/1.png using Guid(3d5ec0f41cd51ff4aaf638501ee03286) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a24a67d4620fcc7c9cc744df21090349') in 0.0307859 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/5 Holders/1.png
-  artifactKey: Guid(23aec1cbd727e06468b45a4763eb0ac5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content/5 Holders/1.png using Guid(23aec1cbd727e06468b45a4763eb0ac5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '50beb3ce489683296bc1a116401a9713') in 0.0247893 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/5 Mini Map/1.png
-  artifactKey: Guid(9eb844a99f6e3a6498f8681830fba07b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Paper UI Pack/Plain/5 Mini Map/1.png using Guid(9eb844a99f6e3a6498f8681830fba07b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5c56b69f1aef4fa514662c1757ca84d1') in 0.0219722 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/6 Player HUD/1.png
-  artifactKey: Guid(d0dc7e4b3f7438f478e45887f20e0c88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/6 Player HUD/1.png using Guid(d0dc7e4b3f7438f478e45887f20e0c88) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5523df724f171992b1e8db327d2bec4d') in 0.0176262 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/1.png
-  artifactKey: Guid(f7167577478d2cb4a9bbfa8b44fc5fc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Day & Night Cycle/Full/3 Noon/1.png using Guid(f7167577478d2cb4a9bbfa8b44fc5fc4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'df00a10db26ef18517f221aa08cc9e07') in 0.0164401 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/4/1.png
-  artifactKey: Guid(4f4d59fd010acef4f92ffd9dfb9e67bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/Humble Gift - Paper UI System v1.1/Sprites/Content Appear Animation/Plain/1 Headers/4/1.png using Guid(4f4d59fd010acef4f92ffd9dfb9e67bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6790d13468c411310828ebc97608f047') in 0.0227203 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.760650 seconds.
-  path: Assets/Resources/Sprites/CombatPages/125px-CardEnergyConversionArt.png
-  artifactKey: Guid(62ef6c5c5b648d74494422f96b667e3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/CombatPages/125px-CardEnergyConversionArt.png using Guid(62ef6c5c5b648d74494422f96b667e3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b3ebf2be43eeb53444fa301057e27c1b') in 0.0445174 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Sprites/main_menu.png
-  artifactKey: Guid(2c9ed39e97d80d84aa35bacbf6037069) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/main_menu.png using Guid(2c9ed39e97d80d84aa35bacbf6037069) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9d6d8f40f283e66cf16446a629772479') in 0.0300182 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Original Assets/enemies_sheet2.png
-  artifactKey: Guid(ba180685e20d37d4fbf06f8153bf18eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Original Assets/enemies_sheet2.png using Guid(ba180685e20d37d4fbf06f8153bf18eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4682652f5f8f569a1293ab1eb06880ae') in 0.0271735 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Resources/Sprites/SHAPES/Green_Double_Arrow.png
-  artifactKey: Guid(e19f3c15d8d174246a60add2f2c04eff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Sprites/SHAPES/Green_Double_Arrow.png using Guid(e19f3c15d8d174246a60add2f2c04eff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7b0f6f7ba3ebf557896387c329ec2823') in 0.0226367 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Resources/Background/NightForest/Reference (2).png
-  artifactKey: Guid(327602bd1e0d1924ba26d2758c77333c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Background/NightForest/Reference (2).png using Guid(327602bd1e0d1924ba26d2758c77333c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd49f5fcada7a12a1b852609d758f958d') in 0.0401135 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/jason/AppData/Local/Temp/Unity/Editor/Crashes

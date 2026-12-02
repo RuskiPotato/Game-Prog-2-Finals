@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ded17baee4f808428da7d60164520a8, type: 3}
+  m_Name: TutorialStyle
+  m_EditorClassIdentifier: 
+  dimColor: {r: 0, g: 0, b: 0, a: 0.62}
+  targetPadding: 14
+  accent: {r: 1, g: 0.82, b: 0.25, a: 1}
+  frameThickness: 5
+  frameSprite: {fileID: 0}
+  pulseMinAlpha: 0.45
+  pulseTime: 0.55
+  showArrow: 1
+  arrowThickness: 6
+  arrowHeadSize: 30
+  arrowHeadSprite: {fileID: 0}
+  cardSprite: {fileID: -855298285791758126, guid: d19b34b2a0ba8bb478bb7d5b6a637ed1, type: 3}
+  cardColor: {r: 0.16, g: 0.12, b: 0.22, a: 0.98}
+  buttonSprite: {fileID: 2530564911472380330, guid: df9b1f7cde6b8554f8700706e7c88846, type: 3}
+  buttonColor: {r: 0.55, g: 0.2, b: 0.2, a: 1}
+  bodyColor: {r: 1, g: 1, b: 1, a: 1}
+  font: {fileID: 0}
+  fadeTime: 0.25
+  moveTime: 0.32
+  sortingOrder: 1000

@@ -15152,7 +15152,7 @@ MonoBehaviour:
   turnOrderText: {fileID: 1719148461}
   turnOrderView: {fileID: 0}
   activeColorHex: FFD35A
-  turnOrderSeparator: 
+  turnOrderSeparator: '   .'
   showEnemyLandChance: 0
   heroActionPanel: {fileID: 665579510}
   heroActionNameText: {fileID: 1332705414}

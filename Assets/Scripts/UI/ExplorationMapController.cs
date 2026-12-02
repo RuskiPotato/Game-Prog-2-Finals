@@ -10,7 +10,7 @@ public class ExplorationMapController : MonoBehaviour
     [Header("Map")]
     public RectTransform mapRoot;
     public Button nodeButtonPrefab;
-    [Tooltip("Optional. If empty, simple UI Images are created automatically for connections.")]
+    [Tooltip("Optional")]
     public Image connectionPrefab;
 
     [Header("Map Layout")]
@@ -384,11 +384,11 @@ public class ExplorationMapController : MonoBehaviour
 
     // ---- Rules Dispute ----
     void ShowDispute() {
-        choicePanel.Show("Rules Dispute", "Destiny's referee questions your last move.", new List<ChoiceOption> {
+        choicePanel.Show("Rules Dispute", "The God's Herald questions your last move.", new List<ChoiceOption> {
             new ChoiceOption("Bluff the referee", $"Suspicion check. Win: +{cfg.bluffGold} gold. Lose: Fate +{cfg.bluffFailFate}",
                 () => {
                     bool pass = NodeEventLogic.DisputeBluff(cfg, gm.Fate, gm.Hero);
-                    FinishNode("Rules Dispute", pass ? $"The bluff works. +{cfg.bluffGold} gold." : "The referee isn't fooled.");
+                    FinishNode("Rules Dispute", pass ? $"The bluff works. +{cfg.bluffGold} gold." : "He isn't fooled.");
                 }),
             new ChoiceOption("Concede", $"-{cfg.concedeGold} gold, Fate -{cfg.concedeFateDrop}",
                 () => { NodeEventLogic.DisputeConcede(cfg, gm.Fate); FinishNode("Rules Dispute", "You let it go."); },
@@ -495,7 +495,7 @@ public class ExplorationMapController : MonoBehaviour
             case NodeType.Elite: return "A dangerous opponent with better rewards. Prepare before entering.";
             case NodeType.Shop: return popup ? "Buy cards, heal, or lay low. Stock is fixed for this visit." : "Purchase a field treatment to restore 12 HP for 30 Gold.";
             case NodeType.SnackBreak: return popup ? "Eat to heal, or lay low to cut Suspicion." : "Recover HP, reduce Suspicion, and restore Morale.";
-            case NodeType.RulesDispute: return popup ? "Bluff the referee for Gold, or concede and lower Fate." : "Challenge Destiny's rules for Gold at the cost of attracting attention.";
+            case NodeType.RulesDispute: return popup ? "Bluff the Herald for Gold, or concede and lower Fate." : "Challenge Destiny's rules for Gold at the cost of attracting attention.";
             case NodeType.Boss: return "Defeat this Act's boss to unlock the next Act.";
             default: return "Select this destination to continue.";
         }
