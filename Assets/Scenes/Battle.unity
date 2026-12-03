@@ -1497,6 +1497,7 @@ GameObject:
   m_Component:
   - component: {fileID: 233148993}
   - component: {fileID: 233148994}
+  - component: {fileID: 233148995}
   m_Layer: 5
   m_Name: MoraleSlider
   m_TagString: Untagged
@@ -1577,6 +1578,18 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
+--- !u!225 &233148995
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 233148992}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &261736355
 GameObject:
   m_ObjectHideFlags: 0
@@ -11914,6 +11927,7 @@ GameObject:
   - component: {fileID: 1550145558}
   - component: {fileID: 1550145560}
   - component: {fileID: 1550145559}
+  - component: {fileID: 1550145561}
   m_Layer: 5
   m_Name: SuspicionPanel
   m_TagString: Untagged
@@ -11982,6 +11996,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1550145557}
   m_CullTransparentMesh: 1
+--- !u!225 &1550145561
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550145557}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1595933482
 GameObject:
   m_ObjectHideFlags: 0
