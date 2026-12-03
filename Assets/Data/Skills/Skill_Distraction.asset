@@ -12,16 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cc018009c1451a418d427916d0f4b9f, type: 3}
   m_Name: Skill_Distraction
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -4524745892875940216, guid: 3f211d533547b244183560a48874534f, type: 3}
   id: distraction
   displayName: Distraction
-  description: 'Lower enemy accuracy by 3 for 2 rounds.'
+  description: Lower enemy accuracy by 3 for 2 rounds.
   cooldown: 3
   kind: 1
   hits: 1
   damageMultiplier: 1
   flatDamage: 0
   attackRollModifier: 0
+  spendsAllAudacity: 0
   effects:
   - effectType: 2
     target: 1

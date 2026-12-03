@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cc018009c1451a418d427916d0f4b9f, type: 3}
   m_Name: Skill_Slapstick
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -5107320159415091345, guid: d8bde1c733b116147a2e2b7b63f3a9ba, type: 3}
   id: slapstick
   displayName: Slapstick
   description: A skill that gives random effects to its target, may be positive or
@@ -23,6 +23,7 @@ MonoBehaviour:
   damageMultiplier: 1
   flatDamage: 0
   attackRollModifier: 0
+  spendsAllAudacity: 0
   effects:
   - effectType: 0
     target: 0

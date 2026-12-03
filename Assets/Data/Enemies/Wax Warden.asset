@@ -24,10 +24,13 @@ MonoBehaviour:
   attacks: 1
   attackName: Wax Drip
   portrait: {fileID: 594226362358986438, guid: 524fd4f9031c0154d9695656c94e2b13, type: 3}
+  musicCue: 0
   moves:
   - {fileID: 11400000, guid: 11e367c048c143b616c423cdf1e518d6, type: 2}
   - {fileID: 11400000, guid: 6677c1aad3cb560a15da19a9bc52db85, type: 2}
   - {fileID: 11400000, guid: 34ce05c98d071822d33f9fc7e2244977, type: 2}
+  - {fileID: 11400000, guid: e75a55245348d79499aa1ec3442e4788, type: 2}
+  - {fileID: 11400000, guid: 4a5547de8071da006c5b71b6a1163296, type: 2}
   passives:
   - 'Sticky: Wax Drip slows you.'
   - Seal Fate weakens your attacks and mends itself.

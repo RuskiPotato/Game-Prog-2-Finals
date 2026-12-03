@@ -12,14 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cc018009c1451a418d427916d0f4b9f, type: 3}
   m_Name: Skill_ArcaneBolt
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -843944924600281888, guid: bd6bd13c06b2ad04d8ec79365051e5ca, type: 3}
   id: arcane_bolt
   displayName: Arcane Bolt
-  description: 'A ranged spell. +2 damage and +1 to hit.'
+  description: A ranged spell. +2 damage and +1 to hit.
   cooldown: 1
   kind: 0
   hits: 1
   damageMultiplier: 1
   flatDamage: 2
   attackRollModifier: 1
+  spendsAllAudacity: 0
   effects: []

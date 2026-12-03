@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cc018009c1451a418d427916d0f4b9f, type: 3}
   m_Name: Skill_DivineAppeal
   m_EditorClassIdentifier: 
-  art: {fileID: 0}
+  art: {fileID: -912327150312021350, guid: d4016c5437de6e544a95def93ff178c3, type: 3}
   id: divine_appeal
   displayName: Divine Appeal
   description: 'Heal 6 and gain 4 Guard.

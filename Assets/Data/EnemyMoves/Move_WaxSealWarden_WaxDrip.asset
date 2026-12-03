@@ -16,7 +16,7 @@ MonoBehaviour:
   art: {fileID: 6098421490454346921, guid: 43eceb48cdf1e8d42a76ecace80cc3be, type: 3}
   description: Molten wax pins your feet.
   moveType: 0
-  selectionWeight: 3
+  selectionWeight: 9
   damageDie: 6
   damageBonus: 1
   attackModifier: 0
